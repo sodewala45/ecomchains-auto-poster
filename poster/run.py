@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Publish the next post for every page in profiles/ (Facebook Page + linked Instagram).
+
+Usage:
+  python poster/run.py              publish the next post for each profile
+  python poster/run.py --dry-run    render images and print what would be posted, publish nothing
+  python poster/run.py --force      ignore the daily cap and minimum gap
+  python poster/run.py --only NAME  run just one profile
+
+Credentials come from the PROFILES_SECRETS environment variable (a GitHub secret):
+  {"ecomchains": {"page_id": "...", "page_token": "...", "ig_user_id": "..."}}
+"""
+import json
+import os
+import sys
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import graph  # noqa: E402
+from render import render  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+PROFILES = ROOT / "profiles"
+OUT = ROOT / "out"
+TZ = ZoneInfo("Asia/Karachi")
+EMPTY_STATE = {"last_id": None, "last_date": None, "posted_today": 0, "last_time": None}
+
+
+def log(msg):
+    print(f"{datetime.now(TZ):%Y-%m-%d %H:%M:%S}  {msg}", flush=True)
+
+
+def load_json(path, default=None):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def pick_next(posts, last_id):
+    """Next approved post after last_id, wrapping around. Returns None if nothing is approved."""
+    approved = [p for p in posts if p.get("approved", True)]
+    if not approved:
+        return None
+    ids = [p["id"] for p in approved]
+    if last_id in ids:
+        return approved[(ids.index(last_id) + 1) % len(approved)]
+    return approved[0]
+
+
+def decide(state, profile, now, force=False):
+    """Return (ok, reason). Guards against double runs and over-posting."""
+    if force:
+        return True, "forced"
+    today = now.date().isoformat()
+    posted_today = state.get("posted_today", 0) if state.get("last_date") == today else 0
+    cap = profile.get("posts_per_day", 3)
+    if posted_today >= cap:
+        return False, f"daily cap reached ({cap})"
+    if state.get("last_time"):
+        gap = (now - datetime.fromisoformat(state["last_time"])).total_seconds() / 60
+        if gap < profile.get("min_gap_minutes", 60):
+            return False, f"last post was {gap:.0f} min ago"
+    return True, "ok"
+
+
+def process_profile(pdir, secrets, now, dry_run=False, force=False):
+    """Handle one profile. Returns True on success or skip, False on failure."""
+    profile = load_json(pdir / "profile.json")
+    posts = load_json(pdir / "posts.json", [])
+    state = {**EMPTY_STATE, **(load_json(pdir / "state.json", {}) or {})}
+    name = profile["name"]
+
+    ok, reason = decide(state, profile, now, force or dry_run)
+    if not ok:
+        log(f"[{name}] skipped: {reason}")
+        return True
+    post = pick_next(posts, state.get("last_id"))
+    if post is None:
+        log(f"[{name}] no approved posts in posts.json")
+        return False
+
+    today = now.date().isoformat()
+    image = render(post["hook"], post["lesson"], profile, OUT / f"{name}_{today}_{post['id']}.jpg",
+                   seed=sum(map(ord, post["id"])))
+    if dry_run:
+        log(f"[{name}] DRY RUN, would post '{post['id']}' (image: {image.name})\n{post['caption']}\n")
+        return True
+
+    creds = (secrets or {}).get(name)
+    if not creds or not creds.get("page_id") or not creds.get("page_token"):
+        log(f"[{name}] FAILED: no credentials for this profile in PROFILES_SECRETS")
+        return False
+
+    try:
+        fb = graph.upload_photo(creds["page_id"], creds["page_token"], image, post["caption"])
+    except graph.GraphError as e:
+        log(f"[{name}] Facebook FAILED for '{post['id']}': {e}")
+        return False  # state not advanced, so the next run retries the same post
+    photo_id = fb.get("id")
+    log(f"[{name}] Facebook posted '{post['id']}' ({fb.get('post_id') or photo_id})")
+
+    success = True
+    if creds.get("ig_user_id"):
+        try:
+            url = graph.photo_public_url(photo_id, creds["page_token"])
+            ig_id = graph.publish_instagram(creds["ig_user_id"], creds["page_token"], url, post["caption"])
+            log(f"[{name}] Instagram posted '{post['id']}' ({ig_id})")
+        except graph.GraphError as e:
+            log(f"[{name}] Instagram FAILED for '{post['id']}': {e}")
+            success = False
+    # Facebook already went out, so advance state regardless; re-posting there would duplicate it.
+    state.update(
+        last_id=post["id"],
+        last_date=today,
+        posted_today=(state["posted_today"] if state["last_date"] == today else 0) + 1,
+        last_time=now.isoformat(timespec="seconds"),
+    )
+    (pdir / "state.json").write_text(json.dumps(state, indent=2), encoding="utf-8")
+    return success
+
+
+def main(argv):
+    # Windows consoles default to a legacy encoding that cannot print emoji captions.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    dry_run, force = "--dry-run" in argv, "--force" in argv
+    only = argv[argv.index("--only") + 1] if "--only" in argv else None
+    secrets = json.loads(os.environ.get("PROFILES_SECRETS") or "{}")
+    now = datetime.now(TZ)
+    results = []
+    for pdir in sorted(p for p in PROFILES.iterdir() if (p / "profile.json").exists()):
+        if only and pdir.name != only:
+            continue
+        results.append(process_profile(pdir, secrets, now, dry_run, force))
+    if not results:
+        log("no profiles found")
+        return 1
+    return 0 if all(results) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

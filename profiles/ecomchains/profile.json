@@ -1,0 +1,10 @@
+{
+  "name": "ecomchains",
+  "display_name": "ECOMCHAINS",
+  "kicker": "Founder story",
+  "footer": "Follow for daily founder stories",
+  "accent": [255, 184, 48],
+  "secondary": [30, 205, 190],
+  "posts_per_day": 3,
+  "min_gap_minutes": 60
+}
