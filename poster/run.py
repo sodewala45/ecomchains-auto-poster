@@ -7,6 +7,9 @@ Usage:
   python poster/run.py --force      ignore the daily cap and minimum gap
   python poster/run.py --only NAME  run just one profile
 
+Modes (profile.json "mode"): "queue" (default) moves each published post from posts.json to
+posted.json so nothing repeats; "loop" keeps posts and cycles through them forever.
+
 Credentials come from the PROFILES_SECRETS environment variable (a GitHub secret):
   {"ecomchains": {"page_id": "...", "page_token": "...", "ig_user_id": "..."}}
 """
@@ -34,6 +37,19 @@ def log(msg):
 
 def load_json(path, default=None):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+
+
+def write_json(path, data):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def archive_post(pdir, posts, post, now, fb):
+    """Queue mode: move a published post from posts.json to posted.json so it never repeats."""
+    write_json(pdir / "posts.json", [p for p in posts if p["id"] != post["id"]])
+    posted = load_json(pdir / "posted.json", []) or []
+    posted.append({**post, "posted_at": now.isoformat(timespec="seconds"),
+                   "facebook_id": fb.get("post_id") or fb.get("id")})
+    write_json(pdir / "posted.json", posted)
 
 
 def pick_next(posts, last_id):
@@ -74,9 +90,10 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
     if not ok:
         log(f"[{name}] skipped: {reason}")
         return True
-    post = pick_next(posts, state.get("last_id"))
+    queue_mode = profile.get("mode", "queue") == "queue"
+    post = pick_next(posts, None if queue_mode else state.get("last_id"))
     if post is None:
-        log(f"[{name}] no approved posts in posts.json")
+        log(f"[{name}] QUEUE EMPTY: no approved posts left in posts.json. Add more stories.")
         return False
 
     today = now.date().isoformat()
@@ -115,7 +132,9 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
         posted_today=(state["posted_today"] if state["last_date"] == today else 0) + 1,
         last_time=now.isoformat(timespec="seconds"),
     )
-    (pdir / "state.json").write_text(json.dumps(state, indent=2), encoding="utf-8")
+    write_json(pdir / "state.json", state)
+    if queue_mode:
+        archive_post(pdir, posts, post, now, fb)
     return success
 
 
