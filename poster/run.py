@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import graph  # noqa: E402
-from render import render  # noqa: E402
+from layouts import render_post  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFILES = ROOT / "profiles"
@@ -82,7 +82,10 @@ def decide(state, profile, now, force=False):
 def process_profile(pdir, secrets, now, dry_run=False, force=False):
     """Handle one profile. Returns True on success or skip, False on failure."""
     profile = load_json(pdir / "profile.json")
-    posts = load_json(pdir / "posts.json", [])
+    raw_posts = load_json(pdir / "posts.json", [])
+    # designs.json (optional) adds layout fields to posts by id, so posts.json itself never has to change
+    designs = load_json(pdir / "designs.json", {}) or {}
+    posts = [{**p, **designs.get(p["id"], {})} for p in raw_posts]
     state = {**EMPTY_STATE, **(load_json(pdir / "state.json", {}) or {})}
     name = profile["name"]
 
@@ -97,8 +100,8 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
         return False
 
     today = now.date().isoformat()
-    image = render(post["hook"], post["lesson"], profile, OUT / f"{name}_{today}_{post['id']}.jpg",
-                   seed=sum(map(ord, post["id"])))
+    image = render_post(post, profile, OUT / f"{name}_{today}_{post['id']}.jpg",
+                        seed=sum(map(ord, post["id"])), log=lambda m: log(f"[{name}] {m}"))
     if dry_run:
         log(f"[{name}] DRY RUN, would post '{post['id']}' (image: {image.name})\n{post['caption']}\n")
         return True
@@ -134,7 +137,7 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
     )
     write_json(pdir / "state.json", state)
     if queue_mode:
-        archive_post(pdir, posts, post, now, fb)
+        archive_post(pdir, raw_posts, post, now, fb)
     return success
 
 
