@@ -1,0 +1,410 @@
+{
+  "tt-mavwicks-32m": {
+    "layout": "big_number",
+    "hook": "A $32M first year on TikTok Shop.",
+    "takeaway": "The right channel changes your ceiling.",
+    "accent_word": "ceiling",
+    "source_line": "Sources: Modern Retail, EcomCrew (company-reported)",
+    "stats": [
+      {
+        "label": "Mavwicks Fragrances, first year on TikTok Shop",
+        "value": "$32M",
+        "sub": "in sales, according to the founder"
+      },
+      {
+        "label": "Annual sales a year before",
+        "value": "$300-400K",
+        "sub": "approximate, per the founder"
+      },
+      {
+        "label": "Team today",
+        "value": "20+",
+        "sub": "employees"
+      }
+    ]
+  },
+  "tt-canvas-first-1m-live": {
+    "layout": "big_number",
+    "hook": "The first $1M TikTok Shop live.",
+    "takeaway": "Someone has to go first.",
+    "accent_word": "first",
+    "source_line": "Sources: AfroTech, ClickZ, Social Media Today",
+    "stats": [
+      {
+        "label": "Canvas Beauty founder Stormi Steele, June 2024",
+        "value": "$1M+",
+        "sub": "in a single live, a first for any creator"
+      },
+      {
+        "label": "Her first livestream",
+        "value": "$150K",
+        "sub": "in about four hours, she has said"
+      },
+      {
+        "label": "Black Friday 2024 live",
+        "value": "$2M+",
+        "sub": "later the same year"
+      }
+    ]
+  },
+  "tt-popmart-labubu": {
+    "layout": "big_number",
+    "hook": "A small creator base, a $4.8M month.",
+    "takeaway": "Strong product plus consistent lives wins.",
+    "accent_word": "lives",
+    "source_line": "Source: Modern Retail",
+    "stats": [
+      {
+        "label": "Pop Mart (Labubu) on TikTok Shop, April 2025",
+        "value": "$4.8M",
+        "sub": "in monthly sales, per Modern Retail"
+      },
+      {
+        "label": "Growth vs March",
+        "value": "+89%",
+        "sub": "month on month"
+      },
+      {
+        "label": "Main driver",
+        "value": "Lives",
+        "sub": "relatively small creator group"
+      }
+    ]
+  },
+  "tt-us-small-biz-66": {
+    "layout": "big_number",
+    "hook": "Small sellers are growing fast here.",
+    "takeaway": "Small sellers are winning here.",
+    "accent_word": "winning",
+    "source_line": "Sources: Modern Retail, Digiday (TikTok data)",
+    "stats": [
+      {
+        "label": "US small-business sales on TikTok Shop, 2025",
+        "value": "+66%",
+        "sub": "vs 2024, according to TikTok"
+      },
+      {
+        "label": "Active small sellers",
+        "value": "215K+",
+        "sub": "up 25% year over year"
+      },
+      {
+        "label": "TikTok's definition of small",
+        "value": "<$15M",
+        "sub": "in annual revenue"
+      }
+    ]
+  },
+  "tt-canvas-black-friday-2m": {
+    "layout": "before_after",
+    "hook": "$150K first live. $2M+ Black Friday live.",
+    "takeaway": "Go live early, then keep going live.",
+    "accent_word": "keep",
+    "source_line": "Sources: AfroTech, Social Media Today (TikTok data)",
+    "stats": [
+      {
+        "label": "First livestream",
+        "value": "$150K",
+        "sub": "in about four hours, she has said"
+      },
+      {
+        "label": "Black Friday 2024 live",
+        "value": "$2M+",
+        "sub": "$1M+ in the first two hours"
+      }
+    ],
+    "callout": {
+      "lead": "Stormi Steele, Canvas Beauty.",
+      "text": "The first creator to pass $1M in sales in a single TikTok live (June 2024)."
+    }
+  },
+  "tt-bfcm-2025-500m": {
+    "layout": "big_number",
+    "hook": "TikTok Shop's biggest weekend ever.",
+    "takeaway": "Plan your lives for peak weekends.",
+    "accent_word": "peak",
+    "source_line": "Source: TikTok Shop newsroom (company-reported)",
+    "stats": [
+      {
+        "label": "US sales, Black Friday to Cyber Monday 2025",
+        "value": "$500M+",
+        "sub": "reported by TikTok Shop, a platform record"
+      },
+      {
+        "label": "More shoppers",
+        "value": "~50%",
+        "sub": "than the year before"
+      },
+      {
+        "label": "Sellers who went live",
+        "value": "+84%",
+        "sub": "growth in their sales"
+      }
+    ]
+  },
+  "tt-glowforit-live": {
+    "layout": "big_number",
+    "hook": "One 12-hour live. A business milestone.",
+    "takeaway": "A long, genuine live can be a launch event.",
+    "accent_word": "launch",
+    "source_line": "Source: IBTimes (brand-reported)",
+    "stats": [
+      {
+        "label": "Glow For It (UK beauty brand), one live",
+        "value": "£100K",
+        "sub": "in 12 hours, about $130,000"
+      },
+      {
+        "label": "Yearly revenue today",
+        "value": "£6M",
+        "sub": "roughly, per the brand"
+      },
+      {
+        "label": "Share from TikTok Shop UK",
+        "value": "40%+",
+        "sub": "of the brand's sales"
+      }
+    ]
+  },
+  "tt-mavwicks-dunk-tank": {
+    "layout": "story",
+    "hook": "A dunk tank sold their bundles.",
+    "takeaway": "Make your live a show, not a pitch.",
+    "accent_word": "show",
+    "source_line": "Source: Modern Retail",
+    "callout": {
+      "lead": "Mavwicks turned its lives into a show.",
+      "text": "Every bundle sold meant a dunk for the founder's husband. She has said TikTok Shop sent her small business soaring."
+    }
+  },
+  "tt-dappz-12m": {
+    "layout": "big_number",
+    "hook": "A trading card shop's $12M run.",
+    "takeaway": "Passionate niches scale fast.",
+    "accent_word": "niches",
+    "source_line": "Source: Tubefilter",
+    "stats": [
+      {
+        "label": "Dappz Sports on TikTok Shop, Sept-Oct 2023",
+        "value": "$12M",
+        "sub": "in sales, according to Tubefilter"
+      },
+      {
+        "label": "Black Friday lives",
+        "value": "+20%",
+        "sub": "traffic and income lift"
+      },
+      {
+        "label": "Time to reach it",
+        "value": "2 mo",
+        "sub": "September to October 2023"
+      }
+    ]
+  },
+  "tt-bf-2024-100m": {
+    "layout": "big_number",
+    "hook": "A $100M day for TikTok Shop sellers.",
+    "takeaway": "Peak days reward the prepared.",
+    "accent_word": "prepared",
+    "source_line": "Source: Tech.co (company-reported)",
+    "stats": [
+      {
+        "label": "US sales in one day, Black Friday 2024",
+        "value": "$100M+",
+        "sub": "reported by TikTok"
+      },
+      {
+        "label": "Shoppers vs a year earlier",
+        "value": "+165%",
+        "sub": "Black Friday to Cyber Monday"
+      },
+      {
+        "label": "Purchases from small and mid-size businesses",
+        "value": "~1/3",
+        "sub": "of the campaign's purchases"
+      }
+    ]
+  },
+  "tt-bargaingrabs-500k": {
+    "layout": "big_number",
+    "hook": "A side hustle that went full-time.",
+    "takeaway": "Commit, and a side hustle becomes a business.",
+    "accent_word": "Commit",
+    "source_line": "Source: TikTok Shop UK case study (company-reported)",
+    "stats": [
+      {
+        "label": "Bargain Grabs, first three months on TikTok Shop",
+        "value": "$500K+",
+        "sub": "per TikTok's own case study"
+      },
+      {
+        "label": "Became full-time",
+        "value": "2023",
+        "sub": "founders Josh and Alex"
+      },
+      {
+        "label": "Based in",
+        "value": "UK",
+        "sub": "friends since primary school"
+      }
+    ]
+  },
+  "tt-small-brands-discovery": {
+    "layout": "big_number",
+    "hook": "Shoppers are finding small brands.",
+    "takeaway": "On TikTok Shop, discovery drives sales.",
+    "accent_word": "discovery",
+    "source_line": "Source: EcomCrew (TikTok data)",
+    "stats": [
+      {
+        "label": "Brands shoppers discovered that were small",
+        "value": "72%",
+        "sub": "over the past year, per TikTok"
+      },
+      {
+        "label": "Of those shoppers who later bought",
+        "value": "58%",
+        "sub": "from the small business they found"
+      },
+      {
+        "label": "TikTok's definition of small",
+        "value": "<$15M",
+        "sub": "in annual revenue"
+      }
+    ]
+  },
+  "tt-talon-affiliate": {
+    "layout": "big_number",
+    "hook": "Six figures from a tiny start.",
+    "takeaway": "Volume and consistency beat perfect.",
+    "accent_word": "consistency",
+    "source_line": "Source: Business Insider",
+    "stats": [
+      {
+        "label": "Talon Krebs' starting budget as an affiliate",
+        "value": "<$500",
+        "sub": "per Business Insider"
+      },
+      {
+        "label": "Income today",
+        "value": "6 figures",
+        "sub": "full-time"
+      },
+      {
+        "label": "Videos a day, at most",
+        "value": "30",
+        "sub": "he says he posts"
+      }
+    ]
+  },
+  "tt-canvas-origin": {
+    "layout": "before_after",
+    "hook": "100 bottles. Sold out in one night.",
+    "takeaway": "Start small. Let demand lead.",
+    "accent_word": "demand",
+    "source_line": "Source: Black Enterprise",
+    "stats": [
+      {
+        "label": "First night, on Facebook (2015)",
+        "value": "100+",
+        "sub": "bottles of her first product"
+      },
+      {
+        "label": "Within a year",
+        "value": "$1M+",
+        "sub": "in sales, per Black Enterprise"
+      }
+    ],
+    "callout": {
+      "lead": "Stormi Steele, Canvas Beauty.",
+      "text": "Years before the record-breaking TikTok lives, she started small, sold out, and let demand lead."
+    }
+  },
+  "tt-14b-2025": {
+    "layout": "big_number",
+    "hook": "TikTok Shop reportedly passed Etsy and eBay.",
+    "takeaway": "This is a serious marketplace now.",
+    "accent_word": "serious",
+    "source_line": "Source: Modern Retail (Charm.io estimate)",
+    "stats": [
+      {
+        "label": "Estimated TikTok Shop sales, 2025",
+        "value": "$14B",
+        "sub": "Charm.io estimate; TikTok does not disclose"
+      },
+      {
+        "label": "Bigger than",
+        "value": "Etsy",
+        "sub": "also Wayfair and eBay, per the estimate"
+      },
+      {
+        "label": "Biggest category",
+        "value": "Beauty",
+        "sub": "per Modern Retail"
+      }
+    ]
+  },
+  "tt-simplymandys-1-2m": {
+    "layout": "story",
+    "hook": "$1.2 million in a single live.",
+    "takeaway": "A trusted audience buys live.",
+    "accent_word": "trusted",
+    "source_line": "Source: Social Media Today (TikTok data)",
+    "callout": {
+      "lead": "Mandy Peña, SimplyMandys.",
+      "text": "TikTok highlighted her in its 2024 recap, saying she made over $1.2 million in sales during one TikTok live."
+    }
+  },
+  "tt-khairul-rm1m": {
+    "layout": "story",
+    "hook": "RM1 million in one livestream.",
+    "takeaway": "Trust sells faster than ads.",
+    "accent_word": "Trust",
+    "source_line": "Source: Malay Mail (2024)",
+    "callout": {
+      "lead": "Khairul Aming, Malaysia.",
+      "text": "He entered the Malaysia Book of Records for the fastest RM1 million in sales during a live stream, per Malay Mail's 2024 report."
+    }
+  },
+  "tt-uk-27-per-second": {
+    "layout": "big_number",
+    "hook": "27 items a second on UK Black Friday.",
+    "takeaway": "New sellers are not too late.",
+    "accent_word": "late",
+    "source_line": "Source: TikTok newsroom, UK (company-reported)",
+    "stats": [
+      {
+        "label": "Items sold every second, UK Black Friday 2025",
+        "value": "27",
+        "sub": "a platform record, per TikTok Shop UK"
+      },
+      {
+        "label": "New sellers joining from October",
+        "value": "+200%",
+        "sub": "and selling during Black Friday weekend"
+      }
+    ]
+  },
+  "tt-uk-halo-effect": {
+    "layout": "story",
+    "hook": "The TikTok Shop halo effect.",
+    "takeaway": "One strong channel opens doors.",
+    "accent_word": "doors",
+    "source_line": "Source: Retail Gazette",
+    "callout": {
+      "lead": "300,000+ UK small businesses sell on it.",
+      "text": "TikTok says success there can lead to wholesale deals, bigger retail listings and even physical stores."
+    }
+  },
+  "tt-mavwicks-warehouse": {
+    "layout": "story",
+    "hook": "Viral sales need real operations.",
+    "takeaway": "Build fulfillment before the spike.",
+    "accent_word": "before",
+    "source_line": "Source: EcomCrew",
+    "callout": {
+      "lead": "20+ employees, a 20,000 sq ft warehouse.",
+      "text": "After its TikTok Shop growth, Mavwicks needed inventory, packing, shipping and staff to keep up."
+    }
+  }
+}

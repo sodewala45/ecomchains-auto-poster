@@ -4,15 +4,17 @@
   "kicker": "TikTok Shop story",
   "footer": "Start free at tikprofitpro.shop",
   "accent": [
-    255,
-    184,
-    48
+    254,
+    44,
+    85
   ],
   "secondary": [
-    30,
-    205,
-    190
+    37,
+    244,
+    238
   ],
   "posts_per_day": 3,
-  "min_gap_minutes": 60
+  "min_gap_minutes": 60,
+  "promo_lead": "Find winning TikTok Shop products with AI",
+  "promo_url": "Start free at tikprofitpro.shop"
 }
