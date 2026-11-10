@@ -61,5 +61,14 @@
     "approved": true,
     "posted_at": "2026-11-10T05:06:29+05:00",
     "facebook_id": "1458101140714852_122104707231538117"
+  },
+  {
+    "id": "3pl-08-stock-ginti",
+    "hook": "Stock ki ginti sahi, sales sahi.",
+    "lesson": "Galat inventory ka matlab out-of-stock par order ya zyada stock mein phansa paisa. Stock ki tracking zaroori hai.",
+    "caption": "Agar stock ki ginti galat ho, to do masle aate hain: ya to aap woh item bech dete hain jo mojood nahi, ya zyada stock mein paisa phans jata hai.\n\nWarehouse par stock aate hi ginna aur phir har order par update karna in masalon se bachata hai.\n\n💡 Sahi inventory sahi faislon ki buniyad hai.\n\nKya aap ko apne stock ki exact ginti maloom hai? 👇\n\n#3PL #UKWarehouse #PickPackShip #Ecommerce #PakistanEcommerce",
+    "approved": true,
+    "posted_at": "2026-11-10T17:22:27+05:00",
+    "facebook_id": "1458101140714852_122105290275538117"
   }
 ]
