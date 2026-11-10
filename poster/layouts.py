@@ -1,4 +1,4 @@
-"""Data-card layouts: before_after, big_number, story.
+"""Data-card layouts: before_after, big_number, story, steps, checklist.
 
 A post picks one with "layout". Posts without a layout, or whose layout fails, use the classic
 render() in render.py, so nothing breaks. Brand colours come from profile.json:
@@ -50,6 +50,21 @@ def wrap(draw, text, f, max_w):
             cur = word
     lines.append(cur)
     return lines
+
+
+def luminance(rgb):
+    def ch(c):
+        c = c / 255
+        return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = rgb[:3]
+    return 0.2126 * ch(r) + 0.7152 * ch(g) + 0.0722 * ch(b)
+
+
+def on_hot(hot):
+    """(label, value, sub) colours for text drawn on the highlight colour."""
+    if luminance(hot) > 0.3:
+        return (10, 16, 34, 235), INK, (24, 30, 52, 235)
+    return (255, 255, 255, 235), WHITE, (255, 255, 255, 230)
 
 
 def lerp(a, b, t):
@@ -141,8 +156,9 @@ def stat_card(img, box, stat, brand, highlighted, value_size, tall=False):
     x0, y0, x1, y1 = box
     hot = tuple(brand["accent"])
     if highlighted:
-        gradient_box(img, box, hot, tuple(int(c * 0.72) for c in hot))
-        label_c, value_c, sub_c = (255, 255, 255, 235), WHITE, (255, 255, 255, 230)
+        dark = luminance(hot) > 0.3
+        gradient_box(img, box, hot, tuple(int(c * (0.86 if dark else 0.72)) for c in hot))
+        label_c, value_c, sub_c = on_hot(hot)
     else:
         glass(img, box)
         label_c, value_c, sub_c = SOFT, WHITE, SOFT
@@ -292,7 +308,78 @@ def layout_story(post, brand, out, seed):
     return finish(img, post, brand, y, out)
 
 
-LAYOUTS = {"big_number": layout_big_number, "before_after": layout_before_after, "story": layout_story}
+def badge(img, cx, cy, r, text, fill, ink):
+    ov = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(ov).ellipse([cx - r, cy - r, cx + r, cy + r], fill=tuple(fill) + (255,))
+    img.alpha_composite(ov)
+    d = ImageDraw.Draw(img)
+    f = font(FONT_BOLD, int(r * 1.0))
+    tw = d.textlength(text, font=f)
+    d.text((cx - tw / 2, cy - r * 0.78), text, font=f, fill=ink)
+
+
+def layout_steps(post, brand, out, seed):
+    cool, hot = tuple(brand["secondary"]), tuple(brand["accent"])
+    img = background(seed, cool, hot)
+    y = header(img, brand, post["hook"])
+    steps = post["steps"][:4]
+    row_h, gap = (164, 18) if len(steps) <= 3 else (126, 14)
+    numbered = post.get("numbered", True)
+    for i, st in enumerate(steps):
+        last = i == len(steps) - 1 and post.get("highlight_last", True)
+        box = [MARGIN, y, W - MARGIN, y + row_h]
+        if last:
+            dark = luminance(hot) > 0.3
+            gradient_box(img, box, hot, tuple(int(c * (0.86 if dark else 0.72)) for c in hot), radius=28)
+            title_c, text_c = on_hot(hot)[1], on_hot(hot)[2]
+            badge_fill, badge_ink = ((10, 16, 34), WHITE) if dark else ((255, 255, 255), hot + (255,))
+        else:
+            glass(img, box, 28)
+            title_c, text_c, badge_fill, badge_ink = WHITE, SOFT, cool, INK
+        mid = y + row_h / 2
+        badge(img, MARGIN + 62, mid, 36, str(i + 1) if numbered else ">", badge_fill, badge_ink)
+        d = ImageDraw.Draw(img)
+        tx, tw_max = MARGIN + 126, W - 2 * MARGIN - 160
+        ts = fit(d, st["title"], FONT_BOLD, tw_max, 38, 28)
+        lines = wrap(d, st["text"], font(FONT_REG, 27), tw_max)[:2]
+        block = int(ts * 1.25) + len(lines) * 34
+        ty = mid - block / 2
+        d.text((tx, ty), st["title"], font=font(FONT_BOLD, ts), fill=title_c)
+        for k, ln in enumerate(lines):
+            d.text((tx, ty + int(ts * 1.25) + k * 34), ln, font=font(FONT_REG, 27), fill=text_c)
+        y += row_h + gap
+    y = takeaway(img, post["takeaway"], post.get("accent_word"), cool, y + 12)
+    return finish(img, post, brand, y, out)
+
+
+def layout_checklist(post, brand, out, seed):
+    cool = tuple(brand["secondary"])
+    img = background(seed, cool, tuple(brand["accent"]))
+    y = header(img, brand, post["hook"])
+    items = post["items"][:6]
+    two_col = len(items) > 4
+    cw = (W - 2 * MARGIN - GAP) // 2 if two_col else W - 2 * MARGIN
+    ch = 132 if two_col else 140
+    f = font(FONT_MED, 28)
+    d = ImageDraw.Draw(img)
+    rows = (len(items) + 1) // 2 if two_col else len(items)
+    for i, text in enumerate(items):
+        col, row = (i % 2, i // 2) if two_col else (0, i)
+        x0, y0 = MARGIN + col * (cw + GAP), y + row * (ch + 16)
+        glass(img, [x0, y0, x0 + cw, y0 + ch], 26)
+        badge(img, x0 + 52, y0 + ch / 2, 30, str(i + 1), cool, INK)
+        d = ImageDraw.Draw(img)
+        lines = wrap(d, text, f, cw - 120)[:3]
+        ty = y0 + ch / 2 - len(lines) * 18
+        for k, ln in enumerate(lines):
+            d.text((x0 + 100, ty + k * 36), ln, font=f, fill=WHITE)
+    y += rows * (ch + 16) + 14
+    y = takeaway(img, post["takeaway"], post.get("accent_word"), cool, y)
+    return finish(img, post, brand, y, out)
+
+
+LAYOUTS = {"big_number": layout_big_number, "before_after": layout_before_after, "story": layout_story,
+           "steps": layout_steps, "checklist": layout_checklist}
 
 
 def render_post(post, brand, out_path, seed=0, strict=False, log=print):
