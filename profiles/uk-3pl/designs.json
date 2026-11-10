@@ -1,0 +1,247 @@
+{
+  "3pl-01-kya-hai": {
+    "layout": "steps",
+    "hook": "3PL kya hota hai?",
+    "steps": [
+      {
+        "title": "Aap stock bhejte hain",
+        "text": "Apna stock UK warehouse mein pahunchayein."
+      },
+      {
+        "title": "Order aata hai",
+        "text": "Customer aap ke store ya platform se order karta hai."
+      },
+      {
+        "title": "Hum pick, pack, ship karte hain",
+        "text": "Warehouse team order tayyar karke customer ko bhej deti hai."
+      }
+    ],
+    "takeaway": "Aap business barhaein, packing hum sambhalein.",
+    "accent_word": "business",
+    "source_line": ""
+  },
+  "3pl-02-pick-pack-ship": {
+    "layout": "steps",
+    "hook": "Pick, Pack, Ship: 3 simple steps.",
+    "steps": [
+      {
+        "title": "Pick",
+        "text": "Shelf se sahi item uthana."
+      },
+      {
+        "title": "Pack",
+        "text": "Item ko mehfooz packing mein rakh kar label lagana."
+      },
+      {
+        "title": "Ship",
+        "text": "Parcel courier ke hawale karna."
+      }
+    ],
+    "takeaway": "Teeno sahi hon to customer khush.",
+    "accent_word": "khush",
+    "source_line": ""
+  },
+  "3pl-03-uk-se-uk": {
+    "layout": "before_after",
+    "hook": "UK customers ke liye UK se ship karein.",
+    "stats": [
+      {
+        "label": "Bahar se parcel",
+        "value": "Lamba",
+        "sub": "transit aur customs ka intezar ho sakta hai"
+      },
+      {
+        "label": "UK warehouse se",
+        "value": "Tez",
+        "sub": "local delivery, aam taur par"
+      }
+    ],
+    "callout": {
+      "lead": "Customer ka bharosa.",
+      "text": "UK ke andar se delivery customer ko wohi tajurba deti hai jo kisi UK seller se milta hai."
+    },
+    "takeaway": "Tez delivery, mazboot bharosa.",
+    "accent_word": "bharosa",
+    "source_line": ""
+  },
+  "3pl-04-bulk-stock": {
+    "layout": "before_after",
+    "hook": "Bulk mein stock bhejein, kharcha kam karein.",
+    "stats": [
+      {
+        "label": "Har parcel alag bhejna",
+        "value": "Mehnga",
+        "sub": "har order par international shipping"
+      },
+      {
+        "label": "Bulk shipment ek dafa",
+        "value": "Sasta",
+        "sub": "aam taur par per-unit kharcha kam"
+      }
+    ],
+    "callout": {
+      "lead": "Seedha hisaab.",
+      "text": "Stock ek dafa UK warehouse tak pahunchayein, phir har order wahin se local ship hota hai."
+    },
+    "takeaway": "Ek bulk shipment, bohat se orders.",
+    "accent_word": "bulk",
+    "source_line": ""
+  },
+  "3pl-05-slow-delivery": {
+    "layout": "story",
+    "hook": "Slow delivery = lost customer.",
+    "callout": {
+      "lead": "Late parcel matlab shikayat.",
+      "text": "Negative review aur refund ka khatra barh jata hai. Tez fulfillment aap ki reputation ka hissa hai."
+    },
+    "takeaway": "Tez delivery, mazboot reputation.",
+    "accent_word": "reputation",
+    "source_line": ""
+  },
+  "3pl-06-returns": {
+    "layout": "story",
+    "hook": "Returns ko asaan banayein.",
+    "callout": {
+      "lead": "Returns ecommerce ka hissa hain.",
+      "text": "UK address par returns aayein to process saaf aur tez rehta hai, aur customer ko jawab jaldi milta hai."
+    },
+    "takeaway": "Asaan returns, mazboot bharosa.",
+    "accent_word": "bharosa",
+    "source_line": ""
+  },
+  "3pl-07-khud-packing": {
+    "layout": "checklist",
+    "hook": "Khud packing kab band karein?",
+    "items": [
+      "Orders late ja rahe hon",
+      "Galat item ya address ki galtiyan barh rahi hon",
+      "Aap ka poora din packing aur courier mein guzre"
+    ],
+    "takeaway": "In mein se aik bhi ho? 3PL ka waqt hai.",
+    "accent_word": "3PL",
+    "source_line": ""
+  },
+  "3pl-08-stock-ginti": {
+    "layout": "before_after",
+    "hook": "Stock ki ginti sahi, sales sahi.",
+    "stats": [
+      {
+        "label": "Galat stock ginti",
+        "value": "Nuqsan",
+        "sub": "out-of-stock par order ya zyada stock mein phansa paisa"
+      },
+      {
+        "label": "Sahi stock ginti",
+        "value": "Control",
+        "sub": "sahi faisle aur sahi reorder"
+      }
+    ],
+    "callout": {
+      "lead": "Har order par update.",
+      "text": "Warehouse par stock aate hi ginna aur har order par update karna in masalon se bachata hai."
+    },
+    "takeaway": "Sahi inventory, sahi faisle.",
+    "accent_word": "faisle",
+    "source_line": ""
+  },
+  "3pl-09-uk-warehouse-cta": {
+    "layout": "story",
+    "hook": "Apna UK warehouse partner dhoond rahe hain?",
+    "callout": {
+      "lead": "UK warehouse, pick, pack aur ship.",
+      "text": "Pakistan aur UK ke ecommerce businesses ke liye. Aap stock bhejein, baqi fulfillment hum sambhal lenge."
+    },
+    "takeaway": "Aap business barhaein, parcels hum bhej dein.",
+    "accent_word": "business",
+    "source_line": ""
+  },
+  "3pl-10-packaging": {
+    "layout": "story",
+    "hook": "Packaging bhi aap ki brand hai.",
+    "callout": {
+      "lead": "Pehla asal tajurba.",
+      "text": "Mazboot packing se damage kam hota hai, aur saaf suthri packing se customer ko aap ki seriousness nazar aati hai."
+    },
+    "takeaway": "Packaging par thori tawajjo, bara farq.",
+    "accent_word": "farq",
+    "source_line": ""
+  },
+  "3pl-11-chunne-se-pehle": {
+    "layout": "checklist",
+    "hook": "3PL chunne se pehle 6 sawal poochein.",
+    "items": [
+      "Pricing kaise banti hai?",
+      "Storage fee kitni aur kaise lagti hai?",
+      "Stock receive karne mein kitna waqt lagta hai?",
+      "Returns kaise handle hote hain?",
+      "Galti ho jaye to zimmedari kis ki?",
+      "Rabta kis tarah hoga?"
+    ],
+    "takeaway": "Saaf jawab, baad mein koi hairani nahi.",
+    "accent_word": "Saaf",
+    "source_line": ""
+  },
+  "3pl-12-multi-platform": {
+    "layout": "steps",
+    "hook": "Ek stock, kai platforms.",
+    "numbered": false,
+    "highlight_last": false,
+    "steps": [
+      {
+        "title": "Amazon",
+        "text": "Orders ek hi warehouse stock se ship ho sakte hain."
+      },
+      {
+        "title": "TikTok Shop",
+        "text": "Wohi stock, alag channel, wohi fulfillment."
+      },
+      {
+        "title": "Shopify",
+        "text": "Apne store ke orders bhi usi jagah se."
+      }
+    ],
+    "takeaway": "Ek jagah stock, kai jagah sales.",
+    "accent_word": "sales",
+    "source_line": ""
+  },
+  "3pl-13-uk-black-friday": {
+    "layout": "big_number",
+    "hook": "UK Black Friday: record sales.",
+    "stats": [
+      {
+        "label": "Items har second, UK Black Friday 2025",
+        "value": "27",
+        "sub": "TikTok Shop UK ke mutabiq platform ka record"
+      },
+      {
+        "label": "Naye sellers",
+        "value": "+200%",
+        "sub": "October se join hue aur Black Friday par bike"
+      }
+    ],
+    "takeaway": "Peak season se pehle stock tayyar rakhein.",
+    "accent_word": "stock",
+    "source_line": "Source: TikTok newsroom, UK (company-reported)"
+  },
+  "3pl-14-pakistan-sellers": {
+    "layout": "steps",
+    "hook": "Pakistan se UK mein bechna chahte hain?",
+    "steps": [
+      {
+        "title": "Product Pakistan se",
+        "text": "Aap apna product tayyar karte hain."
+      },
+      {
+        "title": "Bulk shipment UK warehouse tak",
+        "text": "Stock ek dafa pahunch jata hai."
+      },
+      {
+        "title": "UK customers ko local delivery",
+        "text": "Tez delivery aur asaan returns, UK seller jaisa tajurba."
+      }
+    ],
+    "takeaway": "Product Pakistan se, fulfillment UK se.",
+    "accent_word": "fulfillment",
+    "source_line": ""
+  }
+}

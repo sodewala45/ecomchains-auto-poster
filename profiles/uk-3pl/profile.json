@@ -14,5 +14,7 @@
     120
   ],
   "posts_per_day": 3,
-  "min_gap_minutes": 60
+  "min_gap_minutes": 60,
+  "promo_lead": "Apna stock bhejein, baqi hum sambhal lenge.",
+  "promo_url": "Details ke liye inbox karein"
 }
