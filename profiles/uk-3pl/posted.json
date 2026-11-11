@@ -125,5 +125,34 @@
     "source_line": "",
     "posted_at": "2026-11-11T22:31:30+05:00",
     "facebook_id": "1458101140714852_122106888045538117"
+  },
+  {
+    "id": "3pl-12-multi-platform",
+    "hook": "Ek stock, kai platforms.",
+    "lesson": "Amazon, TikTok Shop, Shopify: ek hi warehouse stock se alag alag channels par bechna asaan ho sakta hai.",
+    "caption": "Aaj kal bohat se sellers ek se zyada platform par bechte hain: Amazon, TikTok Shop, Shopify aur doosre.\n\nJab stock ek hi warehouse mein ho, to alag alag channels ke orders ek hi jagah se ship karna asaan ho sakta hai.\n\n💡 Ek jagah stock, kai jagah sales.\n\nAap kis kis platform par bechte hain? 👇\n\n#3PL #UKWarehouse #PickPackShip #Ecommerce #PakistanEcommerce",
+    "approved": true,
+    "layout": "steps",
+    "numbered": false,
+    "highlight_last": false,
+    "steps": [
+      {
+        "title": "Amazon",
+        "text": "Orders ek hi warehouse stock se ship ho sakte hain."
+      },
+      {
+        "title": "TikTok Shop",
+        "text": "Wohi stock, alag channel, wohi fulfillment."
+      },
+      {
+        "title": "Shopify",
+        "text": "Apne store ke orders bhi usi jagah se."
+      }
+    ],
+    "takeaway": "Ek jagah stock, kai jagah sales.",
+    "accent_word": "sales",
+    "source_line": "",
+    "posted_at": "2026-11-12T03:36:04+05:00",
+    "facebook_id": "1458101140714852_122107169625538117"
   }
 ]

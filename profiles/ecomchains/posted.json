@@ -147,5 +147,36 @@
     ],
     "posted_at": "2026-11-11T22:31:30+05:00",
     "facebook_id": "116391599989538_1543485857798910"
+  },
+  {
+    "id": "tt-bf-2024-100m",
+    "hook": "A $100M day for TikTok Shop sellers.",
+    "lesson": "TikTok Shop recorded over $100M in US sales on Black Friday 2024, and a third of purchases went to small businesses. Lesson: holidays are huge.",
+    "caption": "TikTok Shop reported more than $100 million in US sales on Black Friday 2024, with shopper numbers up 165% year over year across Black Friday and Cyber Monday.\n\nAbout a third of purchases during the campaign supported small and medium-sized businesses.\n\n💡 The lesson: the biggest shopping days of the year can bring a huge share of your annual sales.\n\nWhat would you sell if you had one week with this much traffic? 👇\n\n#TikTokShop #TikTokShopSeller #Ecommerce #StartupStories",
+    "source": "https://tech.co/news/tiktok-record-sales-100m-black-friday",
+    "approved": true,
+    "layout": "big_number",
+    "takeaway": "Peak days reward the prepared.",
+    "accent_word": "prepared",
+    "source_line": "Source: Tech.co (company-reported)",
+    "stats": [
+      {
+        "label": "US sales in one day, Black Friday 2024",
+        "value": "$100M+",
+        "sub": "reported by TikTok"
+      },
+      {
+        "label": "Shoppers vs a year earlier",
+        "value": "+165%",
+        "sub": "Black Friday to Cyber Monday"
+      },
+      {
+        "label": "Purchases from small and mid-size businesses",
+        "value": "~1/3",
+        "sub": "of the campaign's purchases"
+      }
+    ],
+    "posted_at": "2026-11-12T03:36:04+05:00",
+    "facebook_id": "116391599989538_1543689584445204"
   }
 ]
