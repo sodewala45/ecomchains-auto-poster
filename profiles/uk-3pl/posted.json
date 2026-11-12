@@ -180,5 +180,32 @@
     "source_line": "Source: TikTok newsroom, UK (company-reported)",
     "posted_at": "2026-11-12T17:25:19+05:00",
     "facebook_id": "1458101140714852_122107826697538117"
+  },
+  {
+    "id": "3pl-14-pakistan-sellers",
+    "hook": "Pakistan se UK mein bechna chahte hain?",
+    "lesson": "UK warehouse se local delivery customer ko wohi tajurba deti hai jo kisi UK seller se milta hai. Stock bhejein, baqi hum sambhalte hain.",
+    "caption": "Agar aap Pakistan mein hain aur UK market mein bechna chahte hain, to sab se bara sawal delivery ka hota hai.\n\nUK warehouse se local ship karne se customer ko wohi tajurba milta hai jo kisi UK seller se milta hai: tez delivery, asaan returns aur bharosa.\n\n💡 Product Pakistan se, fulfillment UK se.\n\nDetails ke liye hamein inbox karein. 📩\n\nKya aap UK market mein bechne ka soch rahe hain? 👇\n\n#3PL #UKWarehouse #PickPackShip #Ecommerce #PakistanEcommerce",
+    "approved": true,
+    "layout": "steps",
+    "steps": [
+      {
+        "title": "Product Pakistan se",
+        "text": "Aap apna product tayyar karte hain."
+      },
+      {
+        "title": "Bulk shipment UK warehouse tak",
+        "text": "Stock ek dafa pahunch jata hai."
+      },
+      {
+        "title": "UK customers ko local delivery",
+        "text": "Tez delivery aur asaan returns, UK seller jaisa tajurba."
+      }
+    ],
+    "takeaway": "Product Pakistan se, fulfillment UK se.",
+    "accent_word": "fulfillment",
+    "source_line": "",
+    "posted_at": "2026-11-12T22:47:27+05:00",
+    "facebook_id": "1458101140714852_122108110959538117"
   }
 ]

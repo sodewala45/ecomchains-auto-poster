@@ -209,5 +209,36 @@
     ],
     "posted_at": "2026-11-12T17:25:19+05:00",
     "facebook_id": "116391599989538_1544293674384795"
+  },
+  {
+    "id": "tt-small-brands-discovery",
+    "hook": "Shoppers are finding small brands.",
+    "lesson": "TikTok says 72% of brands shoppers discovered on TikTok Shop were small businesses, and 58% of those shoppers later bought. Lesson: discovery is the edge.",
+    "caption": "According to figures TikTok shared in 2026, about 72% of the brands shoppers discovered on TikTok Shop over the past year were small businesses earning under $15 million a year.\n\nAbout 58% of the people who discovered a small business there went on to buy from it on the platform.\n\n💡 The lesson: on this platform, being discovered often leads to a sale.\n\nHow do new customers find your products today? 👇\n\n#TikTokShop #TikTokShopSeller #Ecommerce #StartupStories",
+    "source": "https://www.ecomcrew.com/tiktok-shop-small-business-sales-jumped-66-in-2025-as-the-platform-outpaces-amazon-for-product-discovery/",
+    "approved": true,
+    "layout": "big_number",
+    "takeaway": "On TikTok Shop, discovery drives sales.",
+    "accent_word": "discovery",
+    "source_line": "Source: EcomCrew (TikTok data)",
+    "stats": [
+      {
+        "label": "Brands shoppers discovered that were small",
+        "value": "72%",
+        "sub": "over the past year, per TikTok"
+      },
+      {
+        "label": "Of those shoppers who later bought",
+        "value": "58%",
+        "sub": "from the small business they found"
+      },
+      {
+        "label": "TikTok's definition of small",
+        "value": "<$15M",
+        "sub": "in annual revenue"
+      }
+    ],
+    "posted_at": "2026-11-12T22:47:27+05:00",
+    "facebook_id": "116391599989538_1544629674351195"
   }
 ]
