@@ -271,5 +271,35 @@
     ],
     "posted_at": "2026-11-13T03:10:43+05:00",
     "facebook_id": "116391599989538_1544819464332216"
+  },
+  {
+    "id": "tt-canvas-origin",
+    "hook": "100 bottles. Sold out in one night.",
+    "lesson": "Stormi Steele sold just over 100 bottles of her first product on Facebook in 2015 and sold out that night. Lesson: start small, listen to demand.",
+    "caption": "Before the record-breaking TikTok lives, Canvas Beauty founder Stormi Steele sold just over 100 bottles of her first product on Facebook in 2015, according to Black Enterprise. They sold out that same night.\n\nThe brand reportedly made about $50,000 in its first month and passed $1 million within a year.\n\n💡 The lesson: you don't need a big launch. You need a product people want and a way to reach them.\n\nWhat is your first 100 customers plan? 👇\n\n#TikTokShop #TikTokShopSeller #Ecommerce #StartupStories",
+    "source": "https://www.blackenterprise.com/belle-collective-stormi-steele-canvas-beauty-brand/",
+    "approved": true,
+    "layout": "before_after",
+    "takeaway": "Start small. Let demand lead.",
+    "accent_word": "demand",
+    "source_line": "Source: Black Enterprise",
+    "stats": [
+      {
+        "label": "First night, on Facebook (2015)",
+        "value": "100+",
+        "sub": "bottles of her first product"
+      },
+      {
+        "label": "Within a year",
+        "value": "$1M+",
+        "sub": "in sales, per Black Enterprise"
+      }
+    ],
+    "callout": {
+      "lead": "Stormi Steele, Canvas Beauty.",
+      "text": "Years before the record-breaking TikTok lives, she started small, sold out, and let demand lead."
+    },
+    "posted_at": "2026-11-13T16:59:58+05:00",
+    "facebook_id": "116391599989538_1545487887598707"
   }
 ]
