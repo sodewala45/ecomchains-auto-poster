@@ -36,6 +36,8 @@ EMPTY_STATE = {"last_id": None, "last_date": None, "posted_today": 0, "last_time
 CONTENT_BLOCK_CODES = {368, 506}
 # If this many posts in a row are blocked, the Page itself may be restricted: stop posting.
 MAX_BLOCKED_IN_ROW = 2
+# Warn when this many approved posts (or fewer) are left. Override with "low_queue_warning" in profile.json.
+LOW_QUEUE_DEFAULT = 5
 
 
 def error_code(e):
@@ -46,6 +48,12 @@ def error_code(e):
 
 def log(msg):
     print(f"{datetime.now(TZ):%Y-%m-%d %H:%M:%S}  {msg}", flush=True)
+
+
+def warn(msg):
+    """Log a warning and show it as a yellow banner on the GitHub run page. The run stays green."""
+    log(msg)
+    print(f"::warning::{msg}", flush=True)
 
 
 def load_json(path, default=None):
@@ -115,10 +123,13 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
             'then set "blocked_streak" to 0 in state.json to resume.')
         return False
     queue_mode = profile.get("mode", "queue") == "queue"
+    left = sum(1 for p in posts if p.get("approved", True))
+    if 0 < left <= profile.get("low_queue_warning", LOW_QUEUE_DEFAULT):
+        warn(f"[{name}] LOW QUEUE: only {left} approved post(s) left. Add more stories soon.")
     post = pick_next(posts, None if queue_mode else state.get("last_id"))
     if post is None:
-        log(f"[{name}] QUEUE EMPTY: no approved posts left in posts.json. Add more stories.")
-        return False
+        warn(f"[{name}] QUEUE EMPTY: no approved posts left in posts.json, nothing posted. Add more stories.")
+        return True
 
     today = now.date().isoformat()
     image = render_post(post, profile, OUT / f"{name}_{today}_{post['id']}.jpg",
