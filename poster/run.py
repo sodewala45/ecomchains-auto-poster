@@ -15,6 +15,7 @@ Credentials come from the PROFILES_SECRETS environment variable (a GitHub secret
 """
 import json
 import os
+import re
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -28,7 +29,19 @@ ROOT = Path(__file__).resolve().parent.parent
 PROFILES = ROOT / "profiles"
 OUT = ROOT / "out"
 TZ = ZoneInfo("Asia/Karachi")
-EMPTY_STATE = {"last_id": None, "last_date": None, "posted_today": 0, "last_time": None}
+EMPTY_STATE = {"last_id": None, "last_date": None, "posted_today": 0, "last_time": None,
+               "blocked_streak": 0}
+# Facebook error codes meaning "this specific post is spam / a duplicate". Retrying the same
+# post only makes it worse, so the post is switched off (approved=false) and the queue moves on.
+CONTENT_BLOCK_CODES = {368, 506}
+# If this many posts in a row are blocked, the Page itself may be restricted: stop posting.
+MAX_BLOCKED_IN_ROW = 2
+
+
+def error_code(e):
+    """Facebook error code inside a GraphError message, or None."""
+    m = re.search(r'"code"\s*:\s*(\d+)', str(e))
+    return int(m.group(1)) if m else None
 
 
 def log(msg):
@@ -88,11 +101,19 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
     posts = [{**p, **designs.get(p["id"], {})} for p in raw_posts]
     state = {**EMPTY_STATE, **(load_json(pdir / "state.json", {}) or {})}
     name = profile["name"]
+    if profile.get("paused"):
+        log(f"[{name}] paused in profile.json, skipping")
+        return True
 
     ok, reason = decide(state, profile, now, force or dry_run)
     if not ok:
         log(f"[{name}] skipped: {reason}")
         return True
+    if not dry_run and state.get("blocked_streak", 0) >= MAX_BLOCKED_IN_ROW:
+        log(f"[{name}] STOPPED: {MAX_BLOCKED_IN_ROW} posts in a row were blocked by Facebook. "
+            "The Page may be restricted. Check Page Status in Meta Business Suite, "
+            'then set "blocked_streak" to 0 in state.json to resume.')
+        return False
     queue_mode = profile.get("mode", "queue") == "queue"
     post = pick_next(posts, None if queue_mode else state.get("last_id"))
     if post is None:
@@ -115,7 +136,17 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
         fb = graph.upload_photo(creds["page_id"], creds["page_token"], image, post["caption"])
     except graph.GraphError as e:
         log(f"[{name}] Facebook FAILED for '{post['id']}': {e}")
-        return False  # state not advanced, so the next run retries the same post
+        if error_code(e) in CONTENT_BLOCK_CODES:
+            # A spam/duplicate block is about this post: switch it off so it cannot block the queue.
+            for p in raw_posts:
+                if p["id"] == post["id"]:
+                    p["approved"] = False
+                    p["blocked_reason"] = f"Facebook error {error_code(e)} on {now:%Y-%m-%d}"
+            write_json(pdir / "posts.json", raw_posts)
+            state["blocked_streak"] = state.get("blocked_streak", 0) + 1
+            write_json(pdir / "state.json", state)
+            log(f"[{name}] '{post['id']}' switched off (approved=false). The next run uses the next post.")
+        return False  # other errors (for example an expired token) retry the same post
     photo_id = fb.get("id")
     log(f"[{name}] Facebook posted '{post['id']}' ({fb.get('post_id') or photo_id})")
 
@@ -134,6 +165,7 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
         last_date=today,
         posted_today=(state["posted_today"] if state["last_date"] == today else 0) + 1,
         last_time=now.isoformat(timespec="seconds"),
+        blocked_streak=0,
     )
     write_json(pdir / "state.json", state)
     if queue_mode:
