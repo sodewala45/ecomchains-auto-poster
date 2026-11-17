@@ -319,5 +319,31 @@
     },
     "posted_at": "2026-11-17T13:22:07+05:00",
     "facebook_id": "116391599989538_1549845797162916"
+  },
+  {
+    "id": "tt-uk-27-per-second",
+    "hook": "27 items a second on UK Black Friday.",
+    "lesson": "TikTok Shop UK sold 27 items every second on Black Friday 2025, a platform record, with 200% more new sellers. Lesson: new sellers can win.",
+    "caption": "TikTok Shop UK says it sold 27 items every second on Black Friday 2025 and recorded its highest-ever sales on the platform there.\n\nIt also reported a 200% increase in new sellers joining from October and generating sales during the Black Friday and Cyber Monday period.\n\n💡 The lesson: new sellers are not too late. The platform keeps growing and rewarding people who start.\n\nWhat is stopping you from opening your shop this month? 👇\n\n#TikTokShop #TikTokShopSeller #Ecommerce #StartupStories",
+    "source": "https://newsroom.tiktok.com/tiktok-shop-uk-breaks-record-with-highest-sales-on-the-platform-ever-this-black-friday?lang=en-GB",
+    "approved": true,
+    "layout": "big_number",
+    "takeaway": "New sellers are not too late.",
+    "accent_word": "late",
+    "source_line": "Source: TikTok newsroom, UK (company-reported)",
+    "stats": [
+      {
+        "label": "Items sold every second, UK Black Friday 2025",
+        "value": "27",
+        "sub": "a platform record, per TikTok Shop UK"
+      },
+      {
+        "label": "New sellers joining from October",
+        "value": "+200%",
+        "sub": "and selling during Black Friday weekend"
+      }
+    ],
+    "posted_at": "2026-11-17T17:57:27+05:00",
+    "facebook_id": "116391599989538_1550044307143065"
   }
 ]
