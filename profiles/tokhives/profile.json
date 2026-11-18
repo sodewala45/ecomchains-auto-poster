@@ -1,0 +1,20 @@
+{
+  "name": "tokhives",
+  "display_name": "Tokhives",
+  "kicker": "TikTok Shop growth",
+  "footer": "@tokhives",
+  "handle": "@tokhives",
+  "accent": [
+    108,
+    124,
+    255
+  ],
+  "secondary": [
+    45,
+    212,
+    191
+  ],
+  "posts_per_day": 1,
+  "min_gap_minutes": 60,
+  "mode": "queue"
+}

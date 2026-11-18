@@ -1,0 +1,126 @@
+{
+  "tk-14": {
+    "layout": "hook",
+    "label": "Black Friday",
+    "headline": "Last year shoppers started early. {{“Fake Friday” matched the 2024 record day.}}",
+    "sub": "TikTok Shop UK, the week before Black Friday 2025.",
+    "source_line": "Source: TikTok newsroom, 3 Dec 2025"
+  },
+  "tk-01": {
+    "layout": "hook",
+    "label": "A quick test",
+    "headline": "Pause your ads for a week. If sales stop, {{you’re renting your growth.}}",
+    "sub": "Not a reason to panic. A reason to build a second lever."
+  },
+  "tk-02": {
+    "layout": "hook",
+    "label": "Ads",
+    "headline": "With ads, {{you pay before anyone buys.}}",
+    "sub": "You spend first, then hope the views turn into sales."
+  },
+  "tk-08": {
+    "layout": "hook",
+    "label": "Survey",
+    "headline": "{{70%}} of TikTok Shop shoppers surveyed have bought something a creator recommended.",
+    "sub": "GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop.",
+    "source_line": "Source: GlobalData via EcomCrew, May 2026"
+  },
+  "tk-05": {
+    "layout": "hook",
+    "label": "The catch",
+    "headline": "Commission isn’t free. {{It comes out of your margin.}}",
+    "sub": "Set the rate from your numbers, not from a guess."
+  },
+  "tk-09": {
+    "layout": "hook",
+    "label": "Discovery",
+    "headline": "{{72%}} of the brands shoppers discovered on TikTok Shop were small businesses.",
+    "sub": "Under $15M a year. About 58% of shoppers who found one went on to buy.",
+    "source_line": "Source: GlobalData via EcomCrew, May 2026"
+  },
+  "tk-06": {
+    "layout": "hook",
+    "label": "Do the math",
+    "headline": "What’s left after {{one affiliate sale?}}",
+    "sub": "If that number is too thin, the rate is too high.",
+    "items": [
+      "Selling price",
+      "Product cost",
+      "Platform fee",
+      "Shipping and packaging",
+      "Creator commission",
+      "What’s actually left"
+    ],
+    "marks": [
+      "+",
+      "−",
+      "−",
+      "−",
+      "−",
+      "="
+    ]
+  },
+  "tk-10": {
+    "layout": "hook",
+    "label": "Discovery",
+    "headline": "67% of shoppers surveyed go to TikTok Shop to find new products. {{Amazon: 57%.}}",
+    "sub": "Survey commissioned by TikTok Shop. Self-reported, US only.",
+    "source_line": "Source: GlobalData via EcomCrew, May 2026"
+  },
+  "tk-13": {
+    "layout": "hook",
+    "label": "A rule of thumb",
+    "headline": "{{5 signs}} your shop leans too hard on ads",
+    "sub": "Not a diagnosis. A prompt to look closer.",
+    "items": [
+      "Sales drop the day ads pause",
+      "You can’t name your top 5 creators",
+      "Almost all revenue comes from one channel",
+      "No affiliate sales yet",
+      "More ad spend is your only way to grow"
+    ],
+    "numbered": true
+  },
+  "tk-12": {
+    "layout": "hook",
+    "label": "Before the spike",
+    "headline": "One viral candle video. {{600%+ growth, 20+ staff, a warehouse in the works.}}",
+    "sub": "Mississippi Candle Company, as reported by EcomCrew.",
+    "source_line": "Source: EcomCrew, May 2026"
+  },
+  "tk-07": {
+    "layout": "hook",
+    "label": "Your call",
+    "headline": "You set the commission rate. {{So set it on purpose.}}",
+    "sub": "On TikTok Shop, sellers choose the rate for their own products.",
+    "source_line": "Source: TikTok Shop seller help"
+  },
+  "tk-15": {
+    "layout": "hook",
+    "label": "The halo effect",
+    "headline": "Win on TikTok Shop, and {{other doors can open.}}",
+    "sub": "TikTok UK says success can lead to wholesale deals and retail listings.",
+    "source_line": "Source: Retail Gazette"
+  },
+  "tk-11": {
+    "layout": "hook",
+    "label": "Ads + creators",
+    "headline": "Running ads on a creator’s video? {{The commission can still apply.}}",
+    "sub": "Check how the Shop Ads commission rate is set on your products.",
+    "source_line": "Source: TikTok Ads Help Center"
+  },
+  "tk-03": {
+    "layout": "hook",
+    "label": "Commission",
+    "headline": "With creator commission, {{you pay when an order completes.}}",
+    "sub": "No completed order, no commission.",
+    "source_line": "Source: TikTok Shop seller guidance"
+  },
+  "tk-04": {
+    "layout": "hook",
+    "label": "Good to know",
+    "headline": "If the order is returned, {{the commission comes back.}}",
+    "sub": "A full return refunds all of it. A partial return refunds it for those items.",
+    "source_line": "Source: TikTok Shop seller guidance"
+  }
+}

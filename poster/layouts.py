@@ -1,4 +1,4 @@
-"""Data-card layouts: before_after, big_number, story, steps, checklist.
+"""Data-card layouts: before_after, big_number, story, steps, checklist, hook.
 
 A post picks one with "layout". Posts without a layout, or whose layout fails, use the classic
 render() in render.py, so nothing breaks. Brand colours come from profile.json:
@@ -6,9 +6,10 @@ render() in render.py, so nothing breaks. Brand colours come from profile.json:
   promo_lead / promo_url = the call-to-action card at the bottom
 """
 import random
+import re
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 from render import FONT_BOLD, FONT_MED, FONT_REG, H, MARGIN, W
 from render import render as render_classic
@@ -378,14 +379,200 @@ def layout_checklist(post, brand, out, seed):
     return finish(img, post, brand, y, out)
 
 
+# ---------------------------------------------------------------------------------------------
+# "hook" layout: dark photo-style card. Small label, big headline with highlighted words, one short
+# line underneath, optional list rows, source line at the bottom. Needs no promo_lead / promo_url.
+#   post fields: label, headline ("plain {{highlighted}} plain"), sub, items, marks, numbered,
+#                source_line, photo (optional file name inside the repo's photos/ folder)
+#   brand fields: display_name, kicker, handle (optional), secondary = highlight colour,
+#                 accent = second glow colour
+# ---------------------------------------------------------------------------------------------
+HK_M = 84
+HK_TOP = 250          # the text block never starts above this line
+HK_SOFT = (195, 201, 219)
+
+
+def _hk_runs(text):
+    out, hl = [], False
+    for tok in re.split(r"(\{\{|\}\})", text):
+        if tok == "{{":
+            hl = True
+        elif tok == "}}":
+            hl = False
+        else:
+            out += [(w, hl) for w in tok.split()]
+    return out
+
+
+def _hk_wrap(d, runs, f, max_w):
+    sp = d.textlength(" ", font=f)
+    lines, cur, w = [], [], 0.0
+    for word, hl in runs:
+        ww = d.textlength(word, font=f)
+        add = ww + (sp if cur else 0)
+        if cur and w + add > max_w:
+            lines.append(cur)
+            cur, w, add = [], 0.0, ww
+        cur.append((word, hl))
+        w += add
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def _hk_spaced(d, xy, text, f, fill, spacing):
+    x, y = xy
+    for ch in text:
+        d.text((x, y), ch, font=f, fill=fill)
+        x += d.textlength(ch, font=f) + spacing
+
+
+def _hk_background(seed, cool, hot, photo):
+    if photo:
+        im = ImageOps.fit(Image.open(photo).convert("RGB"), (W, H), centering=(0.5, 0.35))
+        return Image.blend(im, Image.new("RGB", (W, H), (0, 0, 0)), 0.22).convert("RGBA")
+    rng = random.Random(seed)
+    img = Image.new("RGB", (W, H))
+    d = ImageDraw.Draw(img)
+    for y in range(H):
+        d.line([(0, y), (W, y)], fill=lerp((15, 20, 38), (6, 8, 15), y / (H - 1)))
+    img = img.convert("RGBA")
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    g = ImageDraw.Draw(glow)
+    for col in (cool, hot, cool):
+        cx, cy, r = rng.randint(80, W - 80), rng.randint(120, 620), rng.randint(190, 330)
+        g.ellipse((cx - r, cy - r, cx + r, cy + r), fill=tuple(col) + (120,))
+    img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(95)))
+    lines = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lines)
+    for k in range(-H, W, 96):
+        ld.line([(k, 0), (k + H, H)], fill=(255, 255, 255, 9), width=2)
+    cx, cy, r = rng.randint(620, 980), rng.randint(200, 520), rng.randint(230, 340)
+    ld.ellipse((cx - r, cy - r, cx + r, cy + r), outline=tuple(cool) + (70,), width=3)
+    ld.ellipse((cx - r + 46, cy - r + 46, cx + r - 46, cy + r - 46), outline=(255, 255, 255, 28), width=2)
+    img.alpha_composite(lines)
+    return img
+
+
+def _hk_shade(img):
+    """Light at the top (for the handle), heavy from the middle down (for the text)."""
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    for y in range(H):
+        t = y / (H - 1)
+        if t < 0.14:
+            a = 110 * (1 - t / 0.14)
+        elif t < 0.30:
+            a = 0
+        else:
+            a = 238 * min(1.0, ((t - 0.30) / 0.42) ** 1.2)
+        d.line([(0, y), (W, y)], fill=(4, 6, 12, int(a)))
+    return Image.alpha_composite(img, ov)
+
+
+def layout_hook(post, brand, out, seed):
+    cool, hot = tuple(brand["secondary"]), tuple(brand["accent"])
+    photo = None
+    if post.get("photo"):
+        photo = Path(__file__).resolve().parent.parent / "photos" / post["photo"]
+        if not photo.exists():
+            raise FileNotFoundError(f"photo not found: {photo}")
+    img = _hk_shade(_hk_background(seed, cool, hot, photo))
+    d = ImageDraw.Draw(img)
+
+    # top bar: handle left, kicker right
+    d.text((HK_M, 84), brand.get("handle") or brand["display_name"], font=font(FONT_BOLD, 34), fill=WHITE)
+    ftag, tag = font(FONT_BOLD, 22), brand.get("kicker", "").upper()
+    tagw = sum(d.textlength(c, font=ftag) + 3 for c in tag)
+    _hk_spaced(d, (W - HK_M - tagw, 92), tag, ftag, HK_SOFT + (255,), 3)
+
+    # measure the text block from the bottom up
+    f_sub, f_lab, f_foot, f_item0 = font(FONT_MED, 40), font(FONT_BOLD, 31), font(FONT_MED, 27), 44
+    foot_y = H - 104
+    sub = post.get("sub") or ""
+    sub_lines = []
+    if sub:
+        sub_lines = [" ".join(w for w, _ in ln)
+                     for ln in _hk_wrap(d, [(w, False) for w in sub.split()], f_sub, W - 2 * HK_M)]
+    sub_h = len(sub_lines) * 56
+    items = post.get("items") or []
+    row_h = 92
+    items_h = len(items) * row_h + (14 if items else 0)
+    headline = post.get("headline") or post["hook"]
+    size = None
+    for s in (92, 84, 76, 70, 64, 58):
+        fh = font(FONT_BOLD, s)
+        lines = _hk_wrap(d, _hk_runs(headline), fh, W - 2 * HK_M)
+        hh = len(lines) * int(s * 1.13)
+        total = 44 + 26 + hh + (30 + items_h if items else 0) + (30 + sub_h if sub_lines else 0)
+        top_y = foot_y - 56 - total
+        if top_y >= HK_TOP and len(lines) <= 6:
+            size = s
+            break
+    if size is None:
+        raise LayoutOverflow(f"hook text does not fit: {headline[:50]}")
+    y = top_y
+
+    _hk_spaced(d, (HK_M, y), (post.get("label") or "").upper(), f_lab, cool + (255,), 4)
+    y += 44 + 26
+    sp = d.textlength(" ", font=fh)
+    for ln in lines:
+        x = HK_M
+        for word, hl in ln:
+            d.text((x, y), word, font=fh, fill=cool + (255,) if hl else WHITE)
+            x += d.textlength(word, font=fh) + sp
+        y += int(size * 1.13)
+
+    if items:
+        y += 30
+        marks = post.get("marks")
+        fm = font(FONT_BOLD, 36)
+        for i, t in enumerate(items):
+            cy = y + row_h // 2
+            m = marks[i] if marks else str(i + 1)
+            solid = (not marks) or m in "+="
+            d.ellipse((HK_M, cy - 29, HK_M + 58, cy + 29), fill=cool + (255,) if solid else None,
+                      outline=cool + (255,), width=3)
+            d.text((HK_M + 29 - d.textlength(m, font=fm) / 2, cy - 25), m, font=fm,
+                   fill=INK if solid else cool + (255,))
+            room = W - HK_M - (HK_M + 86)
+            for fs in (44, 41, 38, 35, 32):
+                fi = font(FONT_BOLD, fs)
+                if d.textlength(t, font=fi) <= room:
+                    break
+            else:
+                raise LayoutOverflow(f"hook list item too long: {t[:40]}")
+            d.text((HK_M + 86, cy - fi.size * 0.64), t, font=fi,
+                   fill=cool + (255,) if (marks and m == "=") else WHITE)
+            y += row_h
+        y += 14
+    if sub_lines:
+        y += 30
+        for line in sub_lines:
+            d.text((HK_M, y), line, font=f_sub, fill=HK_SOFT + (255,))
+            y += 56
+
+    if post.get("source_line"):
+        d.text((HK_M, foot_y), post["source_line"], font=f_foot, fill=HK_SOFT + (255,))
+    fb, mark = font(FONT_BOLD, 30), brand["display_name"].upper()
+    bw = sum(d.textlength(c, font=fb) + 2 for c in mark)
+    _hk_spaced(d, (W - HK_M - bw, foot_y - 2), mark, fb, WHITE, 2)
+
+    out_path = Path(out)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.convert("RGB").save(out_path, "JPEG", quality=92, optimize=True)
+    return out_path
+
+
 LAYOUTS = {"big_number": layout_big_number, "before_after": layout_before_after, "story": layout_story,
-           "steps": layout_steps, "checklist": layout_checklist}
+           "steps": layout_steps, "checklist": layout_checklist, "hook": layout_hook}
+NO_PROMO = {"hook"}   # layouts that draw their own footer and need no promo_lead / promo_url
 
 
 def render_post(post, brand, out_path, seed=0, strict=False, log=print):
     """Render with the post's layout; fall back to the classic image if anything goes wrong."""
     layout = post.get("layout")
-    if layout in LAYOUTS and "promo_lead" in brand and "promo_url" in brand:
+    if layout in LAYOUTS and (layout in NO_PROMO or ("promo_lead" in brand and "promo_url" in brand)):
         try:
             return LAYOUTS[layout](post, brand, out_path, seed)
         except Exception as e:  # noqa: BLE001 - any failure must still produce an image
