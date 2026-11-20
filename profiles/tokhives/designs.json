@@ -122,5 +122,159 @@
     "headline": "If the order is returned, {{the commission comes back.}}",
     "sub": "A full return refunds all of it. A partial return refunds it for those items.",
     "source_line": "Source: TikTok Shop seller guidance"
+  },
+  "tk-16": {
+    "layout": "hook",
+    "label": "Survey",
+    "headline": "{{73%}} of surveyed users turn to TikTok Shop for creator-backed product inspiration.",
+    "sub": "GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop.",
+    "source_line": "Source: GlobalData via Digiday, May 2026"
+  },
+  "tk-17": {
+    "layout": "hook",
+    "label": "Survey",
+    "headline": "{{88%}} of shoppers who buy on creator recommendations did so in the past year.",
+    "sub": "A recent habit. GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop.",
+    "source_line": "Source: GlobalData via Digiday, May 2026"
+  },
+  "tk-18": {
+    "layout": "hook",
+    "label": "Beauty brands",
+    "headline": "Over {{half}} of shoppers who found a new beauty brand later bought from it.",
+    "sub": "GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop.",
+    "source_line": "Source: GlobalData via Digiday, May 2026"
+  },
+  "tk-19": {
+    "layout": "hook",
+    "label": "A view from the industry",
+    "headline": "It's not just influencer marketing. {{Think QVC plus affiliate economics.}}",
+    "sub": "Lily Comba, founder of creator-marketing agency Superbloom, via Modern Retail.",
+    "source_line": "Source: Modern Retail, 13 Apr 2026"
+  },
+  "tk-20": {
+    "layout": "hook",
+    "label": "A view from the industry",
+    "headline": "{{4 things}} TikTok Shop rewards, says one creator-marketing founder.",
+    "sub": "Her view, not a rule. Check what discounting does to your margin.",
+    "items": [
+      "Speed",
+      "Volume",
+      "Constant trend participation",
+      "Aggressive discounting"
+    ],
+    "numbered": true,
+    "source_line": "Source: Modern Retail, 13 Apr 2026"
+  },
+  "tk-21": {
+    "layout": "hook",
+    "label": "Live shopping",
+    "headline": "People are {{nearly 70% more likely}} to buy in a live if they see others bidding.",
+    "sub": "Adobe data cited by Glossy. A third-party figure.",
+    "source_line": "Source: Glossy / Digiday, 16 Nov 2026"
+  },
+  "tk-22": {
+    "layout": "hook",
+    "label": "Live shopping, UK",
+    "headline": "{{57%}} of Gen Z and Millennial shoppers say they enjoy live shopping events.",
+    "sub": "Savvy Shopper Panel, May 2026, as reported by Retail Times.",
+    "source_line": "Source: Retail Times, 30 Jul 2026"
+  },
+  "tk-23": {
+    "layout": "hook",
+    "label": "Holiday",
+    "headline": "Last holiday season, TikTok Shop reportedly saw {{over $500 million}} in sales.",
+    "sub": "As reported by Glossy. Black Friday 2026 is 27 November.",
+    "source_line": "Source: Glossy / Digiday, 16 Nov 2026"
+  },
+  "tk-24": {
+    "layout": "hook",
+    "label": "Read it right",
+    "headline": "Before you trust a TikTok Shop stat, ask {{who reported it.}}",
+    "sub": "Four sources, four levels of caution.",
+    "items": [
+      "TikTok itself (platform-reported)",
+      "The company (founder-reported)",
+      "A survey (who paid for it?)",
+      "An analyst estimate (an outside guess)"
+    ],
+    "numbered": true,
+    "source_line": "Source: Digiday / Modern Retail, May 2026"
+  },
+  "tk-25": {
+    "layout": "hook",
+    "label": "Creator brief",
+    "headline": "{{5 things}} every creator brief should include.",
+    "sub": "A rule of thumb, not a rulebook.",
+    "items": [
+      "The product and who it's for",
+      "The offer and the commission",
+      "One thing to show on camera",
+      "Any claims to avoid",
+      "The posting date"
+    ],
+    "numbered": true
+  },
+  "tk-26": {
+    "layout": "hook",
+    "label": "Track weekly",
+    "headline": "{{5 numbers}} to check every week.",
+    "sub": "Split sales by source, so you can see what is carrying you.",
+    "items": [
+      "Sales from creators and affiliates",
+      "Sales from ads",
+      "Commission paid",
+      "Returns and refunds",
+      "Active creators posting"
+    ],
+    "numbered": true
+  },
+  "tk-27": {
+    "layout": "hook",
+    "label": "Before you hire",
+    "headline": "{{5 questions}} to ask any TikTok Shop agency.",
+    "sub": "Good partners answer these clearly.",
+    "items": [
+      "Who owns the creator relationships?",
+      "How do you report results?",
+      "What happens if targets are missed?",
+      "What is the contract length?",
+      "Can I see real examples?"
+    ],
+    "numbered": true
+  },
+  "tk-28": {
+    "layout": "hook",
+    "label": "Commission",
+    "headline": "Not every product needs {{the same commission rate.}}",
+    "sub": "On TikTok Shop, sellers choose the rate for each product.",
+    "source_line": "Source: TikTok Shop seller help"
+  },
+  "tk-29": {
+    "layout": "hook",
+    "label": "A simple rhythm",
+    "headline": "A weekly {{creator program}} routine.",
+    "sub": "One way to organise it. Adapt it to your team.",
+    "items": [
+      "Mon: review last week's sales by creator",
+      "Tue: reach out to new creators",
+      "Wed: send samples and briefs",
+      "Thu: reply to creators, check content",
+      "Fri: adjust commission and offers"
+    ],
+    "numbered": false
+  },
+  "tk-30": {
+    "layout": "hook",
+    "label": "Creator vetting",
+    "headline": "{{5 checks}} before you send a creator a free sample.",
+    "sub": "A rule of thumb for a first pass.",
+    "items": [
+      "Is their audience your customer?",
+      "Do they post consistently?",
+      "Does their content show products clearly?",
+      "Do their comments look real?",
+      "Have they sold similar products?"
+    ],
+    "numbered": true
   }
 }
