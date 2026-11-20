@@ -270,5 +270,38 @@
     "source_line": "Source: Retail Times, 30 Jul 2026",
     "posted_at": "2026-11-20T23:05:23+05:00",
     "facebook_id": "1458101140714852_122113440333538117"
+  },
+  {
+    "id": "sb-n04",
+    "hook": "UK stock bhejne se pehle 4 kaam.",
+    "lesson": "Product list, label aur barcode, packing list, aur warehouse ko pehle se batana.",
+    "caption": "UK warehouse mein stock bhejne se pehle ye 4 kaam aksar sab kuch asaan kar dete hain:\n\n1. Product list banayein: naam, SKU aur quantity\n2. Har item aur carton par saaf label aur barcode lagayein\n3. Carton ke saath packing list rakhein\n4. Warehouse ko shipment ki tafseel pehle bata dein\n\nYe aam rehnumai hai; har warehouse ke apne qawaid ho sakte hain. Stock bhejte waqt aap ko sab se zyada kis cheez ki fikr hoti hai? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
+    "source": "",
+    "approved": true,
+    "verification": "Opinion / general advice. No statistics. Owner to review the Roman Urdu.",
+    "layout": "steps",
+    "steps": [
+      {
+        "title": "Product list banayein",
+        "text": "Har item ka naam, SKU aur quantity ek sheet mein likhein."
+      },
+      {
+        "title": "Label aur barcode lagayein",
+        "text": "Har item aur carton par saaf label hona chahiye."
+      },
+      {
+        "title": "Packing list saath rakhein",
+        "text": "Carton mein kya hai, ye likha hua saath bhejein."
+      },
+      {
+        "title": "Warehouse ko pehle batayein",
+        "text": "Shipment ki tafseel pehle share karein, maal receive karna asaan hoga."
+      }
+    ],
+    "numbered": true,
+    "takeaway": "Achi tayyari se masail kam ho sakte hain.",
+    "accent_word": "masail kam",
+    "posted_at": "2026-11-21T03:35:38+05:00",
+    "facebook_id": "1458101140714852_122113504413538117"
   }
 ]
