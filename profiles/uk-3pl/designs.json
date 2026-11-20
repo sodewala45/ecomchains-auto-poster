@@ -243,5 +243,249 @@
     "takeaway": "Product Pakistan se, fulfillment UK se.",
     "accent_word": "fulfillment",
     "source_line": ""
+  },
+  "sb-n01": {
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "UK CHHOTE BUSINESS, TIKTOK SHOP PAR",
+        "value": "300,000+",
+        "sub": "TikTok Shop UK ke mutabiq, July 2026"
+      },
+      {
+        "label": "LIVE SALES MEIN IZAFA",
+        "value": "+55%",
+        "sub": "pichle ek saal mein, UK"
+      },
+      {
+        "label": "ROZANA LIVE SESSIONS",
+        "value": "6,000+",
+        "sub": "UK mein TikTok Shop par"
+      }
+    ],
+    "takeaway": "Orders barhein to stock tayyar hona chahiye.",
+    "accent_word": "stock tayyar",
+    "source_line": "Source: Retail Times, 30 Jul 2026"
+  },
+  "sb-n02": {
+    "layout": "story",
+    "callout": {
+      "lead": "Malik Butchers (UK)",
+      "text": "ke founder ke mutabiq 3 ghante ki TikTok LIVE mein £8,000 ka maal bika, jo unki high street dukaan mein aam taur par 3 se 4 din leta."
+    },
+    "takeaway": "Tez sale ka matlab tez packing.",
+    "accent_word": "tez packing",
+    "source_line": "Source: Retail Times, 30 Jul 2026"
+  },
+  "sb-n03": {
+    "layout": "before_after",
+    "stats": [
+      {
+        "label": "BLACK FRIDAY 2024",
+        "value": "Record",
+        "sub": "TikTok Shop UK ka pichla sab se bara din"
+      },
+      {
+        "label": "'FAKE FRIDAY' 2025",
+        "value": "Barabar",
+        "sub": "BF se ek hafta pehle usi record ke barabar sales"
+      }
+    ],
+    "callout": {
+      "lead": "Stock ka sabaq:",
+      "text": "Peak se pehle maal UK warehouse mein pohanch jana chahiye."
+    },
+    "takeaway": "Rush se pehle stock tayyar rakhein.",
+    "accent_word": "stock tayyar",
+    "source_line": "Source: TikTok newsroom, 3 Dec 2025"
+  },
+  "sb-n04": {
+    "layout": "steps",
+    "steps": [
+      {
+        "title": "Product list banayein",
+        "text": "Har item ka naam, SKU aur quantity ek sheet mein likhein."
+      },
+      {
+        "title": "Label aur barcode lagayein",
+        "text": "Har item aur carton par saaf label hona chahiye."
+      },
+      {
+        "title": "Packing list saath rakhein",
+        "text": "Carton mein kya hai, ye likha hua saath bhejein."
+      },
+      {
+        "title": "Warehouse ko pehle batayein",
+        "text": "Shipment ki tafseel pehle share karein, maal receive karna asaan hoga."
+      }
+    ],
+    "numbered": true,
+    "takeaway": "Achi tayyari se masail kam ho sakte hain.",
+    "accent_word": "masail kam"
+  },
+  "sb-n05": {
+    "layout": "checklist",
+    "items": [
+      "Maal aate hi ginti na karna",
+      "Ek hi item ko do alag naam se likhna",
+      "Damaged maal alag na rakhna",
+      "Returns ko stock mein wapas na jorna",
+      "Mahine mein ek baar bhi count na milana"
+    ],
+    "takeaway": "Sahi ginti se overselling ka khatra kam hota hai.",
+    "accent_word": "overselling"
+  },
+  "sb-n06": {
+    "layout": "story",
+    "callout": {
+      "lead": "Overselling tab hoti hai",
+      "text": "jab Amazon, TikTok Shop aur apni website par stock alag alag dikhaya jaye. Customer order de deta hai, lekin maal maujood nahi hota."
+    },
+    "takeaway": "Har jagah ek hi stock ginti rakhein.",
+    "accent_word": "ek hi stock ginti"
+  },
+  "sb-n07": {
+    "layout": "steps",
+    "steps": [
+      {
+        "title": "Chhota batch bhejein",
+        "text": "Pehli baar sab se tez bikne wale items ka thora stock bhejein."
+      },
+      {
+        "title": "Dispatch dekhein",
+        "text": "Dekhein orders kitni asani se pack aur dispatch hote hain."
+      },
+      {
+        "title": "Report samjhein",
+        "text": "Stock aur orders ki report se pata chalta hai kya tezi se bik raha hai."
+      },
+      {
+        "title": "Phir barhayein",
+        "text": "Nateejay se mutmaeen hon to bara batch bhejein."
+      }
+    ],
+    "numbered": true,
+    "takeaway": "Pehle test, phir bara order.",
+    "accent_word": "Pehle test"
+  },
+  "sb-n08": {
+    "layout": "checklist",
+    "items": [
+      "Maujooda stock ki report",
+      "Aaj ke orders ka status",
+      "Returns ki report",
+      "Damaged ya ghalat maal ki tafseel",
+      "Mahine ka stock hisab"
+    ],
+    "takeaway": "Saaf report se faisle asaan hote hain.",
+    "accent_word": "faisle asaan"
+  },
+  "sb-n09": {
+    "layout": "before_after",
+    "stats": [
+      {
+        "label": "SUST BIKNE WALA",
+        "value": "Jagah gheray",
+        "sub": "Purana maal warehouse mein jagah aur paisa rokta hai"
+      },
+      {
+        "label": "TEZ BIKNE WALA",
+        "value": "Dobara bhejein",
+        "sub": "Khatam hone se pehle naya maal bhej dein"
+      }
+    ],
+    "callout": {
+      "lead": "Aasan tareeqa:",
+      "text": "Apne items ko teen hisson mein baant lein: tez, darmiyana aur sust."
+    },
+    "takeaway": "Har item ka stock alag soch kar bhejein.",
+    "accent_word": "alag soch"
+  },
+  "sb-n10": {
+    "layout": "checklist",
+    "items": [
+      "Product ki category ke UK rules",
+      "Product par zaroori labels aur likhawat",
+      "Import ke kharchay (duty aur VAT) ka andaza",
+      "Jis platform par bechte hain us ki shartein",
+      "Zaroorat ho to accountant ya customs agent se mashwara"
+    ],
+    "takeaway": "UK ke rules product ke hisaab se alag ho sakte hain.",
+    "accent_word": "alag ho sakte hain"
+  },
+  "sb-n11": {
+    "layout": "story",
+    "callout": {
+      "lead": "Khareedar ke liye",
+      "text": "tez dispatch aur saaf tracking aksar bharosa barhate hain. Ye aap ke reviews par bhi asar daal sakta hai."
+    },
+    "takeaway": "Fulfilment bhi aap ke brand ka hissa hai.",
+    "accent_word": "brand ka hissa"
+  },
+  "sb-n12": {
+    "layout": "steps",
+    "steps": [
+      {
+        "title": "Bestsellers pehchanein",
+        "text": "Pichle mahinon ke tez bikne wale items dekhein."
+      },
+      {
+        "title": "Stock jaldi bhejein",
+        "text": "Rush se kuch hafte pehle maal UK pohancha dein."
+      },
+      {
+        "title": "Packaging ka saaman dekhein",
+        "text": "Boxes aur labels kam na parein."
+      },
+      {
+        "title": "Warehouse se poochein",
+        "text": "Busy dino mein dispatch ka unka plan samjhein."
+      }
+    ],
+    "numbered": true,
+    "takeaway": "Rush se pehle plan, rush mein sukoon.",
+    "accent_word": "plan"
+  },
+  "sb-n13": {
+    "layout": "before_after",
+    "stats": [
+      {
+        "label": "KHUD PACKING",
+        "value": "Aap ka waqt",
+        "sub": "Har order par aap ka waqt lagta hai"
+      },
+      {
+        "label": "WAREHOUSE TEAM",
+        "value": "Team sambhale",
+        "sub": "Pick, pack aur dispatch team karti hai"
+      }
+    ],
+    "callout": {
+      "lead": "Sochne wali baat:",
+      "text": "Orders barhein to dekhein ke aap ka waqt packing mein lag raha hai ya business barhane mein."
+    },
+    "takeaway": "Apna waqt business barhane par lagayein.",
+    "accent_word": "business barhane"
+  },
+  "sb-n14": {
+    "layout": "checklist",
+    "items": [
+      "Adhoora address likhna",
+      "Ghalat postcode likhna",
+      "Parcel ka wazan ya size ghalat likhna",
+      "Purana ya doosre order ka label lagana",
+      "Customer ka naam ya contact number na likhna"
+    ],
+    "takeaway": "Ghalat label se parcel late ho sakta hai.",
+    "accent_word": "late ho sakta hai"
+  },
+  "sb-n15": {
+    "layout": "story",
+    "callout": {
+      "lead": "Busy dino mein",
+      "text": "orders achanak barh jate hain, aur ek akeli team ke liye har parcel waqt par pack karna mushkil ho sakta hai."
+    },
+    "takeaway": "Madad pehle se tayyar rakhein.",
+    "accent_word": "pehle se tayyar"
   }
 }
