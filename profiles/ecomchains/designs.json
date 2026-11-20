@@ -406,5 +406,265 @@
       "lead": "20+ employees, a 20,000 sq ft warehouse.",
       "text": "After its TikTok Shop growth, Mavwicks needed inventory, packing, shipping and staff to keep up."
     }
+  },
+  "ec-n01": {
+    "layout": "story",
+    "callout": {
+      "lead": "Behave had about 60 days of cash left.",
+      "text": "Its founder posted four or five videos a day. After about two weeks, one went viral and sold as much as the previous month."
+    },
+    "takeaway": "Testing enough ideas is how a hit gets found.",
+    "accent_word": "Testing",
+    "source_line": "Source: Modern Retail, 13 Apr 2026"
+  },
+  "ec-n02": {
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "BEHAVE SUPER SOUR SKULLS",
+        "value": "3 days",
+        "sub": "to sell out on TikTok Shop, which caught a Target buyer's eye"
+      },
+      {
+        "label": "TARGET STORES",
+        "value": "~2,000",
+        "sub": "rollout began 12 April 2026"
+      }
+    ],
+    "takeaway": "A sell-out can prove demand to retailers.",
+    "accent_word": "prove demand",
+    "source_line": "Source: Modern Retail, 13 Apr 2026"
+  },
+  "ec-n03": {
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "BUMPABUILT, 3D-PRINTED TOYS",
+        "value": "1 to 70",
+        "sub": "printers within months, says its founder"
+      },
+      {
+        "label": "SHARE OF REVENUE",
+        "value": "~50%",
+        "sub": "from TikTok Shop last year"
+      },
+      {
+        "label": "INDEPENDENT RETAILERS",
+        "value": "250+",
+        "sub": "now sell its products"
+      }
+    ],
+    "takeaway": "TikTok Shop reach can open wholesale doors.",
+    "accent_word": "wholesale",
+    "source_line": "Source: Modern Retail, 22 May 2026"
+  },
+  "ec-n04": {
+    "layout": "story",
+    "callout": {
+      "lead": "Dani Morgan's Boutique",
+      "text": "sold $100,000 of handcrafted cowhide handbags and accessories in a single 15-hour live, using countdown bidding."
+    },
+    "takeaway": "Countdown bidding is now open to more categories.",
+    "accent_word": "more categories",
+    "source_line": "Source: Modern Retail, 22 May 2026"
+  },
+  "ec-n05": {
+    "layout": "steps",
+    "steps": [
+      {
+        "title": "Hour 1: the gift hotline",
+        "text": "Viewers say what they want to see on sale that evening."
+      },
+      {
+        "title": "Middle: regular prices",
+        "text": "Products are shown and sold through the normal TikTok Shop channel."
+      },
+      {
+        "title": "Last 1-2 hours: auctions",
+        "text": "Saved for when the most viewers are watching."
+      },
+      {
+        "title": "Why auctions last?",
+        "text": "More viewers means more bids, so items sell closer to normal prices."
+      }
+    ],
+    "numbered": true,
+    "takeaway": "Plan each live. Don't just press go.",
+    "accent_word": "Plan each live",
+    "source_line": "Source: Glossy / Digiday, 16 Nov 2026"
+  },
+  "ec-n06": {
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "ADOBE DATA, 2026",
+        "value": "Nearly 70%",
+        "sub": "more likely to buy during a live if they see others bidding"
+      },
+      {
+        "label": "SPEND PER LIVE BUYER (US)",
+        "value": "+23%",
+        "sub": "to about $339 a year, per eMarketer"
+      }
+    ],
+    "takeaway": "Auctions can make a live feel urgent.",
+    "accent_word": "urgent",
+    "source_line": "Source: Glossy / Digiday, 16 Nov 2026"
+  },
+  "ec-n07": {
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "EMARKETER FORECAST, 2026",
+        "value": "~$20B",
+        "sub": "US livestream retail sales this year"
+      },
+      {
+        "label": "TIKTOK LIVE SALES, H1 2026",
+        "value": "2x",
+        "sub": "doubled in the first half, per Glossy"
+      },
+      {
+        "label": "USE OF #HOLIDAYSHOPPING",
+        "value": "+263%",
+        "sub": "in October, year over year"
+      }
+    ],
+    "takeaway": "Live is now a holiday channel to plan for.",
+    "accent_word": "plan for",
+    "source_line": "Source: Glossy / Digiday, 16 Nov 2026"
+  },
+  "ec-n08": {
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "TIKTOK SHOP UK LIVE SALES",
+        "value": "+55%",
+        "sub": "growth over the last year, per TikTok Shop UK"
+      },
+      {
+        "label": "LIVE SESSIONS EVERY DAY",
+        "value": "6,000+",
+        "sub": "in the UK"
+      },
+      {
+        "label": "UK SMALL BUSINESSES SELLING",
+        "value": "300,000+",
+        "sub": "as of July 2026"
+      }
+    ],
+    "takeaway": "UK sellers are going live daily.",
+    "accent_word": "daily",
+    "source_line": "Source: Retail Times, 30 Jul 2026"
+  },
+  "ec-n09": {
+    "layout": "story",
+    "callout": {
+      "lead": "Malik Butchers, UK:",
+      "text": "a three-hour TikTok LIVE sold £8,000 of meat, which the founder says would normally take three to four days in his high street shop."
+    },
+    "takeaway": "Live can pack days of sales into hours.",
+    "accent_word": "days of sales",
+    "source_line": "Source: Retail Times, 30 Jul 2026"
+  },
+  "ec-n10": {
+    "layout": "story",
+    "callout": {
+      "lead": "L'ERA Jewellery, London:",
+      "text": "founded in 2023 alongside 9-5 jobs. In 2025 it made six figures in TikTok Shop LIVE sales alone, hosting four LIVE sessions a week."
+    },
+    "takeaway": "A weekly live rhythm can build an audience.",
+    "accent_word": "weekly live rhythm",
+    "source_line": "Source: Retail Times, 30 Jul 2026"
+  },
+  "ec-n11": {
+    "layout": "before_after",
+    "stats": [
+      {
+        "label": "MAJOR BRANDS' SALES, 2025",
+        "value": "~2x",
+        "sub": "nearly doubled, per Modern Retail"
+      },
+      {
+        "label": "US SMALL SELLERS ACTIVE",
+        "value": "215,000+",
+        "sub": "up 25% in a year, per TikTok Shop"
+      }
+    ],
+    "callout": {
+      "lead": "Ulta Beauty, Sally Beauty and Disney",
+      "text": "have launched storefronts. TikTok executives say this hasn't slowed small sellers."
+    },
+    "takeaway": "Small sellers still have room, TikTok says.",
+    "accent_word": "TikTok says",
+    "source_line": "Source: Modern Retail, 22 May 2026"
+  },
+  "ec-n12": {
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "BEAUTY & PERSONAL CARE, 2025",
+        "value": "~19%",
+        "sub": "of US sales, about $2.7B (Charm.io estimate)"
+      },
+      {
+        "label": "WOMENSWEAR",
+        "value": "~12.5%",
+        "sub": "about $1.8B (Charm.io estimate)"
+      },
+      {
+        "label": "TOTAL US SALES, 2025",
+        "value": "$14B+",
+        "sub": "Charm.io estimate"
+      }
+    ],
+    "takeaway": "Estimates, not official TikTok figures.",
+    "accent_word": "Estimates",
+    "source_line": "Source: Modern Retail, 22 May 2026"
+  },
+  "ec-n13": {
+    "layout": "checklist",
+    "items": [
+      "Posted her own founder story",
+      "Showed behind-the-scenes factory footage",
+      "Posted four or five videos a day at the start",
+      "Read and replied to 10,000+ comments in year one",
+      "Got on camera every day, which she calls the hardest part"
+    ],
+    "takeaway": "Real people and real replies.",
+    "accent_word": "real replies",
+    "source_line": "Source: Modern Retail, 13 Apr 2026"
+  },
+  "ec-n14": {
+    "layout": "before_after",
+    "stats": [
+      {
+        "label": "HAPPY RETURNS DROP-OFFS (US)",
+        "value": "10,000",
+        "sub": "locations for TikTok Shop returns, from this fall"
+      },
+      {
+        "label": "FULFILLED BY TIKTOK",
+        "value": "Badge",
+        "sub": "now shown on products sold in lives"
+      }
+    ],
+    "callout": {
+      "lead": "A seller's view:",
+      "text": "Oudware's founder says shipping right after a live and arriving about three days later is likely to be a big draw."
+    },
+    "takeaway": "Delivery and returns are part of the sale.",
+    "accent_word": "Delivery and returns",
+    "source_line": "Source: Glossy / Digiday, 16 Nov 2026"
+  },
+  "ec-n15": {
+    "layout": "story",
+    "callout": {
+      "lead": "Tarte and Crocs",
+      "text": "plan to launch products made exclusively for TikTok live shopping this holiday. Crocs' include a Disney collaboration."
+    },
+    "takeaway": "Live-only offers give viewers a reason to be there.",
+    "accent_word": "reason to be there",
+    "source_line": "Source: Glossy / Digiday, 16 Nov 2026"
   }
 }
