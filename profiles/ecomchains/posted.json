@@ -479,5 +479,32 @@
     "source_line": "Source: Glossy / Digiday, 16 Nov 2026",
     "posted_at": "2026-11-21T17:20:35+05:00",
     "facebook_id": "116391599989538_1554164173397745"
+  },
+  {
+    "id": "ec-n06",
+    "hook": "Seeing other bidders makes people more likely to buy.",
+    "lesson": "Adobe data cited by Glossy: people are nearly 70% more likely to buy during a live if they see others bidding.",
+    "caption": "Adobe data cited by Glossy this month found that people are nearly 70% more likely to buy during a live shopping stream if they see others bidding too.\n\nSeparately, eMarketer data says annual spend per livestream buyer in the US is growing 23% to an average of about $339.\n\nThese are third-party figures reported by Glossy, not TikTok's own. If you run auctions in your lives, do bids bring more viewers into the sale? 👇\n\n#TikTokShop #TikTokShopSeller #Ecommerce #StartupStories",
+    "source": "https://digiday.com/media/how-brands-are-banking-on-live-shopping-this-holiday-season/",
+    "approved": true,
+    "verification": "Read on Digiday/Glossy (16 Nov 2026). Third-party data (Adobe, eMarketer).",
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "ADOBE DATA, 2026",
+        "value": "Nearly 70%",
+        "sub": "more likely to buy during a live if they see others bidding"
+      },
+      {
+        "label": "SPEND PER LIVE BUYER (US)",
+        "value": "+23%",
+        "sub": "to about $339 a year, per eMarketer"
+      }
+    ],
+    "takeaway": "Auctions can make a live feel urgent.",
+    "accent_word": "urgent",
+    "source_line": "Source: Glossy / Digiday, 16 Nov 2026",
+    "posted_at": "2026-11-21T21:59:52+05:00",
+    "facebook_id": "116391599989538_1554429250037904"
   }
 ]
