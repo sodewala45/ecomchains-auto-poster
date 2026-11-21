@@ -1,14 +1,5 @@
 [
   {
-    "id": "sb-n06",
-    "hook": "Listing par stock hai, warehouse mein nahi?",
-    "lesson": "Overselling tab hoti hai jab alag alag platforms par stock alag dikhaya jaye.",
-    "caption": "Overselling ek aam masla hai jab aap kai platforms par bechte hain. Agar har platform par stock alag alag dikhaya jaye to customer order de deta hai lekin maal maujood nahi hota.\n\nHal: sab jagah ek hi stock ginti rakhein, aur warehouse ki report se platforms ka stock milate rahein.\n\nKya aap kai platforms par bechte hain? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
-    "source": "",
-    "approved": true,
-    "verification": "Opinion / general advice. No statistics. Owner to review the Roman Urdu."
-  },
-  {
     "id": "sb-n07",
     "hook": "Pehla shipment chhota rakhein.",
     "lesson": "Pehle chhota batch bhej kar dispatch aur reports dekhein, phir bara batch bhejein.",
