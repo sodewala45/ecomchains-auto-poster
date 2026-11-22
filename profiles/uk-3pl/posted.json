@@ -361,5 +361,38 @@
     "accent_word": "ek hi stock ginti",
     "posted_at": "2026-11-22T02:33:45+05:00",
     "facebook_id": "1458101140714852_122113954137538117"
+  },
+  {
+    "id": "sb-n07",
+    "hook": "Pehla shipment chhota rakhein.",
+    "lesson": "Pehle chhota batch bhej kar dispatch aur reports dekhein, phir bara batch bhejein.",
+    "caption": "UK warehouse ke saath pehli baar kaam kar rahe hain? Pehla shipment chhota rakhein:\n\n1. Sab se tez bikne wale items ka thora stock bhejein\n2. Dekhein orders kitni asani se pack aur dispatch hote hain\n3. Stock aur orders ki report se samjhein kya tezi se bik raha hai\n4. Nateejay se mutmaeen hon to bara batch bhejein\n\nPehle test, phir bara order. Aap ka pehla batch kitna bara hoga? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
+    "source": "",
+    "approved": true,
+    "verification": "Opinion / general advice. No statistics. Owner to review the Roman Urdu.",
+    "layout": "steps",
+    "steps": [
+      {
+        "title": "Chhota batch bhejein",
+        "text": "Pehli baar sab se tez bikne wale items ka thora stock bhejein."
+      },
+      {
+        "title": "Dispatch dekhein",
+        "text": "Dekhein orders kitni asani se pack aur dispatch hote hain."
+      },
+      {
+        "title": "Report samjhein",
+        "text": "Stock aur orders ki report se pata chalta hai kya tezi se bik raha hai."
+      },
+      {
+        "title": "Phir barhayein",
+        "text": "Nateejay se mutmaeen hon to bara batch bhejein."
+      }
+    ],
+    "numbered": true,
+    "takeaway": "Pehle test, phir bara order.",
+    "accent_word": "Pehle test",
+    "posted_at": "2026-11-22T17:24:13+05:00",
+    "facebook_id": "1458101140714852_122114157549538117"
   }
 ]
