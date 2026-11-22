@@ -552,5 +552,37 @@
     "source_line": "Source: Modern Retail, 13 Apr 2026",
     "posted_at": "2026-11-22T17:24:13+05:00",
     "facebook_id": "116391599989538_1555245706622925"
+  },
+  {
+    "id": "ec-n08",
+    "hook": "UK sellers are going live thousands of times a day.",
+    "lesson": "TikTok Shop UK says LIVE sales grew 55% in a year, with more than 6,000 sessions a day.",
+    "caption": "TikTok Shop UK says more than 300,000 small UK businesses now sell on the platform, according to Retail Times. Sales through LIVE sessions have grown 55% over the last year, with more than 6,000 live shopping sessions every day in the UK.\n\nThese are TikTok Shop UK's own figures. If you sell in the UK, are you live yet? 👇\n\n#TikTokShop #TikTokShopSeller #Ecommerce #StartupStories",
+    "source": "https://retailtimes.co.uk/tiktok-shop-reaches-300000-uk-small-businesses-as-live-shopping-grows-55-year-on-year/",
+    "approved": true,
+    "verification": "Read on Retail Times (30 Jul 2026). Platform-reported.",
+    "layout": "big_number",
+    "stats": [
+      {
+        "label": "TIKTOK SHOP UK LIVE SALES",
+        "value": "+55%",
+        "sub": "growth over the last year, per TikTok Shop UK"
+      },
+      {
+        "label": "LIVE SESSIONS EVERY DAY",
+        "value": "6,000+",
+        "sub": "in the UK"
+      },
+      {
+        "label": "UK SMALL BUSINESSES SELLING",
+        "value": "300,000+",
+        "sub": "as of July 2026"
+      }
+    ],
+    "takeaway": "UK sellers are going live daily.",
+    "accent_word": "daily",
+    "source_line": "Source: Retail Times, 30 Jul 2026",
+    "posted_at": "2026-11-22T22:27:56+05:00",
+    "facebook_id": "116391599989538_1555519113262251"
   }
 ]

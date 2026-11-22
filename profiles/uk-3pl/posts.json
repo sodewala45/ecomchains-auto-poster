@@ -1,14 +1,5 @@
 [
   {
-    "id": "sb-n08",
-    "hook": "Warehouse se kaun si reports maangein?",
-    "lesson": "Stock, orders, returns, damaged maal aur mahine ka hisab.",
-    "caption": "Apne warehouse se in reports ka poochein:\n\n1. Maujooda stock ki report\n2. Aaj ke orders ka status\n3. Returns ki report\n4. Damaged ya ghalat maal ki tafseel\n5. Mahine ka stock hisab\n\nSaaf report se faisle asaan hote hain. Aap ko sab se zyada kaun si report chahiye hoti hai? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
-    "source": "",
-    "approved": true,
-    "verification": "Opinion / general advice. No statistics. Owner to review the Roman Urdu."
-  },
-  {
     "id": "sb-n09",
     "hook": "Tez bikne wala stock aur sust stock.",
     "lesson": "Stock ko tez, darmiyana aur sust hisson mein baant kar plan karein.",

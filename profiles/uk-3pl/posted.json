@@ -394,5 +394,26 @@
     "accent_word": "Pehle test",
     "posted_at": "2026-11-22T17:24:13+05:00",
     "facebook_id": "1458101140714852_122114157549538117"
+  },
+  {
+    "id": "sb-n08",
+    "hook": "Warehouse se kaun si reports maangein?",
+    "lesson": "Stock, orders, returns, damaged maal aur mahine ka hisab.",
+    "caption": "Apne warehouse se in reports ka poochein:\n\n1. Maujooda stock ki report\n2. Aaj ke orders ka status\n3. Returns ki report\n4. Damaged ya ghalat maal ki tafseel\n5. Mahine ka stock hisab\n\nSaaf report se faisle asaan hote hain. Aap ko sab se zyada kaun si report chahiye hoti hai? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
+    "source": "",
+    "approved": true,
+    "verification": "Opinion / general advice. No statistics. Owner to review the Roman Urdu.",
+    "layout": "checklist",
+    "items": [
+      "Maujooda stock ki report",
+      "Aaj ke orders ka status",
+      "Returns ki report",
+      "Damaged ya ghalat maal ki tafseel",
+      "Mahine ka stock hisab"
+    ],
+    "takeaway": "Saaf report se faisle asaan hote hain.",
+    "accent_word": "faisle asaan",
+    "posted_at": "2026-11-22T22:27:56+05:00",
+    "facebook_id": "1458101140714852_122114234703538117"
   }
 ]
