@@ -76,5 +76,20 @@
     "source_line": "Source: Glossy / Digiday, 16 Nov 2026",
     "posted_at": "2026-11-22T02:33:45+05:00",
     "facebook_id": "1316394608231136_122119097433508348"
+  },
+  {
+    "id": "tk-02",
+    "hook": "With ads, you pay before anyone buys.",
+    "lesson": "You spend first, then hope the views turn into sales.",
+    "caption": "With ads, you pay before anyone buys. You spend first, then hope the views turn into sales.\n\nThat’s not a reason to stop advertising. It’s a reason to know where your money is exposed.\n\nHow much of your monthly budget is spent before a single order comes in? 👇\n\n#TikTokShop #TikTokShopSeller #CreatorMarketing #EcommerceGrowth",
+    "source": "",
+    "approved": true,
+    "verification": "Logic. Same message as video 1.",
+    "layout": "hook",
+    "label": "Ads",
+    "headline": "With ads, {{you pay before anyone buys.}}",
+    "sub": "You spend first, then hope the views turn into sales.",
+    "posted_at": "2026-11-23T02:39:34+05:00",
+    "facebook_id": "1316394608231136_122119335873508348"
   }
 ]

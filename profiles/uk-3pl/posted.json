@@ -415,5 +415,35 @@
     "accent_word": "faisle asaan",
     "posted_at": "2026-11-22T22:27:56+05:00",
     "facebook_id": "1458101140714852_122114234703538117"
+  },
+  {
+    "id": "sb-n09",
+    "hook": "Tez bikne wala stock aur sust stock.",
+    "lesson": "Stock ko tez, darmiyana aur sust hisson mein baant kar plan karein.",
+    "caption": "Har item ek jaisa nahi bikta. Apne items ko teen hisson mein baant lein: tez, darmiyana aur sust.\n\nSust bikne wala purana maal warehouse mein jagah aur paisa rokta hai. Tez bikne wale items ka naya maal khatam hone se pehle bhej dein.\n\nAap ka sab se tez bikne wala item kaun sa hai? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
+    "source": "",
+    "approved": true,
+    "verification": "Opinion / general advice. No statistics. Owner to review the Roman Urdu.",
+    "layout": "before_after",
+    "stats": [
+      {
+        "label": "SUST BIKNE WALA",
+        "value": "Jagah gheray",
+        "sub": "Purana maal warehouse mein jagah aur paisa rokta hai"
+      },
+      {
+        "label": "TEZ BIKNE WALA",
+        "value": "Dobara bhejein",
+        "sub": "Khatam hone se pehle naya maal bhej dein"
+      }
+    ],
+    "callout": {
+      "lead": "Aasan tareeqa:",
+      "text": "Apne items ko teen hisson mein baant lein: tez, darmiyana aur sust."
+    },
+    "takeaway": "Har item ka stock alag soch kar bhejein.",
+    "accent_word": "alag soch",
+    "posted_at": "2026-11-23T02:39:34+05:00",
+    "facebook_id": "1458101140714852_122114293707538117"
   }
 ]
