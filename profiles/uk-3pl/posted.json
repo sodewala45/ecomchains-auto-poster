@@ -445,5 +445,26 @@
     "accent_word": "alag soch",
     "posted_at": "2026-11-23T02:39:34+05:00",
     "facebook_id": "1458101140714852_122114293707538117"
+  },
+  {
+    "id": "sb-n10",
+    "hook": "UK bhejne se pehle ye cheezein check karein.",
+    "lesson": "Category ke rules, labels, import kharchay, platform ki shartein, aur mashwara.",
+    "caption": "UK stock bhejne se pehle ye cheezein check karein:\n\n1. Apne product ki category ke UK rules\n2. Product par zaroori labels aur likhawat\n3. Import ke kharchay (duty aur VAT) ka andaza\n4. Jis platform par bechte hain us ki shartein\n5. Zaroorat ho to accountant ya customs agent se mashwara\n\nUK ke rules product ke hisaab se alag ho sakte hain. Ye aam rehnumai hai, qanooni ya customs mashwara nahi. Apne product ke liye mustanad mashwara zaroor lein.\n\nAap kis category mein bechte hain? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
+    "source": "",
+    "approved": true,
+    "verification": "General checklist, deliberately without rules or figures. Contains a 'not legal advice' line. Owner to review the Roman Urdu.",
+    "layout": "checklist",
+    "items": [
+      "Product ki category ke UK rules",
+      "Product par zaroori labels aur likhawat",
+      "Import ke kharchay (duty aur VAT) ka andaza",
+      "Jis platform par bechte hain us ki shartein",
+      "Zaroorat ho to accountant ya customs agent se mashwara"
+    ],
+    "takeaway": "UK ke rules product ke hisaab se alag ho sakte hain.",
+    "accent_word": "alag ho sakte hain",
+    "posted_at": "2026-11-23T19:16:01+05:00",
+    "facebook_id": "1458101140714852_122114517249538117"
   }
 ]
