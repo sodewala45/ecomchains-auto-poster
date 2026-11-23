@@ -91,5 +91,21 @@
     "sub": "You spend first, then hope the views turn into sales.",
     "posted_at": "2026-11-23T02:39:34+05:00",
     "facebook_id": "1316394608231136_122119335873508348"
+  },
+  {
+    "id": "tk-08",
+    "hook": "70% of TikTok Shop shoppers surveyed have bought something a creator recommended.",
+    "lesson": "GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop.",
+    "caption": "A GlobalData survey of 6,000 US consumers found that 70% of TikTok Shop shoppers have bought a product recommended by a creator, according to EcomCrew’s report. TikTok Shop commissioned the survey, so read it as the platform’s own research.\n\nThe takeaway for brands: if creators influence what shoppers buy, a shop without a creator strategy is missing an important route to them.\n\nWhere do your shop’s sales come from today: ads, creators or both? 👇\n\nNot affiliated with TikTok.\n\n#TikTokShop #TikTokShopSeller #CreatorMarketing #EcommerceGrowth",
+    "source": "https://www.ecomcrew.com/tiktok-shop-small-business-sales-jumped-66-in-2025-as-the-platform-outpaces-amazon-for-product-discovery/",
+    "approved": true,
+    "verification": "Read today on EcomCrew (updated 26 May 2026). Survey commissioned by TikTok Shop, April-May 2026.",
+    "layout": "hook",
+    "label": "Survey",
+    "headline": "{{70%}} of TikTok Shop shoppers surveyed have bought something a creator recommended.",
+    "sub": "GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop.",
+    "source_line": "Source: GlobalData via EcomCrew, May 2026",
+    "posted_at": "2026-11-24T02:48:32+05:00",
+    "facebook_id": "1316394608231136_122119637649508348"
   }
 ]
