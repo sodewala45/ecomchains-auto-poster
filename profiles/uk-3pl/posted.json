@@ -517,5 +517,35 @@
     "accent_word": "plan",
     "posted_at": "2026-11-24T07:50:50+05:00",
     "facebook_id": "1458101140714852_122114716683538117"
+  },
+  {
+    "id": "sb-n13",
+    "hook": "Khud packing ya warehouse team?",
+    "lesson": "Orders barhein to dekhein ke aap ka waqt packing mein lag raha hai ya business barhane mein.",
+    "caption": "Jab orders kam hon to khud packing theek lagti hai. Lekin orders barhein to sochein: aap ka waqt packing mein lag raha hai ya business barhane mein?\n\nWarehouse team pick, pack aur dispatch sambhal sakti hai, aur aap apna waqt dusre kaamon par laga sakte hain.\n\nAap ka din ka kitna waqt packing mein jata hai? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
+    "source": "",
+    "approved": true,
+    "verification": "Opinion. No statistics. Owner to review the Roman Urdu.",
+    "layout": "before_after",
+    "stats": [
+      {
+        "label": "KHUD PACKING",
+        "value": "Aap ka waqt",
+        "sub": "Har order par aap ka waqt lagta hai"
+      },
+      {
+        "label": "WAREHOUSE TEAM",
+        "value": "Team sambhale",
+        "sub": "Pick, pack aur dispatch team karti hai"
+      }
+    ],
+    "callout": {
+      "lead": "Sochne wali baat:",
+      "text": "Orders barhein to dekhein ke aap ka waqt packing mein lag raha hai ya business barhane mein."
+    },
+    "takeaway": "Apna waqt business barhane par lagayein.",
+    "accent_word": "business barhane",
+    "posted_at": "2026-11-24T19:41:55+05:00",
+    "facebook_id": "1458101140714852_122114968971538117"
   }
 ]

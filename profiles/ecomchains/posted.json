@@ -673,5 +673,36 @@
     "source_line": "Source: Retail Times, 30 Jul 2026",
     "posted_at": "2026-11-24T07:50:50+05:00",
     "facebook_id": "116391599989538_1556999156447580"
+  },
+  {
+    "id": "ec-n11",
+    "hook": "Big brands joined. Small sellers kept growing.",
+    "lesson": "Major brands' TikTok Shop sales nearly doubled in 2025, while TikTok says 215,000+ US small sellers are active.",
+    "caption": "Modern Retail reported earlier this year that sales from major brands on TikTok Shop nearly doubled in 2025. Ulta Beauty, Sally Beauty and Disney are among the larger companies that have launched storefronts.\n\nTikTok Shop says more than 215,000 small businesses are actively selling in the US, up 25% year over year, and its executives say the arrival of big brands hasn't slowed small sellers. That's the platform's own view.\n\nDoes more competition worry you, or push you to stand out? 👇\n\n#TikTokShop #TikTokShopSeller #Ecommerce #StartupStories",
+    "source": "https://digiday.com/marketing/tiktok-shop-says-sales-from-u-s-small-businesses-climbed-66-in-2025/",
+    "approved": true,
+    "verification": "Read on Modern Retail via Digiday (22 May 2026). Platform view.",
+    "layout": "before_after",
+    "stats": [
+      {
+        "label": "MAJOR BRANDS' SALES, 2025",
+        "value": "~2x",
+        "sub": "nearly doubled, per Modern Retail"
+      },
+      {
+        "label": "US SMALL SELLERS ACTIVE",
+        "value": "215,000+",
+        "sub": "up 25% in a year, per TikTok Shop"
+      }
+    ],
+    "callout": {
+      "lead": "Ulta Beauty, Sally Beauty and Disney",
+      "text": "have launched storefronts. TikTok executives say this hasn't slowed small sellers."
+    },
+    "takeaway": "Small sellers still have room, TikTok says.",
+    "accent_word": "TikTok says",
+    "source_line": "Source: Modern Retail, 22 May 2026",
+    "posted_at": "2026-11-24T19:41:55+05:00",
+    "facebook_id": "116391599989538_1557570366390459"
   }
 ]

@@ -1,14 +1,5 @@
 [
   {
-    "id": "sb-n13",
-    "hook": "Khud packing ya warehouse team?",
-    "lesson": "Orders barhein to dekhein ke aap ka waqt packing mein lag raha hai ya business barhane mein.",
-    "caption": "Jab orders kam hon to khud packing theek lagti hai. Lekin orders barhein to sochein: aap ka waqt packing mein lag raha hai ya business barhane mein?\n\nWarehouse team pick, pack aur dispatch sambhal sakti hai, aur aap apna waqt dusre kaamon par laga sakte hain.\n\nAap ka din ka kitna waqt packing mein jata hai? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
-    "source": "",
-    "approved": true,
-    "verification": "Opinion. No statistics. Owner to review the Roman Urdu."
-  },
-  {
     "id": "sb-n14",
     "hook": "Shipping label ki 5 aam ghaltiyan.",
     "lesson": "Adhoora address, ghalat postcode, ghalat wazan ya size, ghalat label, aur contact detail ka na hona.",
