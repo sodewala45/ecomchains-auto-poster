@@ -484,5 +484,38 @@
     "accent_word": "brand ka hissa",
     "posted_at": "2026-11-24T02:48:32+05:00",
     "facebook_id": "1458101140714852_122114651565538117"
+  },
+  {
+    "id": "sb-n12",
+    "hook": "Rush se pehle 4 qadam.",
+    "lesson": "Bestsellers pehchanein, stock jaldi bhejein, packaging dekhein, warehouse se plan poochein.",
+    "caption": "Busy season se pehle ye 4 qadam uthayein:\n\n1. Pichle mahinon ke bestsellers pehchanein\n2. Rush se kuch hafte pehle maal UK pohancha dein\n3. Boxes aur labels ka saaman dekhein\n4. Warehouse se busy dino ke dispatch ka plan poochein\n\nRush se pehle plan, rush mein sukoon. Aap ka sab se busy mahina kaun sa hota hai? 👇\n\nDetails ke liye inbox karein.\n\n#UKSellers #3PL #Ecommerce #PakistanToUK",
+    "source": "",
+    "approved": true,
+    "verification": "Opinion / general advice. No statistics. Owner to review the Roman Urdu.",
+    "layout": "steps",
+    "steps": [
+      {
+        "title": "Bestsellers pehchanein",
+        "text": "Pichle mahinon ke tez bikne wale items dekhein."
+      },
+      {
+        "title": "Stock jaldi bhejein",
+        "text": "Rush se kuch hafte pehle maal UK pohancha dein."
+      },
+      {
+        "title": "Packaging ka saaman dekhein",
+        "text": "Boxes aur labels kam na parein."
+      },
+      {
+        "title": "Warehouse se poochein",
+        "text": "Busy dino mein dispatch ka unka plan samjhein."
+      }
+    ],
+    "numbered": true,
+    "takeaway": "Rush se pehle plan, rush mein sukoon.",
+    "accent_word": "plan",
+    "posted_at": "2026-11-24T07:50:50+05:00",
+    "facebook_id": "1458101140714852_122114716683538117"
   }
 ]
