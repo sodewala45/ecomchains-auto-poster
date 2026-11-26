@@ -138,5 +138,36 @@
     "source_line": "Source: GlobalData via EcomCrew, May 2026",
     "posted_at": "2026-11-26T00:39:51+05:00",
     "facebook_id": "1316394608231136_122120142861508348"
+  },
+  {
+    "id": "tk-06",
+    "hook": "What’s left after one affiliate sale?",
+    "lesson": "If that number is too thin, the rate is too high.",
+    "caption": "Before you offer a commission, do this sum for one sale:\n\nSelling price\n− Product cost\n− Platform fee\n− Shipping and packaging\n− Creator commission\n= What’s actually left\n\nIf what’s left is too thin to cover returns and ad spend, the rate is too high. Test it on your best-selling product first.\n\nWhich line eats the most of your margin? 👇\n\n#TikTokShop #TikTokShopSeller #CreatorMarketing #EcommerceGrowth",
+    "source": "",
+    "approved": true,
+    "verification": "Method only, no numbers.",
+    "layout": "hook",
+    "label": "Do the math",
+    "headline": "What’s left after {{one affiliate sale?}}",
+    "sub": "If that number is too thin, the rate is too high.",
+    "items": [
+      "Selling price",
+      "Product cost",
+      "Platform fee",
+      "Shipping and packaging",
+      "Creator commission",
+      "What’s actually left"
+    ],
+    "marks": [
+      "+",
+      "−",
+      "−",
+      "−",
+      "−",
+      "="
+    ],
+    "posted_at": "2026-11-27T00:20:18+05:00",
+    "facebook_id": "1316394608231136_122120483703508348"
   }
 ]
