@@ -256,5 +256,21 @@
     "source_line": "Source: Retail Gazette",
     "posted_at": "2026-12-02T03:24:23+05:00",
     "facebook_id": "1316394608231136_122121718689508348"
+  },
+  {
+    "id": "tk-11",
+    "hook": "Running ads on a creator’s video? The commission can still apply.",
+    "lesson": "Check how the Shop Ads commission rate is set on your products.",
+    "caption": "If you run Shop Ads on a creator’s affiliate video, TikTok’s help centre says the standard commission rate still applies to eligible sales unless a separate Shop Ads rate is set. That separate rate is only available to invited sellers.\n\nSo one ad can mean paying for the ad spend and the commission. Check both before you scale a creator video with ads.\n\nDid you count commission when you worked out your ad return? 👇\n\n#TikTokShop #TikTokShopSeller #CreatorMarketing #EcommerceGrowth",
+    "source": "https://ads.tiktok.com/help/article/about-setting-different-affiliate-commission-rates-for-tiktok-shop-ads?lang=en",
+    "approved": true,
+    "verification": "VERIFIED today on TikTok's help page (updated March 2026): ads that use affiliate posts still earn the standard commission unless a Shop Ads rate is set; the Shop Ads rate is for invited sellers only.",
+    "layout": "hook",
+    "label": "Ads + creators",
+    "headline": "Running ads on a creator’s video? {{The commission can still apply.}}",
+    "sub": "Check how the Shop Ads commission rate is set on your products.",
+    "source_line": "Source: TikTok Ads Help Center",
+    "posted_at": "2026-12-03T08:35:09+05:00",
+    "facebook_id": "1316394608231136_122122028025508348"
   }
 ]
