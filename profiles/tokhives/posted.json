@@ -288,5 +288,21 @@
     "source_line": "Source: TikTok Shop seller guidance",
     "posted_at": "2026-12-04T10:03:42+05:00",
     "facebook_id": "1316394608231136_122122333827508348"
+  },
+  {
+    "id": "tk-04",
+    "hook": "If the order is returned, the commission comes back.",
+    "lesson": "A full return refunds all of it. A partial return refunds it for those items.",
+    "caption": "If an affiliate-driven order is returned, TikTok’s seller guidance says the commission on it comes back to you: all of it for a full return, and the part on the refunded items for a partial one.\n\nRules can differ by market, so confirm the details in your Seller Center.\n\nHave you checked how returns affect what you pay creators? 👇\n\n#TikTokShop #TikTokShopSeller #CreatorMarketing #EcommerceGrowth",
+    "source": "https://www.keyouyun.com/?p=28028",
+    "approved": true,
+    "verification": "HOLD until confirmed in a US/UK Seller Center. Same source as tk-03. Client confirmed commission returns on return. CONFIRM partial-return wording in US/UK Seller Center.",
+    "layout": "hook",
+    "label": "Good to know",
+    "headline": "If the order is returned, {{the commission comes back.}}",
+    "sub": "A full return refunds all of it. A partial return refunds it for those items.",
+    "source_line": "Source: TikTok Shop seller guidance",
+    "posted_at": "2026-12-05T04:06:08+05:00",
+    "facebook_id": "1316394608231136_122122537821508348"
   }
 ]
