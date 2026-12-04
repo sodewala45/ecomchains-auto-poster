@@ -46,6 +46,10 @@ def profile_dir(tmp_path, monkeypatch):
     pdir.mkdir()
     for f in ("profile.json", "posts.json"):
         (pdir / f).write_text((Path(run.PROFILES) / "ecomchains" / f).read_text())
+    (pdir / "posts.json").write_text(json.dumps([{
+        "id": "airbnb-cereal", "hook": "Test hook", "lesson": "Test lesson",
+        "caption": "Test caption", "approved": True,
+    }]), encoding="utf-8")
     monkeypatch.setattr(run, "OUT", tmp_path / "out")
     return pdir
 
@@ -88,6 +92,36 @@ def test_instagram_failure_still_advances_but_reports_failure(profile_dir, monke
 def test_dry_run_writes_no_state_and_needs_no_credentials(profile_dir):
     assert run.process_profile(profile_dir, {}, NOW, dry_run=True)
     assert not (profile_dir / "state.json").exists()
+
+
+def test_explicit_image_path_is_used_and_copied_to_artifact(profile_dir, monkeypatch, tmp_path):
+    root = tmp_path / "repo"
+    source = root / "profiles" / "ecomchains" / "assets" / "preview.png"
+    source.parent.mkdir(parents=True)
+    source.write_bytes(b"preview-png")
+    monkeypatch.setattr(run, "ROOT", root)
+    monkeypatch.setattr(run, "OUT", root / "out")
+    post = {
+        "id": "explicit-image",
+        "hook": "A hook",
+        "lesson": "A lesson",
+        "caption": "A caption",
+        "approved": True,
+        "image_path": "profiles/ecomchains/assets/preview.png",
+    }
+    (profile_dir / "posts.json").write_text(json.dumps([post]), encoding="utf-8")
+    uploaded = []
+    monkeypatch.setattr(
+        run.graph,
+        "upload_photo",
+        lambda page_id, token, image, caption: uploaded.append((image.read_bytes(), image.suffix)) or {"id": "p1"},
+    )
+    creds = {"ecomchains": {"page_id": "1", "page_token": "t"}}
+
+    assert run.process_profile(profile_dir, creds, NOW)
+    assert uploaded == [(b"preview-png", ".png")]
+    artifact = root / "out" / "ecomchains_2026-11-08_explicit-image.png"
+    assert artifact.read_bytes() == b"preview-png"
 
 
 def test_missing_credentials_fails_cleanly(profile_dir):

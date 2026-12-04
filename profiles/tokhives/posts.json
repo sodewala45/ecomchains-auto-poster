@@ -124,5 +124,15 @@
     "source": "",
     "approved": true,
     "verification": "Opinion / rule of thumb. No statistics. Client to review the wording."
+  },
+  {
+    "id": "sample-tokhives-affiliate-video-authorization",
+    "hook": "A creator’s affiliate video isn’t automatically an ad asset.",
+    "lesson": "Confirm authorization before boosting; the creator keeps ownership and can switch authorization off.",
+    "caption": "A creator’s affiliate video isn’t automatically an ad asset.\n\nTikTok’s Ads Help says creators can authorize sellers to use affiliate videos in Shop Ads through Creator Center’s Privacy settings or while adding a product to their showcase. It says creators keep ownership, and authorization can be switched off. Before you boost a creator’s clip, confirm permission for paid use and check that the video promotes your product.\n\nDoes your creator brief separate organic posting from paid ad use?\n\nNot affiliated with TikTok.\n\n#TikTokShop #CreatorMarketing #AffiliateMarketing #PaidSocial",
+    "source": "https://ads.tiktok.com/resources/help/article/how-to-authorize-affiliate-videos-for-shop-ads",
+    "approved": true,
+    "verification": "Opened TikTok Ads Help, last updated March 2026. It says creators may authorize sellers through Creator Center privacy settings or when adding a product to their showcase; creators retain ownership, can turn authorization off, and sellers may use only videos promoting their products. No performance or commission claim used.",
+    "image_path": "profiles/tokhives/assets/sample-tokhives-affiliate-video-authorization.png"
   }
 ]

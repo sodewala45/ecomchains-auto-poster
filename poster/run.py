@@ -132,8 +132,22 @@ def process_profile(pdir, secrets, now, dry_run=False, force=False):
         return True
 
     today = now.date().isoformat()
-    image = render_post(post, profile, OUT / f"{name}_{today}_{post['id']}.jpg",
-                        seed=sum(map(ord, post["id"])), log=lambda m: log(f"[{name}] {m}"))
+    image_path = post.get("image_path")
+    if image_path:
+        root = ROOT.resolve()
+        candidate = (root / image_path).resolve()
+        if not candidate.is_relative_to(root):
+            raise ValueError(f"[{name}] image_path must stay inside the repository")
+        if candidate.suffix.lower() not in {".jpg", ".jpeg", ".png"}:
+            raise ValueError(f"[{name}] image_path must be a JPEG or PNG")
+        if not candidate.is_file():
+            raise FileNotFoundError(f"[{name}] image_path does not exist: {image_path}")
+        OUT.mkdir(parents=True, exist_ok=True)
+        image = OUT / f"{name}_{today}_{post['id']}{candidate.suffix.lower()}"
+        image.write_bytes(candidate.read_bytes())
+    else:
+        image = render_post(post, profile, OUT / f"{name}_{today}_{post['id']}.jpg",
+                            seed=sum(map(ord, post["id"])), log=lambda m: log(f"[{name}] {m}"))
     if dry_run:
         log(f"[{name}] DRY RUN, would post '{post['id']}' (image: {image.name})\n{post['caption']}\n")
         return True

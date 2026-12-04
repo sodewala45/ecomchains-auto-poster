@@ -28,6 +28,8 @@ Instagram account 3 times a day (09:00, 15:00, 21:00 Pakistan time). It renders 
 
 Add entries to `profiles/ecomchains/posts.json` (keep `id` unique). Set `"approved": false` to
 pause one without deleting it. Check every fact before you add it: the poster does not.
+An optional `image_path` can point to a JPEG or PNG inside the repository; when present, that exact
+image is published instead of a generated text card. Keep the file path within the repository.
 
 ## Adding another page
 

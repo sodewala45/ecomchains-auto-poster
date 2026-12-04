@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "sample-sellerbridge-dnr-fulfilment-method",
+    "hook": "Parcel par “Delivered” likha hai, lekin buyer ko nahi mila?",
+    "lesson": "Pehle fulfilment method check karein: 3PL mein seller case manage karta hai; 4PL/FBT mein platform support flow follow hota hai.",
+    "caption": "Parcel par “Delivered” likha hai, lekin buyer ko nahi mila?\n\nPehle fulfilment method dekhein. TikTok Shop UK ki guide ke mutabiq, Shipped by Seller (3PL) mein seller DNR case khud review aur manage karta hai. Shipped via Platform (4PL) ya FBT orders mein buyer ko TikTok Shop support flow ki taraf guide karein; seller ko apni taraf se manual refund nahi dena chahiye. Ye farq order ke shipping method ke liye hai, is liye Seller Center ka current case workflow aur carrier tracking check karein.\n\nAap pehle fulfilment method check karte hain?\n\n#TikTokShopUK #UKFulfilment #PakistaniSellers #SellerTips",
+    "source": "https://seller-uk.tiktok.com/university/essay?knowledge_id=3090164211615490",
+    "approved": true,
+    "verification": "Opened TikTok Shop UK Seller Center’s DNR guide, updated 19 June 2026. It says sellers manage Delivered Not Received cases for Shipped by Seller (3PL); for Shipped via Platform (4PL) or FBT, buyers should use TikTok Shop support and sellers should not manually refund. No delivery-time, price, statistic, or legal/customs claim used. Roman Urdu draft for the user to review.",
+    "image_path": "profiles/uk-3pl/assets/sample-sellerbridge-dnr-fulfilment-method.png"
+  }
+]
