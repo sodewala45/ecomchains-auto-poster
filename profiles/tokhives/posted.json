@@ -272,5 +272,21 @@
     "source_line": "Source: TikTok Ads Help Center",
     "posted_at": "2026-12-03T08:35:09+05:00",
     "facebook_id": "1316394608231136_122122028025508348"
+  },
+  {
+    "id": "tk-03",
+    "hook": "With creator commission, you pay when an order completes.",
+    "lesson": "No completed order, no commission.",
+    "caption": "With creator commission on TikTok Shop, you pay when an order completes. No completed order, no commission.\n\nTikTok’s seller guidance describes the commission as deducted when the order settles, not billed up front. Rules can differ by market, so check the details in your own Seller Center.\n\nDid you know commission works this way, or did you assume it was paid up front? 👇\n\n#TikTokShop #TikTokShopSeller #CreatorMarketing #EcommerceGrowth",
+    "source": "https://www.keyouyun.com/?p=28028",
+    "approved": true,
+    "verification": "HOLD until confirmed in a US/UK Seller Center. Third-party copy of TikTok seller guidance (looks like a non-US market). Client confirmed the refund rule. CONFIRM in US/UK Seller Center before posting.",
+    "layout": "hook",
+    "label": "Commission",
+    "headline": "With creator commission, {{you pay when an order completes.}}",
+    "sub": "No completed order, no commission.",
+    "source_line": "Source: TikTok Shop seller guidance",
+    "posted_at": "2026-12-04T10:03:42+05:00",
+    "facebook_id": "1316394608231136_122122333827508348"
   }
 ]
