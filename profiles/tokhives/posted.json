@@ -304,5 +304,21 @@
     "source_line": "Source: TikTok Shop seller guidance",
     "posted_at": "2026-12-05T04:06:08+05:00",
     "facebook_id": "1316394608231136_122122537821508348"
+  },
+  {
+    "id": "tk-16",
+    "hook": "73% of surveyed users turn to TikTok Shop for creator-backed product inspiration.",
+    "lesson": "GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop.",
+    "caption": "In a GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop, 73% of TikTok Shop users said they go there for inspiration when considering creator-backed products, according to a Modern Retail report shared by Digiday.\n\nSurvey data from the platform's own research should be read with care, but the direction matters for brands: creators are part of how shoppers get ideas, not only how they check out.\n\nDoes your product have creator content that inspires, or only ads that sell? 👇\n\nNot affiliated with TikTok.\n\n#TikTokShop #TikTokShopSeller #CreatorMarketing #EcommerceGrowth",
+    "source": "https://digiday.com/marketing/tiktok-shop-says-sales-from-u-s-small-businesses-climbed-66-in-2025/",
+    "approved": true,
+    "verification": "Read on Digiday/Modern Retail (22 May 2026). Survey commissioned by TikTok Shop.",
+    "layout": "hook",
+    "label": "Survey",
+    "headline": "{{73%}} of surveyed users turn to TikTok Shop for creator-backed product inspiration.",
+    "sub": "GlobalData survey of 6,000 US consumers, commissioned by TikTok Shop.",
+    "source_line": "Source: GlobalData via Digiday, May 2026",
+    "posted_at": "2026-12-05T18:07:57+05:00",
+    "facebook_id": "1316394608231136_122122686045508348"
   }
 ]
