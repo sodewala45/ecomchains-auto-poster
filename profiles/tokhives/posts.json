@@ -107,5 +107,15 @@
     "approved": true,
     "verification": "Opened TikTok Ads Help, last updated March 2026. It says creators may authorize sellers through Creator Center privacy settings or when adding a product to their showcase; creators retain ownership, can turn authorization off, and sellers may use only videos promoting their products. No performance or commission claim used.",
     "image_path": "profiles/tokhives/assets/sample-tokhives-affiliate-video-authorization.png"
+  },
+  {
+    "id": "tk-20261207-open-collab-inventory",
+    "hook": "Open collaboration starts with a stock check.",
+    "lesson": "Only invite demand for products you can actually fulfil.",
+    "caption": "Opening products to creators can widen the pool—but check stock before you switch it on.\n\nTikTok's Seller Center guide says an open collaboration lets creators discover products and promote them. It specifically reminds sellers to make sure enough product is in stock. You can choose products individually, or include all products, and may require approval before creators reach out.\n\nThat makes inventory planning part of creator-program planning: start with items you can support, then review requests and stock as interest comes in. Confirm the available controls in your own Seller Center.\n\nHow do you decide which products are ready for creator discovery?\n\nNot affiliated with TikTok.\n\n#TikTokShop #CreatorMarketing #AffiliateMarketing #InventoryPlanning",
+    "source": "https://ads.tiktok.com/help/article/about-open-collaborations-in-seller-center?lang=en",
+    "approved": true,
+    "verification": "Opened TikTok Business Help Center, “About open collaborations in Seller Center,” dated Aug 2025. It says sellers can add specific or all products, may require approval before creators reach out, and should ensure sufficient stock. Advice is paraphrased; no commission or performance claim.",
+    "image_path": "profiles/tokhives/assets/tk-20261207-open-collab-inventory.png"
   }
 ]
