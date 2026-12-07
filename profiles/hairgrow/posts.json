@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hg-20261207-pattern-hair-loss",
+    "hook": "مردوں میں بال کم ہونے کے مختلف پیٹرن ہوتے ہیں",
+    "lesson": "اکثر ہیئر لائن پیچھے یا سر کے اوپر thinning دیکھی جا سکتی ہے۔",
+    "caption": "مردوں میں عام male-pattern hair loss اکثر آہستہ آہستہ ہیئر لائن پیچھے ہونے یا سر کے اوپر بال پتلے ہونے سے ظاہر ہو سکتا ہے۔ لیکن ہر بال جھڑنے کی وجہ یہی نہیں ہوتی۔ صرف شکل دیکھ کر خود تشخیص نہ کریں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔ اگر آپ پریشان ہیں تو مستند ڈاکٹر یا ڈرماٹولوجسٹ سے بات کریں۔\n\nکیا آپ نے بالوں میں کوئی نئی تبدیلی محسوس کی ہے؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairHealth #ScalpCare",
+    "source": "https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/alopecia/",
+    "approved": true,
+    "verification": "Opened NHS inform Alopecia guidance (updated 18 Nov 2026). It describes male-pattern hair loss in adult men as often involving a receding hairline and thinning at the top; hormonal and genetic factors may contribute. Caption avoids diagnosis and treatment claims; general information disclaimer included.",
+    "image_path": "profiles/hairgrow/assets/hg-20261207-pattern-hair-loss.png"
+  },
+  {
+    "id": "hg-20261207-many-causes",
+    "hook": "بال جھڑنے کی وجہ ہمیشہ ایک جیسی نہیں ہوتی",
+    "lesson": "بیماری، دباؤ، وزن میں کمی یا آئرن کی کمی بعض صورتوں میں وجہ بن سکتی ہے۔",
+    "caption": "بال جھڑنے کی کئی وجوہات ہو سکتی ہیں۔ NHS کے مطابق بعض صورتوں میں بیماری، ذہنی دباؤ، وزن میں کمی یا آئرن کی کمی عارضی hair loss سے وابستہ ہو سکتی ہے۔ اس لیے ہر شخص کے لیے ایک ہی وجہ فرض کرنا درست نہیں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔ وجہ جاننے کے لیے مستند ڈاکٹر سے مشورہ کریں، خاص طور پر اگر بال اچانک یا غیر معمولی طور پر جھڑ رہے ہوں۔\n\nآپ کو یہ بات پہلے معلوم تھی؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairFallAwareness #Wellness",
+    "source": "https://www.nhs.uk/symptoms/hair-loss/",
+    "approved": true,
+    "verification": "Opened NHS Hair loss guidance, last reviewed 24 Jan 2024. It lists illness, stress, cancer treatment, weight loss and iron deficiency among possible temporary causes. No individual diagnosis or treatment claim is made; disclaimer included.",
+    "image_path": "profiles/hairgrow/assets/hg-20261207-many-causes.png"
+  },
+  {
+    "id": "hg-20261207-when-to-see-doctor",
+    "hook": "اچانک بال جھڑیں؟ وجہ معلوم کرنا اہم ہے",
+    "lesson": "ڈاکٹر وقت، رفتار اور scalp دیکھ کر اگلا قدم طے کر سکتا ہے۔",
+    "caption": "اگر بال اچانک، غیر متوقع یا تیزی سے جھڑ رہے ہوں تو خود سے وجہ طے نہ کریں۔ NHS inform کے مطابق ڈاکٹر عموماً بال جھڑنے کی کیفیت پوچھتا اور بالوں کا معائنہ کرتا ہے؛ بعض اوقات مزید جانچ بھی درکار ہو سکتی ہے۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔ اپنی علامات کے بارے میں مستند ڈاکٹر سے بات کریں۔\n\nکیا آپ نے اس بارے میں ڈاکٹر سے مشورہ کیا ہے؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairLossSupport #HealthAwareness",
+    "source": "https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/alopecia/",
+    "approved": true,
+    "verification": "Opened NHS inform Alopecia guidance (updated 18 Nov 2026). It advises contacting a GP for abnormal, unexpected or sudden hair loss; diagnosis may involve questions, examination and sometimes blood tests. No product or efficacy claim is included.",
+    "image_path": "profiles/hairgrow/assets/hg-20261207-when-to-see-doctor.png"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "hairgrow",
+  "display_name": "HAIRGROW",
+  "kicker": "بالوں کی عمومی صحت",
+  "footer": "Hairgrow | عمومی آگاہی",
+  "accent": [
+    42,
+    190,
+    125
+  ],
+  "secondary": [
+    120,
+    220,
+    170
+  ],
+  "posts_per_day": 3,
+  "min_gap_minutes": 60,
+  "mode": "queue",
+  "paused": true
+}
