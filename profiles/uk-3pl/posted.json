@@ -598,5 +598,17 @@
     "image_path": "profiles/uk-3pl/assets/sample-sellerbridge-dnr-fulfilment-method.png",
     "posted_at": "2026-12-05T04:06:08+05:00",
     "facebook_id": "1458101140714852_122118906495538117"
+  },
+  {
+    "id": "sb-20261207-eori-import-check",
+    "hook": "UK warehouse se pehle importer ka EORI check karein.",
+    "lesson": "GB imports mein EORI aur customs roles pehle clear karein.",
+    "caption": "UK warehouse mein stock bhejne se pehle importer ka EORI aur customs ka zimma clear karein.\n\nGOV.UK ke mutabiq England, Scotland ya Wales mein bahar se maal import karne ke liye aam tor par GB se shuru hone wala EORI number chahiye; Northern Ireland ke kuch moves mein XI number darkar ho sakta hai. Import declaration mein commodity code aur maal ki value bhi deni hoti hai. Rules route aur maal ke hisaab se badal sakte hain.\n\nShipment se pehle importer, carrier ya customs agent ke saath zimmedari likh kar tay karein. Yeh general maloomat hai, legal ya customs advice nahi.\n\nAap apni shipment mein importer of record kis ko rakh rahe hain?\n\n#PakistanToUK #UKFulfilment #EcommerceSeller #ImportPlanning",
+    "source": "https://www.gov.uk/import-goods-into-uk",
+    "approved": true,
+    "verification": "Opened GOV.UK “Import goods into the UK: step by step” on 2026-12-07. It distinguishes GB from Northern Ireland and says GB imports need a GB-prefixed EORI; commodity code and goods value are part of declaration. General information only; no individual advice or delivery promise.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261207-eori-import-check.png",
+    "posted_at": "2026-12-07T19:56:05+05:00",
+    "facebook_id": "1458101140714852_122119783395538117"
   }
 ]
