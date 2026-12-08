@@ -10,5 +10,17 @@
     "image_path": "profiles/hairgrow/assets/hg-20261207-pattern-hair-loss.png",
     "posted_at": "2026-12-08T09:55:08+05:00",
     "facebook_id": "1380037022027638_1020231584476273"
+  },
+  {
+    "id": "hg-20261207-many-causes",
+    "hook": "بال جھڑنے کی وجہ ہمیشہ ایک جیسی نہیں ہوتی",
+    "lesson": "بیماری، دباؤ، وزن میں کمی یا آئرن کی کمی بعض صورتوں میں وجہ بن سکتی ہے۔",
+    "caption": "بال جھڑنے کی کئی وجوہات ہو سکتی ہیں۔ NHS کے مطابق بعض صورتوں میں بیماری، ذہنی دباؤ، وزن میں کمی یا آئرن کی کمی عارضی hair loss سے وابستہ ہو سکتی ہے۔ اس لیے ہر شخص کے لیے ایک ہی وجہ فرض کرنا درست نہیں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔ وجہ جاننے کے لیے مستند ڈاکٹر سے مشورہ کریں، خاص طور پر اگر بال اچانک یا غیر معمولی طور پر جھڑ رہے ہوں۔\n\nآپ کو یہ بات پہلے معلوم تھی؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairFallAwareness #Wellness",
+    "source": "https://www.nhs.uk/symptoms/hair-loss/",
+    "approved": true,
+    "verification": "Opened NHS Hair loss guidance, last reviewed 24 Jan 2024. It lists illness, stress, cancer treatment, weight loss and iron deficiency among possible temporary causes. No individual diagnosis or treatment claim is made; disclaimer included.",
+    "image_path": "profiles/hairgrow/assets/hg-20261207-many-causes.png",
+    "posted_at": "2026-12-08T20:19:04+05:00",
+    "facebook_id": "1380037022027638_1020723211093777"
   }
 ]
