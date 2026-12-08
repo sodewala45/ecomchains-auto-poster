@@ -38,5 +38,15 @@
     "approved": true,
     "verification": "Opened the NHS Hair loss page (last reviewed 24 Jan 2024) and AAD diagnosis/treatment guidance. NHS lists illness, stress, cancer treatment, weight loss and iron deficiency among possible temporary causes and suggests seeing a GP if worried. Caption paraphrases the general causes, includes a medical disclaimer, and makes no product efficacy, regrowth or treatment claim; the exact lotion CTA was approved by the user.",
     "image_path": "profiles/hairgrow/assets/hg-20261207-lotion-cta.png"
+  },
+  {
+    "id": "hg-20261208-normal-shedding",
+    "hook": "روزانہ کچھ بال گرنا معمول کا حصہ ہو سکتا ہے",
+    "lesson": "NHS کے مطابق روزانہ 50 سے 100 بال گر سکتے ہیں۔",
+    "caption": "روزانہ کچھ بال گرنا معمول کا حصہ ہو سکتا ہے۔\n\nNHS کے مطابق عام طور پر روزانہ 50 سے 100 بال گر سکتے ہیں، اور یہ اکثر معمول کی shedding ہوتی ہے۔ یہ صرف عمومی حد ہے، کسی فرد کی تشخیص نہیں۔ اگر بال اچانک، غیر متوقع طور پر یا آپ کی فکر کے مطابق زیادہ جھڑ رہے ہوں تو مستند ڈاکٹر یا ڈرماٹولوجسٹ سے بات کریں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔\n\nبالوں کے جھڑنے کے بارے میں آپ کا کیا سوال ہے؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairFallAwareness #ScalpCare",
+    "source": "https://www.nhs.uk/symptoms/hair-loss/",
+    "approved": true,
+    "verification": "Opened NHS “Hair loss” guidance (last reviewed 24 Jan 2024). It says losing 50–100 hairs a day is normal and often unnoticed, and advises seeing a GP if worried. Urdu caption paraphrases this as general awareness, not a diagnostic threshold, and recommends a qualified doctor/dermatologist for concerning loss; no treatment or product claim.",
+    "image_path": "profiles/hairgrow/assets/hg-20261208-normal-shedding.jpg"
   }
 ]
