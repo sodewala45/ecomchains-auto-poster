@@ -610,5 +610,17 @@
     "image_path": "profiles/uk-3pl/assets/sb-20261207-eori-import-check.png",
     "posted_at": "2026-12-07T19:56:05+05:00",
     "facebook_id": "1458101140714852_122119783395538117"
+  },
+  {
+    "id": "sb-20261208-inbound-stock-check",
+    "hook": "Stock shelf par rakhne se pehle count karein.",
+    "lesson": "Delivery ko order se milayein; damage bhi note karein.",
+    "caption": "Stock shelf par rakhne se pehle count karein.\n\nShopify ki inventory-receiving guide ke mutabiq, delivery ko purchase order se milayein, product codes aur quantity check karein, aur damage dekhein. Stock rakhne se pehle farq note karein, phir inventory count update karein.\n\nPakistan se UK bhejne walay sellers apne warehouse ke saath tay karein ke cartons kaun check karega aur kami ya damage ki report kaise hogi. Yeh aam operational maloomat hai, legal ya customs advice nahi.\n\nAap inbound stock ka count kis se confirm karte hain?\n\n#PakistanToUK #UKFulfilment #InventoryControl #EcommerceSeller",
+    "source": "https://www.shopify.com/blog/receiving-inventory",
+    "approved": true,
+    "verification": "Opened Shopify “Receiving Inventory: Process, Steps, and Tips.” It recommends checking received descriptions, product codes and quantities against the purchase order, inspecting for damage, recording discrepancies, and updating inventory records. Caption paraphrases operational guidance, without prices, delivery promises, or legal/customs claims.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261208-inbound-stock-check.jpg",
+    "posted_at": "2026-12-08T09:55:08+05:00",
+    "facebook_id": "1458101140714852_122119979397538117"
   }
 ]

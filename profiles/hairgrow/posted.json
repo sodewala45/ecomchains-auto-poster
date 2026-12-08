@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "hg-20261207-pattern-hair-loss",
+    "hook": "مردوں میں بال کم ہونے کے مختلف پیٹرن ہوتے ہیں",
+    "lesson": "اکثر ہیئر لائن پیچھے یا سر کے اوپر thinning دیکھی جا سکتی ہے۔",
+    "caption": "مردوں میں عام male-pattern hair loss اکثر آہستہ آہستہ ہیئر لائن پیچھے ہونے یا سر کے اوپر بال پتلے ہونے سے ظاہر ہو سکتا ہے۔ لیکن ہر بال جھڑنے کی وجہ یہی نہیں ہوتی۔ صرف شکل دیکھ کر خود تشخیص نہ کریں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔ اگر آپ پریشان ہیں تو مستند ڈاکٹر یا ڈرماٹولوجسٹ سے بات کریں۔\n\nکیا آپ نے بالوں میں کوئی نئی تبدیلی محسوس کی ہے؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairHealth #ScalpCare",
+    "source": "https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/alopecia/",
+    "approved": true,
+    "verification": "Opened NHS inform Alopecia guidance (updated 18 Nov 2026). It describes male-pattern hair loss in adult men as often involving a receding hairline and thinning at the top; hormonal and genetic factors may contribute. Caption avoids diagnosis and treatment claims; general information disclaimer included.",
+    "image_path": "profiles/hairgrow/assets/hg-20261207-pattern-hair-loss.png",
+    "posted_at": "2026-12-08T09:55:08+05:00",
+    "facebook_id": "1380037022027638_1020231584476273"
+  }
+]
