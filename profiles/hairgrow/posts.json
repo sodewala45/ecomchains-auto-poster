@@ -1,15 +1,5 @@
 [
   {
-    "id": "hg-20261207-when-to-see-doctor",
-    "hook": "اچانک بال جھڑیں؟ وجہ معلوم کرنا اہم ہے",
-    "lesson": "ڈاکٹر وقت، رفتار اور scalp دیکھ کر اگلا قدم طے کر سکتا ہے۔",
-    "caption": "اگر بال اچانک، غیر متوقع یا تیزی سے جھڑ رہے ہوں تو خود سے وجہ طے نہ کریں۔ NHS inform کے مطابق ڈاکٹر عموماً بال جھڑنے کی کیفیت پوچھتا اور بالوں کا معائنہ کرتا ہے؛ بعض اوقات مزید جانچ بھی درکار ہو سکتی ہے۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔ اپنی علامات کے بارے میں مستند ڈاکٹر سے بات کریں۔\n\nکیا آپ نے اس بارے میں ڈاکٹر سے مشورہ کیا ہے؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairLossSupport #HealthAwareness",
-    "source": "https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/alopecia/",
-    "approved": true,
-    "verification": "Opened NHS inform Alopecia guidance (updated 18 Nov 2026). It advises contacting a GP for abnormal, unexpected or sudden hair loss; diagnosis may involve questions, examination and sometimes blood tests. No product or efficacy claim is included.",
-    "image_path": "profiles/hairgrow/assets/hg-20261207-when-to-see-doctor.png"
-  },
-  {
     "id": "hg-20261207-lotion-cta",
     "hook": "بالوں کی نگہداشت ہر شخص کے لیے مختلف ہوتی ہے",
     "lesson": "بال جھڑنے کی وجوہات مختلف ہو سکتی ہیں؛ اپنی علامات پر دھیان دیں۔",
