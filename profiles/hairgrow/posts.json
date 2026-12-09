@@ -1,15 +1,5 @@
 [
   {
-    "id": "hg-20261207-lotion-cta",
-    "hook": "بالوں کی نگہداشت ہر شخص کے لیے مختلف ہوتی ہے",
-    "lesson": "بال جھڑنے کی وجوہات مختلف ہو سکتی ہیں؛ اپنی علامات پر دھیان دیں۔",
-    "caption": "بال جھڑنے کی وجوہات ایک جیسی نہیں ہوتیں۔ NHS کے مطابق بعض صورتوں میں بیماری، ذہنی دباؤ، وزن میں کمی یا آئرن کی کمی عارضی بال جھڑنے سے وابستہ ہو سکتی ہے۔ اگر بالوں کا جھڑنا آپ کو پریشان کرے تو مستند ڈاکٹر سے بات کریں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔\n\nHairgrow Lotion Istemal karen.\n\nبالوں کی نگہداشت کے بارے میں آپ کا کیا سوال ہے؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairCare #HairLossAwareness",
-    "source": "https://www.nhs.uk/symptoms/hair-loss/",
-    "approved": true,
-    "verification": "Opened the NHS Hair loss page (last reviewed 24 Jan 2024) and AAD diagnosis/treatment guidance. NHS lists illness, stress, cancer treatment, weight loss and iron deficiency among possible temporary causes and suggests seeing a GP if worried. Caption paraphrases the general causes, includes a medical disclaimer, and makes no product efficacy, regrowth or treatment claim; the exact lotion CTA was approved by the user.",
-    "image_path": "profiles/hairgrow/assets/hg-20261207-lotion-cta.png"
-  },
-  {
     "id": "hg-20261208-normal-shedding",
     "hook": "روزانہ کچھ بال گرنا معمول کا حصہ ہو سکتا ہے",
     "lesson": "NHS کے مطابق روزانہ 50 سے 100 بال گر سکتے ہیں۔",
