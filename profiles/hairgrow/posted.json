@@ -46,5 +46,17 @@
     "image_path": "profiles/hairgrow/assets/hg-20261207-lotion-cta.png",
     "posted_at": "2026-12-09T06:45:51+05:00",
     "facebook_id": "1380037022027638_1021184591047639"
+  },
+  {
+    "id": "hg-20261208-normal-shedding",
+    "hook": "روزانہ کچھ بال گرنا معمول کا حصہ ہو سکتا ہے",
+    "lesson": "NHS کے مطابق روزانہ 50 سے 100 بال گر سکتے ہیں۔",
+    "caption": "روزانہ کچھ بال گرنا معمول کا حصہ ہو سکتا ہے۔\n\nNHS کے مطابق عام طور پر روزانہ 50 سے 100 بال گر سکتے ہیں، اور یہ اکثر معمول کی shedding ہوتی ہے۔ یہ صرف عمومی حد ہے، کسی فرد کی تشخیص نہیں۔ اگر بال اچانک، غیر متوقع طور پر یا آپ کی فکر کے مطابق زیادہ جھڑ رہے ہوں تو مستند ڈاکٹر یا ڈرماٹولوجسٹ سے بات کریں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔\n\nبالوں کے جھڑنے کے بارے میں آپ کا کیا سوال ہے؟\n\n#بالوں_کی_صحت #مردانہ_صحت #HairFallAwareness #ScalpCare",
+    "source": "https://www.nhs.uk/symptoms/hair-loss/",
+    "approved": true,
+    "verification": "Opened NHS “Hair loss” guidance (last reviewed 24 Jan 2024). It says losing 50–100 hairs a day is normal and often unnoticed, and advises seeing a GP if worried. Urdu caption paraphrases this as general awareness, not a diagnostic threshold, and recommends a qualified doctor/dermatologist for concerning loss; no treatment or product claim.",
+    "image_path": "profiles/hairgrow/assets/hg-20261208-normal-shedding.jpg",
+    "posted_at": "2026-12-09T22:45:49+05:00",
+    "facebook_id": "1380037022027638_1021941567638608"
   }
 ]
