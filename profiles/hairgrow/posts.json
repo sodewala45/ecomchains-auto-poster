@@ -208,5 +208,15 @@
     "approved": true,
     "verification": "Opened AAD damage-habits article; it explains damaged hair may be fragile and break. This is not a diagnosis.",
     "image_path": "profiles/hairgrow/assets/hg-20261211-fragile-hair.png"
+  },
+  {
+    "id": "hg-20261211-dandruff-not-hygiene",
+    "hook": "خشکی عام ہے؛ یہ صرف صفائی کی کمی نہیں۔",
+    "lesson": "این ایچ ایس کے مطابق خشکی عام جلدی کیفیت ہے؛ خراب صفائی اس کی وجہ نہیں۔",
+    "caption": "خشکی عام جلدی کیفیت ہے؛ اسے صرف صفائی کی کمی نہ سمجھیں۔\n\nاین ایچ ایس کے مطابق خراب صفائی خشکی کی وجہ نہیں، اگرچہ باقاعدگی سے بال نہ دھونے پر یہ زیادہ نمایاں ہو سکتی ہے۔\n\nکھوپڑی کی صحت کے بارے میں آپ کیا جاننا چاہیں گے؟\n\nاگر خشکی دیر تک رہے، درد ہو، کھوپڑی بہت خارش کرے یا سرخ یا سوجی ہوئی ہو تو ڈاکٹر سے مشورہ کریں۔ بال اچانک، غیر متوقع یا تشویش ناک انداز میں جھڑیں تو مستند ڈاکٹر یا ماہرِ جلد سے رجوع کریں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔\n\n#بالوںکیصحت #کھوپڑی_کی_صحت #خشکی #عمومیآگاہی",
+    "source": "https://www.nhs.uk/conditions/dandruff/",
+    "verification": "Opened NHS Dandruff page, last reviewed 2026-07-27. It describes dandruff as common and says poor hygiene does not cause it, though it may be more noticeable when hair is not washed regularly; advises medical help for persistent, painful, very itchy, red, or swollen symptoms. Caption is general education only, with no diagnosis or treatment/product claim.",
+    "image_path": "profiles/hairgrow/assets/hg-20261211-dandruff-not-hygiene.png",
+    "approved": true
   }
 ]

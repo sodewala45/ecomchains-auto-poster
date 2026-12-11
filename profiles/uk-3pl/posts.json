@@ -208,5 +208,15 @@
     "approved": true,
     "verification": "Opened GOV.UK import-goods guide; it describes C79 for VAT-registered businesses. Caption is general and directs individualized advice to HMRC/adviser.",
     "image_path": "profiles/uk-3pl/assets/sb-20261211-vat-record.jpg"
+  },
+  {
+    "id": "sb-20261211-tracking-reference",
+    "hook": "Tracking ke liye receipt ka reference number sambhal ke rakhein.",
+    "lesson": "Post Office ke mutabiq tracked Royal Mail item ko reference number se dhoonda ja sakta hai.",
+    "caption": "Post Office ke mutabiq Royal Mail ke tracked item ke liye receipt par diya gaya reference number chahiye; sirf naam ya address se tracking nahi hoti.\n\nOrder ID ke saath carrier reference ek jagah record rakhein. Platform ya carrier ke masle ko current Seller Center ya carrier workflow se handle karein.\n\nAap dispatch reference kahan note karte hain?\n\n#SellerBridgeUK #UKFulfilment #ParcelTracking #PakistaniSellers",
+    "source": "https://www.postoffice.co.uk/track-trace",
+    "verification": "Opened the Post Office track-and-trace page this run. It says a Royal Mail tracked item needs the receipt reference number and cannot be tracked by name or address alone. Post gives no delivery promise and routes cases to current platform/carrier processes. Distinct from prior label-error, tracking-status, and stock-record posts.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-tracking-reference.png",
+    "approved": true
   }
 ]

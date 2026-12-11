@@ -197,5 +197,15 @@
     "approved": true,
     "verification": "Opened FTC Disclosures 101. It cautions against claims requiring proof the advertiser does not have; paraphrased without efficacy promises.",
     "image_path": "profiles/tokhives/assets/tk-20261211-claim-evidence.jpg"
+  },
+  {
+    "id": "tk-20261211-open-approval-gate",
+    "hook": "Open collaboration can still have an approval gate.",
+    "lesson": "TikTok Shop US lets sellers require approval before creators participate.",
+    "caption": "Open Collaboration can make selected products visible to TikTok Shop creators. The US Seller Center says sellers can enable Require Approval mode so only approved creators may participate. Check your current Affiliate Center settings before choosing access for a product.\n\nHow do you balance creator access with review?\n\nNot affiliated with TikTok.\n\n#TikTokShop #AffiliateMarketing #BrandPartnerships #EcommerceBrands",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=6837873164896001&lang=en",
+    "verification": "Opened the TikTok Shop US Seller Center page updated 2026-12-09. It says Open Collaboration may use Require Approval mode so only approved creators can participate. Wording is limited to this current US feature; does not claim results or commission mechanics. Distinct from existing stock checks, creator fit, briefing, samples, and disclosure posts.",
+    "image_path": "profiles/tokhives/assets/tk-20261211-open-approval-gate.png",
+    "approved": true
   }
 ]
