@@ -127,5 +127,75 @@
     "approved": true,
     "verification": "Opened TikTok Shop US Seller University “Setting Up Affiliate Collaborations” (updated 2026-11-10). Its target-collaboration guide lists creator recommendation reasons including similar promoted products, follower interest or purchase, and profile/customer fit. Mechanic is US-specific; caption tells UK brands to confirm local controls. No commission or results claim.",
     "image_path": "profiles/tokhives/assets/tk-20261208-recommendation-fit.jpg"
+  },
+  {
+    "id": "tk-20261211-gifted-product",
+    "hook": "A free product is still a brand connection.",
+    "lesson": "FTC says free or discounted items can need disclosure.",
+    "caption": "A gifted sample is not automatically a neutral mention.\n\nFTC staff guidance says creators should disclose a brand relationship when they receive free or discounted products and then mention them. Make the disclosure clear so audiences can weigh the recommendation.\n\nHow do you brief creators on gifted-product posts?\n\nNot affiliated with TikTok.\n\n#CreatorMarketing #BrandPartnerships #Disclosure #Tokhives",
+    "source": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "approved": true,
+    "verification": "Opened FTC Disclosures 101. It identifies free/discounted products as a material connection requiring disclosure when endorsing.",
+    "image_path": "profiles/tokhives/assets/tk-20261211-gifted-product.jpg"
+  },
+  {
+    "id": "tk-20261211-disclosure-placement",
+    "hook": "Put the disclosure beside the recommendation.",
+    "lesson": "A profile bio or hidden caption line is easy to miss.",
+    "caption": "A disclosure works only when viewers can see it with the endorsement.\n\nFTC staff guidance says to place it where it is hard to miss, not only on a profile page or behind “more.” For brands, that means checking the placement in the actual post or video.\n\nWhere would you look for it first?\n\nNot affiliated with TikTok.\n\n#CreatorMarketing #InfluencerDisclosure #BrandSafety #Tokhives",
+    "source": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "approved": true,
+    "verification": "Opened FTC Disclosures 101. It says disclosures should be hard to miss and close to the endorsement, not only in a profile or behind a click.",
+    "image_path": "profiles/tokhives/assets/tk-20261211-disclosure-placement.jpg"
+  },
+  {
+    "id": "tk-20261211-plain-language",
+    "hook": "“Collab” may not explain the relationship.",
+    "lesson": "FTC recommends simple, clear disclosure language.",
+    "caption": "Short labels can be unclear to someone seeing the post for the first time.\n\nFTC staff guidance recommends simple terms such as “ad” or “sponsored” and warns against vague shorthand. Ask whether a viewer can understand the connection without guessing.\n\nWhat wording would be clearest to your audience?\n\nNot affiliated with TikTok.\n\n#CreatorMarketing #SponsoredContent #Disclosure #Tokhives",
+    "source": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "approved": true,
+    "verification": "Opened FTC Disclosures 101. It recommends simple, clear language and flags vague shorthand such as “sp” or “collab.”",
+    "image_path": "profiles/tokhives/assets/tk-20261211-plain-language.jpg"
+  },
+  {
+    "id": "tk-20261211-language-match",
+    "hook": "Write the disclosure in the post’s language.",
+    "lesson": "FTC says disclosures should use the endorsement language.",
+    "caption": "A disclosure should be understandable to the audience watching the endorsement.\n\nFTC staff guidance says the disclosure should be in the same language as the endorsement. If a creator posts in another language, plan the disclosure in that language too.\n\nDo your campaign templates cover localization?\n\nNot affiliated with TikTok.\n\n#CreatorMarketing #GlobalMarketing #Disclosure #Tokhives",
+    "source": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "approved": true,
+    "verification": "Opened FTC Disclosures 101. It says disclosures should use the same language as the endorsement.",
+    "image_path": "profiles/tokhives/assets/tk-20261211-language-match.jpg"
+  },
+  {
+    "id": "tk-20261211-video-disclosure",
+    "hook": "A caption alone may miss video viewers.",
+    "lesson": "FTC says video disclosures belong in the video too.",
+    "caption": "Some people watch with sound off; others do not read the caption.\n\nFTC staff guidance says a video endorsement should include the disclosure in the video, not just in its description. It notes that both visual and audio disclosure can help viewers notice it.\n\nHow do you check disclosure placement on video?\n\nNot affiliated with TikTok.\n\n#CreatorMarketing #VideoMarketing #Disclosure #Tokhives",
+    "source": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "approved": true,
+    "verification": "Opened FTC Disclosures 101. It says video disclosures should appear in the video, and mentions both visual and audio presentation.",
+    "image_path": "profiles/tokhives/assets/tk-20261211-video-disclosure.jpg"
+  },
+  {
+    "id": "tk-20261211-actual-experience",
+    "hook": "Do not script a creator’s product experience.",
+    "lesson": "FTC says creators should not describe an experience they did not have.",
+    "caption": "A creator’s endorsement should reflect what they actually experienced.\n\nFTC staff guidance says an influencer cannot talk about an experience with a product they have not tried. Keep campaign copy from turning a product description into a made-up personal testimonial.\n\nHow do you keep creator language authentic?\n\nNot affiliated with TikTok.\n\n#CreatorMarketing #BrandPartnerships #Authenticity #Tokhives",
+    "source": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "approved": true,
+    "verification": "Opened FTC Disclosures 101. It says influencers cannot talk about experience with a product they have not tried.",
+    "image_path": "profiles/tokhives/assets/tk-20261211-actual-experience.jpg"
+  },
+  {
+    "id": "tk-20261211-claim-evidence",
+    "hook": "A creator brief cannot replace evidence for a product claim.",
+    "lesson": "FTC says claims needing proof require support the advertiser has.",
+    "caption": "A polished script does not make a performance claim true.\n\nFTC staff guidance says creators should not make product claims that require proof the advertiser does not have. Review the claim and its support before asking a creator to repeat it.\n\nWhich claim would you verify before launch?\n\nNot affiliated with TikTok.\n\n#CreatorMarketing #BrandSafety #ProductClaims #Tokhives",
+    "source": "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+    "approved": true,
+    "verification": "Opened FTC Disclosures 101. It cautions against claims requiring proof the advertiser does not have; paraphrased without efficacy promises.",
+    "image_path": "profiles/tokhives/assets/tk-20261211-claim-evidence.jpg"
   }
 ]

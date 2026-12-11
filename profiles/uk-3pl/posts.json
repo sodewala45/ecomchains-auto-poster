@@ -1,1 +1,212 @@
-[]
+[
+  {
+    "id": "sb-20261211-sku-variation",
+    "hook": "Har variation ka apna SKU rakhein.",
+    "lesson": "Shopify ke mutabiq SKU har product variation ko pehchan sakta hai.",
+    "caption": "Aik product ke size ya rang badlein to stock record bhi alag pehchaan maangta hai.\n\nShopify ke inventory guide mein har variation ke liye alag SKU ki misaal di gayi hai. Apne system mein aisi coding rakhein jo picker ko sahi item tak le jaye.\n\nAap variations ko kaise pehchante hain?\n\n#SellerBridgeUK #InventoryControl #EcommercePakistan #UKFulfilment",
+    "source": "https://www.shopify.com/blog/inventory-tracking",
+    "approved": true,
+    "verification": "Opened Shopify inventory tracking guide. It explains SKUs as unique identifiers for product variations; examples are not copied.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-sku-variation.jpg"
+  },
+  {
+    "id": "sb-20261211-location-record",
+    "hook": "Quantity ke saath location bhi record karein.",
+    "lesson": "Shopify inventory tracking location fields ko cover karta hai.",
+    "caption": "Sirf “kitna stock” nahi, “kahan pada hai” bhi zaroori record hai.\n\nShopify ke mutabiq inventory tracking quantity ke saath warehouse, shelf ya bin ki location bhi dekh sakti hai. Apni locations ko naam dein jo team ko samajh aaye.\n\nAap ka stock map kitna clear hai?\n\n#SellerBridgeUK #WarehouseOps #StockControl #UKEcommerce",
+    "source": "https://www.shopify.com/blog/inventory-tracking",
+    "approved": true,
+    "verification": "Opened Shopify inventory tracking guide; it defines tracking as including quantity and location.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-location-record.jpg"
+  },
+  {
+    "id": "sb-20261211-stock-status",
+    "hook": "Sellable aur damaged stock ko alag status dein.",
+    "lesson": "Inventory status reserved, damaged ya in-transit ho sakta hai.",
+    "caption": "Har unit shelf par ho to bhi zaroori nahi ke woh sale ke liye tayyar ho.\n\nShopify ke inventory guide mein status jaise sellable, reserved, damaged aur in transit ka zikr hai. Apne record mein status alag rakhein taa-ke order available units par hi bane.\n\nAap returns ko kis status mein rakhte hain?\n\n#SellerBridgeUK #InventoryStatus #WarehouseOps #EcommercePakistan",
+    "source": "https://www.shopify.com/blog/inventory-tracking",
+    "approved": true,
+    "verification": "Opened Shopify inventory tracking guide; it lists inventory status examples including sellable, reserved, damaged and in transit.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-stock-status.jpg"
+  },
+  {
+    "id": "sb-20261211-movement-history",
+    "hook": "Har stock movement ka record rakhein.",
+    "lesson": "Receipt, sale, return aur transfer inventory history ka hissa hain.",
+    "caption": "Stock count tab samajh aata hai jab uski movement bhi samne ho.\n\nShopify ke guide ke mutabiq inventory record mein receive, sale, return aur transfer ki movement history shamil ho sakti hai. Agar count mein farq aaye to aakhri movement se jaanch shuru karein.\n\nKis movement ka log miss ho jata hai?\n\n#SellerBridgeUK #StockMovement #InventoryControl #UKFulfilment",
+    "source": "https://www.shopify.com/blog/inventory-tracking",
+    "approved": true,
+    "verification": "Opened Shopify inventory tracking guide; it lists received, sold, returned and transferred movement history.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-movement-history.jpg"
+  },
+  {
+    "id": "sb-20261211-small-cycle-count",
+    "hook": "Chhote stock groups ko baqaidgi se count karein.",
+    "lesson": "Shopify cycle counting ko phased counts ke taur par samjhata hai.",
+    "caption": "Pura warehouse ek din rokne ke bajaye chhote groups ka schedule ban sakta hai.\n\nShopify cycle-count guide ke mutabiq cycle counting mein chhote product groups ko muqarrar waqt par gina jata hai. Apni team aur stock movement ke mutabiq cadence tay karein.\n\nAap pehle kis shelf se shuru karenge?\n\n#SellerBridgeUK #CycleCount #WarehouseOps #StockControl",
+    "source": "https://www.shopify.com/blog/cycle-count",
+    "approved": true,
+    "verification": "Opened Shopify cycle-count guide; it defines scheduled counts of small product groups and contrasts them with full physical counts.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-small-cycle-count.jpg"
+  },
+  {
+    "id": "sb-20261211-count-after-transfer",
+    "hook": "Location transfer ke baad dono sides match karein.",
+    "lesson": "Shopify cycle-count guide lists location moves as checkpoints.",
+    "caption": "Transfer entry aur shelf count ka milna zaroori hai.\n\nShopify ke guide mein locations ke darmiyan stock move hone ke baad count ko checkpoint bataya gaya hai. Transfer bhejne aur receive karne ka record update karein, phir discrepancy note karein.\n\nKya aap transfer ko dono locations par close karte hain?\n\n#SellerBridgeUK #StockTransfer #WarehouseOps #InventoryControl",
+    "source": "https://www.shopify.com/blog/cycle-count",
+    "approved": true,
+    "verification": "Opened Shopify cycle-count guide; it lists inventory moves between locations as an opportunity-based count trigger.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-count-after-transfer.jpg"
+  },
+  {
+    "id": "sb-20261211-record-discrepancy",
+    "hook": "Count ka farq seedha overwrite na karein.",
+    "lesson": "Shopify kehta hai discrepancy ka sabab note aur investigate karein.",
+    "caption": "System aur shelf alag hon to wajah samajhna bhi process ka hissa hai.\n\nShopify cycle-count guidance item, farq, location, date aur recent activity record karne ko kehti hai. Is note se receiving, return ya transfer error dhoondhna asaan hota hai.\n\nAap discrepancy ki note mein kya rakhte hain?\n\n#SellerBridgeUK #StockAudit #WarehouseOps #EcommercePakistan",
+    "source": "https://www.shopify.com/blog/cycle-count",
+    "approved": true,
+    "verification": "Opened Shopify cycle-count guide; it recommends documenting discrepancy amount, location, date and related activity, then investigating.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-record-discrepancy.jpg"
+  },
+  {
+    "id": "sb-20261211-zero-stock-check",
+    "hook": "System zero dikhaye to physical shelf bhi check karein.",
+    "lesson": "Shopify recommends verifying zero-count items in cycle counts.",
+    "caption": "Zero stock ka record ghalat bhi ho sakta hai.\n\nShopify cycle-count guide ke mutabiq system mein out-of-stock dikhne wale items ko physically confirm karna missing ya misrecorded stock pakar sakta hai.\n\nKya aap zero-stock items ka spot check karte hain?\n\n#SellerBridgeUK #StockAccuracy #CycleCount #UKFulfilment",
+    "source": "https://www.shopify.com/blog/cycle-count",
+    "approved": true,
+    "verification": "Opened Shopify cycle-count guide; it advises physically confirming items the system shows as out of stock.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-zero-stock-check.jpg"
+  },
+  {
+    "id": "sb-20261211-close-transactions",
+    "hook": "Count se pehle pending stock entries close karein.",
+    "lesson": "Shopify says records and open transactions affect count accuracy.",
+    "caption": "Receiving, returns ya transfers abhi record ho rahe hon to shelf aur system match karna mushkil hota hai.\n\nShopify cycle-count guide count shuru karne se pehle transactions close karne aur inventory records review karne ko kehti hai. Team ke liye aik clear cut-off rakhain.\n\nAap count ka cut-off kaise set karte hain?\n\n#SellerBridgeUK #CycleCount #InventoryRecords #WarehouseOps",
+    "source": "https://www.shopify.com/blog/cycle-count",
+    "approved": true,
+    "verification": "Opened Shopify cycle-count guide; it advises closing transactions and reviewing records before counting.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-close-transactions.jpg"
+  },
+  {
+    "id": "sb-20261211-count-by-activity",
+    "hook": "Har SKU ko ek jaisi frequency se count karna zaroori nahi.",
+    "lesson": "Shopify suggests considering value, movement and operational impact.",
+    "caption": "Fast-moving ya zyada ahm stock par count ka focus alag ho sakta hai.\n\nShopify cycle-count guide counting method chunne mein product value, activity aur fulfilment frequency dekhne ko kehti hai. Apna schedule actual movement ke mutabiq banayein.\n\nKaunsa item aap zyada baar count karna chahenge?\n\n#SellerBridgeUK #InventoryPlanning #CycleCount #UKWarehouse",
+    "source": "https://www.shopify.com/blog/cycle-count",
+    "approved": true,
+    "verification": "Opened Shopify cycle-count guide; it says method choice can consider financial risk, operational impact and activity.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-count-by-activity.jpg"
+  },
+  {
+    "id": "sb-20261211-stock-adjustment",
+    "hook": "Stock adjust karein to wajah bhi darj karein.",
+    "lesson": "Shopify inventory guide recommends recording adjustment reasons.",
+    "caption": "Number badal dena discrepancy ka record mita sakta hai.\n\nShopify ke cycle-count steps mein physical count ke baad system update karna aur adjustment ki wajah record karna shamil hai. Apne tool mein reason field ko khaali na chhorein.\n\nAap adjustment ki wajah kaise log karte hain?\n\n#SellerBridgeUK #StockAdjustment #InventoryControl #EcommercePakistan",
+    "source": "https://www.shopify.com/blog/cycle-count",
+    "approved": true,
+    "verification": "Opened Shopify cycle-count guide; it says update records to physical inventory and use adjustment reasons.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-stock-adjustment.jpg"
+  },
+  {
+    "id": "sb-20261211-barcode-mismatch",
+    "hook": "Barcode aur on-hand balance na mile to foran note karein.",
+    "lesson": "Shopify lists scan-record mismatches as a count trigger.",
+    "caption": "Mismatch ko agle hafte tak chhorne se pick ke waqt uljhan ho sakti hai.\n\nShopify cycle-count guide barcode scan, requisition ya shipment record ka on-hand balance se na milna count ka ek trigger batati hai. Pehle item aur location dobara confirm karein.\n\nAap mismatch kis team ko bhejte hain?\n\n#SellerBridgeUK #BarcodeScanning #WarehouseOps #StockControl",
+    "source": "https://www.shopify.com/blog/cycle-count",
+    "approved": true,
+    "verification": "Opened Shopify cycle-count guide; barcode/record mismatches are listed as a trigger for verification.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-barcode-mismatch.jpg"
+  },
+  {
+    "id": "sb-20261211-sku-across-channels",
+    "hook": "Aik SKU ko channels aur warehouse records mein consistent rakhein.",
+    "lesson": "Shopify uses SKU to identify each product variation.",
+    "caption": "Online listing, pick list aur shelf label aik hi variant ko refer karne chahiye.\n\nShopify inventory guide SKU ko product variation ka unique code batata hai. Apne channels aur warehouse record mein naming ko milayein taa-ke wrong variant pick na ho.\n\nAap ke SKU rules kitne consistent hain?\n\n#SellerBridgeUK #SKUManagement #MultiChannelSelling #UKFulfilment",
+    "source": "https://www.shopify.com/blog/inventory-tracking",
+    "approved": true,
+    "verification": "Opened Shopify inventory tracking guide; it describes SKUs as unique variation identifiers. No platform-specific guarantee is claimed.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-sku-across-channels.jpg"
+  },
+  {
+    "id": "sb-20261211-commodity-code",
+    "hook": "UK import ke liye supplier ka code akela kaafi na samjhein.",
+    "lesson": "GOV.UK says UK commodity codes determine import treatment.",
+    "caption": "Customs code product ki description se linked hota hai.\n\nGOV.UK ke mutabiq commodity code import declaration par istemal hota hai aur duty, import VAT ya licence checks par asar daal sakta hai. Overseas code ko UK Trade Tariff se check karne ka kaha gaya hai.\n\nKya aap ne apne item ka UK code verify kiya hai?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #UKCustoms #ImportPlanning #PakistanSellers",
+    "source": "https://www.gov.uk/guidance/finding-commodity-codes-for-imports-or-exports",
+    "approved": true,
+    "verification": "Opened HMRC/GOV.UK commodity-code guidance, last updated 2022-08-22. UK classification can be complex; caption explicitly says not legal/customs advice.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-commodity-code.jpg"
+  },
+  {
+    "id": "sb-20261211-declaration-handler",
+    "hook": "Shipment se pehle clear karein customs declaration kaun karega.",
+    "lesson": "GOV.UK says importers may appoint a transporter or customs agent.",
+    "caption": "Customs paperwork ki zimmedari pehle samajh lein.\n\nGOV.UK import steps ke mutabiq aap declarations khud kar sakte hain ya kisi transporter/customs agent ko appoint kar sakte hain. Apni shipment se pehle role aur required information confirm karein.\n\nAap ka declaration workflow kis ke paas hai?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #UKCustoms #ImportPlanning #PakistanSellers",
+    "source": "https://www.gov.uk/import-goods-into-uk",
+    "approved": true,
+    "verification": "Opened GOV.UK import-goods step-by-step guide. It says importers can handle declarations themselves or use a transporter/customs agent.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-declaration-handler.jpg"
+  },
+  {
+    "id": "sb-20261211-import-records",
+    "hook": "Commercial invoices aur customs papers sambhal kar rakhein.",
+    "lesson": "GOV.UK says import records must be kept.",
+    "caption": "A shipment complete ho jaye tab bhi paperwork ka kaam khatam nahi hota.\n\nGOV.UK import guide commercial invoices aur customs paperwork rakhne ko kehti hai. Apne record mein shipment ke mutaliq files aik jagah milne layak rakhein.\n\nAap documents ko kaise organize karte hain?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #ImportRecords #UKCustoms #PakistanSellers",
+    "source": "https://www.gov.uk/import-goods-into-uk",
+    "approved": true,
+    "verification": "Opened GOV.UK import-goods guide; step 11 says keep commercial invoices and customs paperwork.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-import-records.jpg"
+  },
+  {
+    "id": "sb-20261211-licence-check",
+    "hook": "Product ship karne se pehle licence rules check karein.",
+    "lesson": "GOV.UK lists product groups that may need certificates or licences.",
+    "caption": "Kuch product types ke liye extra import steps ho sakte hain.\n\nGOV.UK ki import checklist animals/products, plants, food aur kai controlled categories ke liye licence ya certificate ki zaroorat batati hai. Apne exact item par current rules check karein.\n\nKya aap ne apni category ki requirement dekhi hai?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #UKImports #CustomsChecks #PakistanSellers",
+    "source": "https://www.gov.uk/import-goods-into-uk",
+    "approved": true,
+    "verification": "Opened GOV.UK import-goods guide; it lists product groups that may require licences or certificates. This is not legal/customs advice.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-licence-check.jpg"
+  },
+  {
+    "id": "sb-20261211-importer-eori-scope",
+    "hook": "EORI ki zaroorat route aur role ke mutabiq check karein.",
+    "lesson": "GOV.UK explains EORI requirements vary by movement and circumstances.",
+    "caption": "Har cross-border case ek jaisa nahi hota.\n\nGOV.UK ke mutabiq kuch international movements ke liye EORI darkar hota hai; zaroorat goods, route aur customs role par depend karti hai. Shipment ke liye current eligibility check karein.\n\nKya aap ka importer role clear hai?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #EORI #UKCustoms #PakistanSellers",
+    "source": "https://www.gov.uk/eori",
+    "approved": true,
+    "verification": "Opened GOV.UK EORI guidance; it describes several movement/role cases and exceptions. The caption avoids a universal rule.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-importer-eori-scope.jpg"
+  },
+  {
+    "id": "sb-20261211-import-checklist",
+    "hook": "UK import process mein code aur value dono tayyar rakhein.",
+    "lesson": "GOV.UK lists commodity code and goods value for declarations.",
+    "caption": "Customs declaration ke liye product ki pehchan aur declared value dono ka record chahiye.\n\nGOV.UK import steps commodity code aur goods value ko declaration ke liye zaroori batati hain. Apne shipment papers mein ye details verify karne ka workflow banayein.\n\nAap ka data source kaunsa document hota hai?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #UKImport #CustomsRecords #PakistanSellers",
+    "source": "https://www.gov.uk/import-goods-into-uk",
+    "approved": true,
+    "verification": "Opened GOV.UK import-goods guide; it says import declarations include commodity code and goods value. Disclaimer included.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-import-checklist.jpg"
+  },
+  {
+    "id": "sb-20261211-label-rules",
+    "hook": "Stock bhejne se pehle product labelling rules dekhein.",
+    "lesson": "GOV.UK includes labelling and marketing checks in import steps.",
+    "caption": "Label ko sirf warehouse shelf ka masla na samjhein.\n\nGOV.UK import checklist mein labelling, marking aur marketing rules check karna shamil hai. Product aur destination ke mutabiq current requirement dekhein; yeh general maloomat hai, legal/customs advice nahi.\n\nAap label ko shipment se pehle kaun check karta hai?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #UKProductRules #ImportPlanning #PakistanSellers",
+    "source": "https://www.gov.uk/import-goods-into-uk",
+    "approved": true,
+    "verification": "Opened GOV.UK import-goods guide, step 7. It includes labelling/marking/marketing checks; disclaimer included.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-label-rules.jpg"
+  },
+  {
+    "id": "sb-20261211-vat-record",
+    "hook": "Import VAT record ko shipment file ke saath rakhein.",
+    "lesson": "GOV.UK mentions import VAT and the C79 for VAT-registered businesses.",
+    "caption": "Tax paperwork ko stock receipt record se alag na hone dein.\n\nGOV.UK ke mutabiq VAT-registered business import VAT certificate C79 ke zariye paid import VAT claim kar sakti hai. Apni eligibility aur current tax steps HMRC se check karein.\n\nAap import documents kis file mein rakhte hain?\n\nYeh general maloomat hai, tax ya customs advice nahi. Apni halat ke liye HMRC ya qualified adviser se tasdeeq karein.\n\n#SellerBridgeUK #ImportVAT #UKCustoms #PakistanSellers",
+    "source": "https://www.gov.uk/import-goods-into-uk",
+    "approved": true,
+    "verification": "Opened GOV.UK import-goods guide; it describes C79 for VAT-registered businesses. Caption is general and directs individualized advice to HMRC/adviser.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-vat-record.jpg"
+  }
+]

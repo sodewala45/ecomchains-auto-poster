@@ -8,5 +8,225 @@
     "approved": false,
     "verification": "Read on Modern Retail via Digiday (22 May 2026). Charm.io estimates.",
     "blocked_reason": "Facebook error 368 on 2026-12-05"
+  },
+  {
+    "id": "ec-20261211-search-trends",
+    "hook": "A search trend is a question, not a PO.",
+    "lesson": "Search Insights shows hot, trending and lower-supply keywords.",
+    "caption": "A rising search term is a research lead, not a purchase order.\n\nTikTok Shop US Seller Center says Search Insights surfaces hot, trending and low-competition keywords. Check whether a term truly describes your product before changing a title or sourcing stock.\n\nWhich search signal do you check first?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductResearch #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4613202404771597",
+    "approved": true,
+    "verification": "Opened TikTok Shop US Search Insights (updated 2026-07-13). The page defines the keyword categories and frames opportunities as signals, not guaranteed sales. CTA is the approved user wording; TikProfitPro feature page checked.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-search-trends.jpg"
+  },
+  {
+    "id": "ec-20261211-search-metrics",
+    "hook": "Impressions are only the first checkpoint.",
+    "lesson": "Compare search clicks and orders with exposure.",
+    "caption": "Search impressions alone do not tell the full story.\n\nTikTok Shop US Search Insights includes search impressions, click-through rate, orders and conversion rate. Compare those measures across a consistent time range before deciding whether a listing needs a new image, clearer wording or a different product.\n\nWhich metric would you inspect next?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #SellerAnalytics #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4613202404771597",
+    "approved": true,
+    "verification": "Opened the current US Search Insights guide. It lists search GMV, orders, impressions, CTR and conversion rate; this post avoids a performance or outcome claim.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-search-metrics.jpg"
+  },
+  {
+    "id": "ec-20261211-postview-search",
+    "hook": "What shoppers search after a video can guide your next test.",
+    "lesson": "Use post-view terms only when they fit the item.",
+    "caption": "A product video can lead viewers to search in their own words.\n\nTikTok Shop US Search Insights describes post-view searches as queries made after a specific video. Review related terms, then use only the ones that accurately describe your product. A search trend does not make an unrelated keyword relevant.\n\nWould post-view terms change how you describe your product?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductDiscovery #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4613202404771597",
+    "approved": true,
+    "verification": "Opened TikTok Shop US Search Insights; post-view searches are queries following a video. The relevance point is a practical reading of the official guidance and listing policy.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-postview-search.jpg"
+  },
+  {
+    "id": "ec-20261211-lowcompetition",
+    "hook": "“Low competition” describes supply, not profit.",
+    "lesson": "TikTok defines these terms as relatively limited product supply.",
+    "caption": "A low-competition keyword is not a margin forecast.\n\nTikTok Shop US says these keywords have relatively limited product supply. That can help you spot a gap to investigate, but you still need a matching product, accurate listing details and a supplier you have checked.\n\nWhat would you verify before buying stock?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductResearch #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4613202404771597",
+    "approved": true,
+    "verification": "Opened Search Insights and TikProfitPro first-party feature page. TikTok defines low-competition keywords by relative product supply; the caption does not promise profit.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-lowcompetition.jpg"
+  },
+  {
+    "id": "ec-20261211-category-match",
+    "hook": "A search opportunity must fit your actual product.",
+    "lesson": "Link an existing item only when it matches the criteria.",
+    "caption": "Do not bend a product to fit a trending keyword.\n\nTikTok Shop US Search Insights lets sellers link a relevant existing item or publish a new product based on opportunity details. The product listing policy also requires accurate, non-misleading attributes. Relevance comes before the trend label.\n\nHow do you check product-to-keyword fit?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ListingTips #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4613202404771597",
+    "approved": true,
+    "verification": "Opened Search Insights and Product Listing Policy. The post paraphrases their product relevance and accuracy requirements.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-category-match.jpg"
+  },
+  {
+    "id": "ec-20261211-search-rankings",
+    "hook": "Use rankings to ask better questions—not copy a listing.",
+    "lesson": "Search Insights shows top shops and products in a category.",
+    "caption": "A top result can be a reference point, not a template to duplicate.\n\nTikTok Shop US Search Insights lets sellers view category-level shop and product rankings. Study how listings describe relevant products, then write your own accurate title and description. Do not reuse another seller’s photos or claims.\n\nWhat would you compare first?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #EcommerceResearch #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4613202404771597",
+    "approved": true,
+    "verification": "Opened Search Insights and Product Listing Policy. Rankings are an official feature; the post cautions against copying and inaccurate representation.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-search-rankings.jpg"
+  },
+  {
+    "id": "ec-20261211-opportunity-details",
+    "hook": "Open the opportunity details before you source.",
+    "lesson": "Check matching criteria and the product data first.",
+    "caption": "A product tile is only the start of the review.\n\nTikTok Shop US Product Opportunities provides details such as matching criteria and market-trend information. Compare the exact item and eligibility details before adding or matching a listing. Sourcing is still the seller’s responsibility.\n\nWhat detail do you check before contacting a supplier?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductResearch #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4371484668528427",
+    "approved": true,
+    "verification": "Opened TikTok Shop US Product Opportunities (updated 2026-08-25). It describes opportunity details, match criteria and seller responsibility for sourcing.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-opportunity-details.jpg"
+  },
+  {
+    "id": "ec-20261211-exact-product",
+    "hook": "A look-alike is not an exact product match.",
+    "lesson": "TikTok says category and product images must match the opportunity.",
+    "caption": "A similar silhouette can still be a different item.\n\nTikTok Shop US Product Opportunities says sellers should match the exact same product and category shown in the opportunity criteria. Check the item itself, not just its trend or appearance, before submitting a match.\n\nWhat would you compare in the product photos?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductMatching #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4371484668528427",
+    "approved": true,
+    "verification": "Opened Product Opportunities. Its matching instructions emphasize exact product and category criteria; the caption is paraphrased.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-exact-product.jpg"
+  },
+  {
+    "id": "ec-20261211-prefilled-listing",
+    "hook": "Prefilled fields still need your review.",
+    "lesson": "Check every imported listing detail for accuracy.",
+    "caption": "A faster listing is useful only if the details are right.\n\nTikTok Shop US says opportunity listings may come with prefilled information, but sellers should review product information carefully before submitting. Confirm the title, images, variations and claims against the item you will actually ship.\n\nWhich field is easiest to overlook?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ListingAccuracy #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=4371484668528427",
+    "approved": true,
+    "verification": "Opened Product Opportunities and the Product Listing Policy. The official page explicitly says to review prefilled data for accuracy and compliance.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-prefilled-listing.jpg"
+  },
+  {
+    "id": "ec-20261211-keyword-relevance",
+    "hook": "A keyword belongs in a title only if it describes the item.",
+    "lesson": "Relevant terms help shoppers understand the product.",
+    "caption": "A trending word can attract the wrong expectation if it does not fit the item.\n\nTikTok Shop US Search Insights suggests using relevant terms for titles and descriptions. Its listing policy prohibits irrelevant or deceptive keywords and attributes. Keep the wording tied to the product in the box.\n\nWould this keyword still be accurate on the package?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductListings #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921",
+    "approved": true,
+    "verification": "Opened Search Insights and Product Listing Policy. Both support relevance and truthful descriptions; no discoverability guarantee is made.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-keyword-relevance.jpg"
+  },
+  {
+    "id": "ec-20261211-one-page-one-product",
+    "hook": "Keep one product page for the valid variations.",
+    "lesson": "TikTok says size, color and style variants should be grouped.",
+    "caption": "Do not split a product into duplicate pages just to test wording.\n\nTikTok Shop US Product Listing Policy says valid variations such as size, color or style belong under one product page, and duplicate listings may be removed. Keep the page aligned with the actual item and its options.\n\nHow do you organize your variations today?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #CatalogManagement #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921",
+    "approved": true,
+    "verification": "Opened the US Product Listing Policy; it explicitly covers duplicate listings and grouping valid variations.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-one-page-one-product.jpg"
+  },
+  {
+    "id": "ec-20261211-listing-essentials",
+    "hook": "A clear listing starts with the essentials.",
+    "lesson": "Title, description, brand and images must represent the item.",
+    "caption": "Before polishing the hook, make sure the product page identifies the product.\n\nTikTok Shop US lists a title, description, brand, product images and applicable variations among required listing information. Required warnings may also apply. Check the current policy for your product category.\n\nWhich listing field do you audit first?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ListingTips #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921",
+    "approved": true,
+    "verification": "Opened current Product Listing Policy, which names required product detail page fields and legally required disclosures.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-listing-essentials.jpg"
+  },
+  {
+    "id": "ec-20261211-claim-proof",
+    "hook": "Show what the product does without stretching the claim.",
+    "lesson": "TikTok prohibits false, exaggerated or unproven effect claims.",
+    "caption": "A product demo should match what the item can actually do.\n\nTikTok Shop US policy says claims about a product’s function or effects must not be false, exaggerated or unproven. Keep the listing, images and video consistent with the product and the evidence you hold.\n\nHow do you check a claim before it goes live?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductClaims #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921",
+    "approved": true,
+    "verification": "Opened current US Product Listing Policy; the claim accuracy language is paraphrased, with no new product efficacy claim.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-claim-proof.jpg"
+  },
+  {
+    "id": "ec-20261211-origin-claim",
+    "hook": "Make the origin line match the real supply chain.",
+    "lesson": "TikTok requires truthful, accurate origin claims.",
+    "caption": "“Made in” wording is not a decorative detail.\n\nTikTok Shop US Product Listing Policy says origin claims must be truthful and must not mislead shoppers. Check the product’s actual manufacturing and assembly facts before adding a country-of-origin statement.\n\nWho verifies origin wording in your workflow?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductCompliance #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921",
+    "approved": true,
+    "verification": "Opened the current Product Listing Policy. It gives origin claims as an example of required truthfulness; no legal conclusion is added.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-origin-claim.jpg"
+  },
+  {
+    "id": "ec-20261211-supplier-lead",
+    "hook": "A supplier result is a lead, not a verified factory.",
+    "lesson": "TikProfitPro says to compare suppliers and order a sample.",
+    "caption": "A match on a sourcing marketplace does not tell you everything about quality.\n\nTikProfitPro describes supplier search across marketplaces and says its results are examples. Its own site advises ordering a sample before buying in bulk. Treat the result as a lead to check, not a supplier endorsement.\n\nWhat would you inspect in a sample?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #Sourcing #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site. Supplier search is a company feature claim; it says example results and recommends a sample before bulk buying.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-supplier-lead.jpg"
+  },
+  {
+    "id": "ec-20261211-moq-check",
+    "hook": "Check the minimum order before you compare unit cost.",
+    "lesson": "TikProfitPro displays MOQ alongside supplier results.",
+    "caption": "A low unit figure can hide a quantity commitment.\n\nTikProfitPro says its supplier results show unit cost, minimum order and shipping for comparison. Check the minimum order quantity and total commitment together; displayed results are leads, not guaranteed offers.\n\nWhich supplier term do you review first?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #Sourcing #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site; the supplier comparison fields include unit cost, MOQ and shipping. No listed sample price is reused.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-moq-check.jpg"
+  },
+  {
+    "id": "ec-20261211-margin-inputs",
+    "hook": "Model the costs before calling a product profitable.",
+    "lesson": "TikProfitPro calculator includes several cost inputs.",
+    "caption": "A sale price alone does not show what remains.\n\nTikProfitPro says its calculator includes product cost, platform fee, creator commission, shipping and ad cost. Use your own inputs and treat the output as an estimate, not a promise of net profit.\n\nWhich cost is hardest to estimate in advance?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #ProfitPlanning #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site. Calculator inputs are described by the company; no example fee, commission or margin number is repeated.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-margin-inputs.jpg"
+  },
+  {
+    "id": "ec-20261211-margin-scenario",
+    "hook": "A calculator compares assumptions; it cannot guarantee the outcome.",
+    "lesson": "Treat estimates as a planning scenario.",
+    "caption": "Change one cost input and the estimated margin changes.\n\nTikProfitPro describes a profit calculator for sellers to adjust costs and price. Use it to compare scenarios, then check current fees, shipping terms and actual supplier quotes before a buying decision.\n\nWhat would you stress-test first?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #MarginMath #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site. Calculator is presented as an editable estimate; the caption avoids guaranteed outcomes and unverified fee values.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-margin-scenario.jpg"
+  },
+  {
+    "id": "ec-20261211-product-stage",
+    "hook": "A product stage is a lens, not a launch signal.",
+    "lesson": "TikProfitPro labels trends by stage and momentum.",
+    "caption": "“Emerging” does not remove the need to check demand and sourcing.\n\nTikProfitPro says its dashboard groups products by lifecycle stage and shows momentum data. Use that as one research view, then verify the product, supplier and current listing requirements independently.\n\nWhich signal would you check beside stage?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #ProductResearch #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site; trend stages and momentum are company-described features. No numerical trend outcome is claimed.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-product-stage.jpg"
+  },
+  {
+    "id": "ec-20261211-freshness-window",
+    "hook": "Ask what time window a trend number covers.",
+    "lesson": "TikProfitPro shows a seven-day momentum view.",
+    "caption": "A trend number without a time window is hard to interpret.\n\nTikProfitPro’s page shows seven-day momentum examples. Compare the window shown in the tool with your own product research, and remember that a short window is not a forecast of future sales.\n\nHow often do you revisit a trend signal?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #TrendResearch #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site; seven-day measurement window is shown on the page. Example numbers are not repeated.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-freshness-window.jpg"
+  },
+  {
+    "id": "ec-20261211-creator-signal",
+    "hook": "Creator activity can add context to product research.",
+    "lesson": "TikProfitPro says it surfaces creator and shop signals.",
+    "caption": "Product demand is not the only research question.\n\nTikProfitPro says sellers can browse creators and shops using indicators such as revenue, followers, engagement and growth. Treat those as discovery signals, not proof that a product will work for your shop.\n\nWhat extra signal would help your shortlist?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #CreatorEconomy #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party feature page; these are company-described browsing features, not independent outcome data.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-creator-signal.jpg"
+  },
+  {
+    "id": "ec-20261211-listing-measurements",
+    "hook": "Measurements and care details can answer buyer questions.",
+    "lesson": "TikTok asks for clear, specific product information.",
+    "caption": "A good product description should help someone understand what arrives.\n\nTikTok Shop US policy calls for clear product information, including features and applicable measurements, care guidance and warranty details. Describe only what is true for the item you ship.\n\nWhat detail do buyers ask you for most?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\n#TikTokShop #TikTokShopSeller #ProductListings #TikProfitPro",
+    "source": "https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921",
+    "approved": true,
+    "verification": "Opened Product Listing Policy; description guidance includes features, use and applicable measurements, care and warranty information.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-listing-measurements.jpg"
   }
 ]
