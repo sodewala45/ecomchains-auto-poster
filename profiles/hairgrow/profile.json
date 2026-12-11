@@ -16,5 +16,5 @@
   "posts_per_day": 3,
   "min_gap_minutes": 60,
   "mode": "queue",
-  "paused": true
+  "paused": false
 }
