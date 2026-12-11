@@ -622,5 +622,17 @@
     "image_path": "profiles/uk-3pl/assets/sb-20261208-inbound-stock-check.jpg",
     "posted_at": "2026-12-08T09:55:08+05:00",
     "facebook_id": "1458101140714852_122119979397538117"
+  },
+  {
+    "id": "sb-20261211-sku-variation",
+    "hook": "Har variation ka apna SKU rakhein.",
+    "lesson": "Shopify ke mutabiq SKU har product variation ko pehchan sakta hai.",
+    "caption": "Aik product ke size ya rang badlein to stock record bhi alag pehchaan maangta hai.\n\nShopify ke inventory guide mein har variation ke liye alag SKU ki misaal di gayi hai. Apne system mein aisi coding rakhein jo picker ko sahi item tak le jaye.\n\nAap variations ko kaise pehchante hain?\n\n#SellerBridgeUK #InventoryControl #EcommercePakistan #UKFulfilment",
+    "source": "https://www.shopify.com/blog/inventory-tracking",
+    "approved": true,
+    "verification": "Opened Shopify inventory tracking guide. It explains SKUs as unique identifiers for product variations; examples are not copied.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-sku-variation.jpg",
+    "posted_at": "2026-12-11T21:11:35+05:00",
+    "facebook_id": "1458101140714852_122121332325538117"
   }
 ]
