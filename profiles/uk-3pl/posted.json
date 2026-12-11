@@ -634,5 +634,17 @@
     "image_path": "profiles/uk-3pl/assets/sb-20261211-sku-variation.jpg",
     "posted_at": "2026-12-11T21:11:35+05:00",
     "facebook_id": "1458101140714852_122121332325538117"
+  },
+  {
+    "id": "sb-20261211-location-record",
+    "hook": "Quantity ke saath location bhi record karein.",
+    "lesson": "Shopify inventory tracking location fields ko cover karta hai.",
+    "caption": "Sirf “kitna stock” nahi, “kahan pada hai” bhi zaroori record hai.\n\nShopify ke mutabiq inventory tracking quantity ke saath warehouse, shelf ya bin ki location bhi dekh sakti hai. Apni locations ko naam dein jo team ko samajh aaye.\n\nAap ka stock map kitna clear hai?\n\n#SellerBridgeUK #WarehouseOps #StockControl #UKEcommerce",
+    "source": "https://www.shopify.com/blog/inventory-tracking",
+    "approved": true,
+    "verification": "Opened Shopify inventory tracking guide; it defines tracking as including quantity and location.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-location-record.jpg",
+    "posted_at": "2026-12-12T01:37:11+05:00",
+    "facebook_id": "1458101140714852_122121406893538117"
   }
 ]
