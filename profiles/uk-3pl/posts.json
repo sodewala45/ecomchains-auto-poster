@@ -1,15 +1,5 @@
 [
   {
-    "id": "sb-20261211-movement-history",
-    "hook": "Har stock movement ka record rakhein.",
-    "lesson": "Receipt, sale, return aur transfer inventory history ka hissa hain.",
-    "caption": "Stock count tab samajh aata hai jab uski movement bhi samne ho.\n\nShopify ke guide ke mutabiq inventory record mein receive, sale, return aur transfer ki movement history shamil ho sakti hai. Agar count mein farq aaye to aakhri movement se jaanch shuru karein.\n\nKis movement ka log miss ho jata hai?\n\n#SellerBridgeUK #StockMovement #InventoryControl #UKFulfilment",
-    "source": "https://www.shopify.com/blog/inventory-tracking",
-    "approved": true,
-    "verification": "Opened Shopify inventory tracking guide; it lists received, sold, returned and transferred movement history.",
-    "image_path": "profiles/uk-3pl/assets/sb-20261211-movement-history.jpg"
-  },
-  {
     "id": "sb-20261211-small-cycle-count",
     "hook": "Chhote stock groups ko baqaidgi se count karein.",
     "lesson": "Shopify cycle counting ko phased counts ke taur par samjhata hai.",
