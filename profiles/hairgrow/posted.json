@@ -82,5 +82,17 @@
     "image_path": "profiles/hairgrow/assets/hg-20261211-wash-frequency.png",
     "posted_at": "2026-12-12T01:37:11+05:00",
     "facebook_id": "1380037022027638_1024363990729699"
+  },
+  {
+    "id": "hg-20261211-conditioner-role",
+    "hook": "کنڈیشنر بالوں کو سلجھانا آسان بنا سکتا ہے۔",
+    "lesson": "امریکن اکیڈمی آف ڈرماٹولوجی کے مطابق دھونے کے بعد کنڈیشنر بالوں میں نمی برقرار رکھنے اور انہیں سنبھالنے میں مدد دے سکتا ہے۔",
+    "caption": "کنڈیشنر بالوں کو سلجھانا آسان بنا سکتا ہے۔\n\nامریکن اکیڈمی آف ڈرماٹولوجی کے مطابق دھونے کے بعد کنڈیشنر بالوں میں نمی برقرار رکھنے اور انہیں سنبھالنے میں مدد دے سکتا ہے۔\n\nآپ کنڈیشنر کب لگاتے ہیں؟\n\nاگر بال اچانک، غیر متوقع یا تشویش ناک انداز میں جھڑیں تو مستند ڈاکٹر سے مشورہ کریں۔\n\nیہ عمومی آگاہی ہے، تشخیص یا علاج کا متبادل نہیں۔\n\n#بالوںکیصحت #روزمرہعادتیں #بالوںکینگہداشت #عمومیآگاہی",
+    "source": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips",
+    "approved": true,
+    "verification": "Opened AAD healthy-hair tips. It describes conditioner as moisturizing and detangling; no product efficacy claim.",
+    "image_path": "profiles/hairgrow/assets/hg-20261211-conditioner-role.png",
+    "posted_at": "2026-12-12T07:56:51+05:00",
+    "facebook_id": "1380037022027638_1024609697371795"
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "id": "sb-20261211-stock-status",
-    "hook": "Sellable aur damaged stock ko alag status dein.",
-    "lesson": "Inventory status reserved, damaged ya in-transit ho sakta hai.",
-    "caption": "Har unit shelf par ho to bhi zaroori nahi ke woh sale ke liye tayyar ho.\n\nShopify ke inventory guide mein status jaise sellable, reserved, damaged aur in transit ka zikr hai. Apne record mein status alag rakhein taa-ke order available units par hi bane.\n\nAap returns ko kis status mein rakhte hain?\n\n#SellerBridgeUK #InventoryStatus #WarehouseOps #EcommercePakistan",
-    "source": "https://www.shopify.com/blog/inventory-tracking",
-    "approved": true,
-    "verification": "Opened Shopify inventory tracking guide; it lists inventory status examples including sellable, reserved, damaged and in transit.",
-    "image_path": "profiles/uk-3pl/assets/sb-20261211-stock-status.jpg"
-  },
-  {
     "id": "sb-20261211-movement-history",
     "hook": "Har stock movement ka record rakhein.",
     "lesson": "Receipt, sale, return aur transfer inventory history ka hissa hain.",
