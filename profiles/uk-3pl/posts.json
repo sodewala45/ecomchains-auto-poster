@@ -1,15 +1,5 @@
 [
   {
-    "id": "sb-20261211-zero-stock-check",
-    "hook": "System zero dikhaye to physical shelf bhi check karein.",
-    "lesson": "Shopify recommends verifying zero-count items in cycle counts.",
-    "caption": "Zero stock ka record ghalat bhi ho sakta hai.\n\nShopify cycle-count guide ke mutabiq system mein out-of-stock dikhne wale items ko physically confirm karna missing ya misrecorded stock pakar sakta hai.\n\nKya aap zero-stock items ka spot check karte hain?\n\n#SellerBridgeUK #StockAccuracy #CycleCount #UKFulfilment",
-    "source": "https://www.shopify.com/blog/cycle-count",
-    "approved": true,
-    "verification": "Opened Shopify cycle-count guide; it advises physically confirming items the system shows as out of stock.",
-    "image_path": "profiles/uk-3pl/assets/sb-20261211-zero-stock-check.jpg"
-  },
-  {
     "id": "sb-20261211-close-transactions",
     "hook": "Count se pehle pending stock entries close karein.",
     "lesson": "Shopify says records and open transactions affect count accuracy.",
