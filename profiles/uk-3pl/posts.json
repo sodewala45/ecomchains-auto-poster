@@ -1,15 +1,5 @@
 [
   {
-    "id": "sb-20261211-barcode-mismatch",
-    "hook": "Barcode aur on-hand balance na mile to foran note karein.",
-    "lesson": "Shopify lists scan-record mismatches as a count trigger.",
-    "caption": "Mismatch ko agle hafte tak chhorne se pick ke waqt uljhan ho sakti hai.\n\nShopify cycle-count guide barcode scan, requisition ya shipment record ka on-hand balance se na milna count ka ek trigger batati hai. Pehle item aur location dobara confirm karein.\n\nAap mismatch kis team ko bhejte hain?\n\n#SellerBridgeUK #BarcodeScanning #WarehouseOps #StockControl",
-    "source": "https://www.shopify.com/blog/cycle-count",
-    "approved": true,
-    "verification": "Opened Shopify cycle-count guide; barcode/record mismatches are listed as a trigger for verification.",
-    "image_path": "profiles/uk-3pl/assets/sb-20261211-barcode-mismatch.jpg"
-  },
-  {
     "id": "sb-20261211-sku-across-channels",
     "hook": "Aik SKU ko channels aur warehouse records mein consistent rakhein.",
     "lesson": "Shopify uses SKU to identify each product variation.",
