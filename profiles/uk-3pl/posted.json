@@ -766,5 +766,17 @@
     "image_path": "profiles/uk-3pl/assets/sb-20261211-barcode-mismatch.jpg",
     "posted_at": "2026-12-15T17:33:37+05:00",
     "facebook_id": "1458101140714852_122122256793538117"
+  },
+  {
+    "id": "sb-20261211-sku-across-channels",
+    "hook": "Aik SKU ko channels aur warehouse records mein consistent rakhein.",
+    "lesson": "Shopify uses SKU to identify each product variation.",
+    "caption": "Online listing, pick list aur shelf label aik hi variant ko refer karne chahiye.\n\nShopify inventory guide SKU ko product variation ka unique code batata hai. Apne channels aur warehouse record mein naming ko milayein taa-ke wrong variant pick na ho.\n\nAap ke SKU rules kitne consistent hain?\n\n#SellerBridgeUK #SKUManagement #MultiChannelSelling #UKFulfilment",
+    "source": "https://www.shopify.com/blog/inventory-tracking",
+    "approved": true,
+    "verification": "Opened Shopify inventory tracking guide; it describes SKUs as unique variation identifiers. No platform-specific guarantee is claimed.",
+    "image_path": "profiles/uk-3pl/assets/sb-20261211-sku-across-channels.jpg",
+    "posted_at": "2026-12-16T05:09:10+05:00",
+    "facebook_id": "1458101140714852_122122402359538117"
   }
 ]
