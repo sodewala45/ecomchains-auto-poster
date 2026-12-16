@@ -948,5 +948,17 @@
     "image_path": "profiles/ecomchains/assets/ec-20261211-origin-claim.jpg",
     "posted_at": "2026-12-16T09:35:24+05:00",
     "facebook_id": "116391599989538_1581647517316077"
+  },
+  {
+    "id": "ec-20261211-supplier-lead",
+    "hook": "A supplier result is a lead, not a verified factory.",
+    "lesson": "TikProfitPro says to compare suppliers and order a sample.",
+    "caption": "A match on a sourcing marketplace does not tell you everything about quality.\n\nTikProfitPro describes supplier search across marketplaces and says its results are examples. Its own site advises ordering a sample before buying in bulk. Treat the result as a lead to check, not a supplier endorsement.\n\nWhat would you inspect in a sample?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #Sourcing #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site. Supplier search is a company feature claim; it says example results and recommends a sample before bulk buying.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-supplier-lead.jpg",
+    "posted_at": "2026-12-16T12:39:45+05:00",
+    "facebook_id": "116391599989538_1581766097304219"
   }
 ]
