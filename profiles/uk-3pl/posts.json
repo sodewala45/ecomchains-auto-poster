@@ -1,15 +1,5 @@
 [
   {
-    "id": "sb-20261211-import-records",
-    "hook": "Commercial invoices aur customs papers sambhal kar rakhein.",
-    "lesson": "GOV.UK says import records must be kept.",
-    "caption": "A shipment complete ho jaye tab bhi paperwork ka kaam khatam nahi hota.\n\nGOV.UK import guide commercial invoices aur customs paperwork rakhne ko kehti hai. Apne record mein shipment ke mutaliq files aik jagah milne layak rakhein.\n\nAap documents ko kaise organize karte hain?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #ImportRecords #UKCustoms #PakistanSellers",
-    "source": "https://www.gov.uk/import-goods-into-uk",
-    "approved": true,
-    "verification": "Opened GOV.UK import-goods guide; step 11 says keep commercial invoices and customs paperwork.",
-    "image_path": "profiles/uk-3pl/assets/sb-20261211-import-records.jpg"
-  },
-  {
     "id": "sb-20261211-licence-check",
     "hook": "Product ship karne se pehle licence rules check karein.",
     "lesson": "GOV.UK lists product groups that may need certificates or licences.",

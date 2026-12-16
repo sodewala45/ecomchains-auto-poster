@@ -960,5 +960,17 @@
     "image_path": "profiles/ecomchains/assets/ec-20261211-supplier-lead.jpg",
     "posted_at": "2026-12-16T12:39:45+05:00",
     "facebook_id": "116391599989538_1581766097304219"
+  },
+  {
+    "id": "ec-20261211-moq-check",
+    "hook": "Check the minimum order before you compare unit cost.",
+    "lesson": "TikProfitPro displays MOQ alongside supplier results.",
+    "caption": "A low unit figure can hide a quantity commitment.\n\nTikProfitPro says its supplier results show unit cost, minimum order and shipping for comparison. Check the minimum order quantity and total commitment together; displayed results are leads, not guaranteed offers.\n\nWhich supplier term do you review first?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #Sourcing #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site; the supplier comparison fields include unit cost, MOQ and shipping. No listed sample price is reused.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-moq-check.jpg",
+    "posted_at": "2026-12-17T00:42:56+05:00",
+    "facebook_id": "116391599989538_1582355570578605"
   }
 ]
