@@ -1,15 +1,5 @@
 [
   {
-    "id": "sb-20261211-importer-eori-scope",
-    "hook": "EORI ki zaroorat route aur role ke mutabiq check karein.",
-    "lesson": "GOV.UK explains EORI requirements vary by movement and circumstances.",
-    "caption": "Har cross-border case ek jaisa nahi hota.\n\nGOV.UK ke mutabiq kuch international movements ke liye EORI darkar hota hai; zaroorat goods, route aur customs role par depend karti hai. Shipment ke liye current eligibility check karein.\n\nKya aap ka importer role clear hai?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #EORI #UKCustoms #PakistanSellers",
-    "source": "https://www.gov.uk/eori",
-    "approved": true,
-    "verification": "Opened GOV.UK EORI guidance; it describes several movement/role cases and exceptions. The caption avoids a universal rule.",
-    "image_path": "profiles/uk-3pl/assets/sb-20261211-importer-eori-scope.jpg"
-  },
-  {
     "id": "sb-20261211-import-checklist",
     "hook": "UK import process mein code aur value dono tayyar rakhein.",
     "lesson": "GOV.UK lists commodity code and goods value for declarations.",
