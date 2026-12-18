@@ -1,15 +1,5 @@
 [
   {
-    "id": "sb-20261211-label-rules",
-    "hook": "Stock bhejne se pehle product labelling rules dekhein.",
-    "lesson": "GOV.UK includes labelling and marketing checks in import steps.",
-    "caption": "Label ko sirf warehouse shelf ka masla na samjhein.\n\nGOV.UK import checklist mein labelling, marking aur marketing rules check karna shamil hai. Product aur destination ke mutabiq current requirement dekhein; yeh general maloomat hai, legal/customs advice nahi.\n\nAap label ko shipment se pehle kaun check karta hai?\n\nYeh general maloomat hai, legal ya customs advice nahi. Current GOV.UK process ya qualified customs agent se tasdeeq karein.\n\n#SellerBridgeUK #UKProductRules #ImportPlanning #PakistanSellers",
-    "source": "https://www.gov.uk/import-goods-into-uk",
-    "approved": true,
-    "verification": "Opened GOV.UK import-goods guide, step 7. It includes labelling/marking/marketing checks; disclaimer included.",
-    "image_path": "profiles/uk-3pl/assets/sb-20261211-label-rules.jpg"
-  },
-  {
     "id": "sb-20261211-vat-record",
     "hook": "Import VAT record ko shipment file ke saath rakhein.",
     "lesson": "GOV.UK mentions import VAT and the C79 for VAT-registered businesses.",

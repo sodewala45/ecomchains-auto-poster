@@ -1008,5 +1008,17 @@
     "image_path": "profiles/ecomchains/assets/ec-20261211-product-stage.jpg",
     "posted_at": "2026-12-18T01:26:44+05:00",
     "facebook_id": "116391599989538_1583464090467753"
+  },
+  {
+    "id": "ec-20261211-freshness-window",
+    "hook": "Ask what time window a trend number covers.",
+    "lesson": "TikProfitPro shows a seven-day momentum view.",
+    "caption": "A trend number without a time window is hard to interpret.\n\nTikProfitPro’s page shows seven-day momentum examples. Compare the window shown in the tool with your own product research, and remember that a short window is not a forecast of future sales.\n\nHow often do you revisit a trend signal?\n\nFind winning TikTok Shop products with AI. Start free at tikprofitpro.shop.\n\nNot affiliated with TikTok or ByteDance.\n\n#TikTokShop #TikTokShopSeller #TrendResearch #TikProfitPro",
+    "source": "https://tikprofitpro.shop",
+    "approved": true,
+    "verification": "Opened TikProfitPro first-party site; seven-day measurement window is shown on the page. Example numbers are not repeated.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-freshness-window.jpg",
+    "posted_at": "2026-12-18T15:26:04+05:00",
+    "facebook_id": "116391599989538_1584022477078581"
   }
 ]
