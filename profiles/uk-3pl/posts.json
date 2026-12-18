@@ -1,15 +1,5 @@
 [
   {
-    "id": "sb-20261211-vat-record",
-    "hook": "Import VAT record ko shipment file ke saath rakhein.",
-    "lesson": "GOV.UK mentions import VAT and the C79 for VAT-registered businesses.",
-    "caption": "Tax paperwork ko stock receipt record se alag na hone dein.\n\nGOV.UK ke mutabiq VAT-registered business import VAT certificate C79 ke zariye paid import VAT claim kar sakti hai. Apni eligibility aur current tax steps HMRC se check karein.\n\nAap import documents kis file mein rakhte hain?\n\nYeh general maloomat hai, tax ya customs advice nahi. Apni halat ke liye HMRC ya qualified adviser se tasdeeq karein.\n\n#SellerBridgeUK #ImportVAT #UKCustoms #PakistanSellers",
-    "source": "https://www.gov.uk/import-goods-into-uk",
-    "approved": true,
-    "verification": "Opened GOV.UK import-goods guide; it describes C79 for VAT-registered businesses. Caption is general and directs individualized advice to HMRC/adviser.",
-    "image_path": "profiles/uk-3pl/assets/sb-20261211-vat-record.jpg"
-  },
-  {
     "id": "sb-20261211-tracking-reference",
     "hook": "Tracking ke liye receipt ka reference number sambhal ke rakhein.",
     "lesson": "Post Office ke mutabiq tracked Royal Mail item ko reference number se dhoonda ja sakta hai.",
