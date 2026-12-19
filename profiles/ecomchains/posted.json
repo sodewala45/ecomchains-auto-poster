@@ -1044,5 +1044,17 @@
     "image_path": "profiles/ecomchains/assets/ec-20261211-listing-measurements.jpg",
     "posted_at": "2026-12-19T01:26:32+05:00",
     "facebook_id": "116391599989538_1584523893695106"
+  },
+  {
+    "id": "ec-20261211-source-marketplaces",
+    "hook": "Check marketplace coverage before planning a supplier search.",
+    "lesson": "TikProfitPro lists Alibaba and AliExpress; Amazon sourcing is marked beta.",
+    "caption": "Before you plan sourcing, check which marketplaces your research tool actually covers.\n\nTikProfitPro lists Alibaba and AliExpress, with Amazon marked as beta. That describes its search coverage—not supplier verification. Check product details and suppliers independently.\n\nStart free at tikprofitpro.shop.\n\nWhich marketplace do you usually check first?\n\n#TikTokShop #TikTokShopSeller #ProductResearch #ProductSourcing",
+    "source": "https://tikprofitpro.shop/",
+    "verification": "Opened TikProfitPro homepage this run: it lists Alibaba and AliExpress and marks Amazon sourcing as beta. Also opened its sourcing page, which says listed marketplaces are not vetted suppliers and advises checking reviews/specifications and samples before bulk orders. Post focuses on marketplace coverage, distinct from recent MOQ, supplier-lead, matching, margin, and trend-stage queue topics.",
+    "image_path": "profiles/ecomchains/assets/ec-20261211-source-marketplaces.png",
+    "approved": true,
+    "posted_at": "2026-12-19T14:55:54+05:00",
+    "facebook_id": "116391599989538_1585072286973600"
   }
 ]
